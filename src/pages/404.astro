@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/site';
+---
+<BaseLayout title="Page not found" description="The Aviation Journal page you requested could not be found." path="/404.html" noindex>
+  <section class="empty glass" style="padding:44px 24px">
+    <p class="eyebrow">404</p>
+    <h1>Page not found</h1>
+    <p>The page may have moved, or the link may be wrong.</p>
+    <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <a class="button primary" href={withBase('/')}>Go to Latest</a>
+      <a class="button" href={withBase('/search/')}>Search stories</a>
+      <a class="button" href={withBase('/countries/')}>Browse countries</a>
+    </p>
+  </section>
+</BaseLayout>

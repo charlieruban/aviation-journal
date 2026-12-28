@@ -1,0 +1,15 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
+---
+<PageLayout title="Corrections" description="How Aviation Journal handles corrections, updates and uncertain facts." path="/corrections/" draftNote>
+  <p>Aviation Journal aims to publish clear, accurate briefings. When we make a mistake, we want to fix it openly.</p>
+  <h2>Report an error</h2>
+  <p>Please use the <a href={withBase('/contact/')}>Contact</a> page and include the story title, page link, the detail you believe is wrong and a reliable source for the correct information.</p>
+  <h2>How corrections are shown</h2>
+  <p>Small typing fixes that do not change meaning may be made without a note. Material corrections should be shown on the story with a correction note and an updated time.</p>
+  <h2>Uncertain facts</h2>
+  <p>Uncertain facts are flagged for human review before publication. If a published fact later becomes uncertain, the story should be updated, corrected or removed as appropriate.</p>
+  <h2>Source updates</h2>
+  <p>Original sources may update their reports. Readers should use the read original link for the latest version from the source.</p>
+</PageLayout>

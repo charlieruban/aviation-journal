@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StoryFeed from '../components/StoryFeed.astro';
+import { getVisibleArticles } from '../lib/articles';
+import { SITE, absoluteUrl } from '../lib/site';
+const articles = await getVisibleArticles();
+const featured = articles.find((a) => a.data.featured) || articles[0];
+const ordered = featured ? [featured, ...articles.filter((a) => a.data.slug !== featured.data.slug)] : [];
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: absoluteUrl('/', Astro.site),
+  description: SITE.description,
+  inLanguage: 'en-GB'
+};
+---
+<BaseLayout title={SITE.name} description={SITE.description} path="/" structuredData={structuredData}>
+  <section class="hero">
+    <p class="eyebrow">Latest aviation news</p>
+    <h1>World aviation news, explained simply.</h1>
+    <p class="lede">Short original briefings on airlines, airports, aircraft and routes. Every story credits its source and links to the original report.</p>
+  </section>
+  <StoryFeed articles={ordered} featuredFirst emptyTitle="No stories yet." emptyText="The first checked briefings will appear here after human review." />
+</BaseLayout>

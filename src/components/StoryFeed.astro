@@ -1,0 +1,18 @@
+---
+import type { Article } from '../lib/articles';
+import StoryCard from './StoryCard.astro';
+interface Props { articles: Article[]; featuredFirst?: boolean; emptyTitle?: string; emptyText?: string }
+const { articles, featuredFirst = false, emptyTitle = 'No stories yet.', emptyText = 'New briefings will appear here after human review.' } = Astro.props;
+---
+{articles.length === 0 ? (
+  <div class="empty glass"><strong>{emptyTitle}</strong>{emptyText}</div>
+) : (
+  <section aria-label="Stories">
+    <div class="feed" data-load-more-list data-page-size="12">
+      {articles.map((article, index) => <StoryCard article={article} featured={featuredFirst && index === 0} />)}
+    </div>
+    <div class="load-more-wrap" data-load-more-wrap hidden>
+      <button class="button primary" type="button">Load more stories</button>
+    </div>
+  </section>
+)}

@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { withBase } from '../lib/site';
+---
+<BaseLayout title="Search" description="Search Aviation Journal briefings by title, category, country and tag." path="/search/" noindex>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Search' }]} />
+  <section class="hero">
+    <p class="eyebrow">Search</p>
+    <h1>Search stories</h1>
+    <p class="lede">Search titles, standfirsts, categories, countries and tags.</p>
+  </section>
+  <section class="country-tools glass" aria-label="Search panel">
+    <form class="search-form" method="get" action={withBase('/search/')} data-search-form>
+      <label for="site-search">Search Aviation Journal</label>
+      <input id="site-search" type="search" name="q" placeholder="Try an airline, airport, country or aircraft" autocomplete="off" data-search-input />
+      <button class="button primary" type="submit">Search</button>
+    </form>
+    <p role="status" aria-live="polite" data-search-status></p>
+  </section>
+  <div class="feed" data-search-results data-index-url={withBase('/search-index.json')}></div>
+  <div class="empty glass" data-search-empty hidden>
+    <strong>No stories found.</strong>
+    Try a different word, or browse Latest, Airlines, Airports, Aircraft, Routes or Countries.
+  </div>
+  <script>
+    const form = document.querySelector<HTMLFormElement>('[data-search-form]');
+    const input = document.querySelector<HTMLInputElement>('[data-search-input]');
+    const results = document.querySelector<HTMLElement>('[data-search-results]');
+    const empty = document.querySelector<HTMLElement>('[data-search-empty]');
+    const status = document.querySelector<HTMLElement>('[data-search-status]');
+    type SearchItem = { title: string; standfirst: string; category: string; countries: string[]; tags: string[]; sourceName: string; publishedAt: string; status: string; url: string };
+    let index: SearchItem[] = [];
+
+    function relative(value: string) {
+      const date = new Date(value);
+      const seconds = Math.round((date.getTime() - Date.now()) / 1000);
+      const abs = Math.abs(seconds);
+      const units: [Intl.RelativeTimeFormatUnit, number][] = [['year',31536000],['month',2592000],['week',604800],['day',86400],['hour',3600],['minute',60]];
+      const fmt = new Intl.RelativeTimeFormat('en-GB', { numeric: 'auto' });
+      for (const [unit, size] of units) if (abs >= size) return fmt.format(Math.round(seconds / size), unit);
+      return 'just now';
+    }
+
+    function render(items: SearchItem[], query: string) {
+      results?.replaceChildren();
+      for (const item of items) {
+        const card = document.createElement('article');
+        card.className = 'card glass';
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.style.margin = '0'; meta.style.padding = '0';
+        const category = document.createElement('span');
+        category.className = 'pill category';
+        category.textContent = item.category;
+        meta.append(category);
+        if (item.status === 'sample') {
+          const sample = document.createElement('span');
+          sample.className = 'pill sample-label';
+          sample.textContent = 'Sample story';
+          meta.append(sample);
+        }
+        const heading = document.createElement('h3');
+        const link = document.createElement('a');
+        link.className = 'card-title';
+        link.href = item.url;
+        link.textContent = item.title;
+        heading.append(link);
+        const standfirst = document.createElement('p');
+        standfirst.className = 'standfirst';
+        standfirst.textContent = item.standfirst;
+        const details = document.createElement('div');
+        details.className = 'meta';
+        details.textContent = `${relative(item.publishedAt)} · ${item.countries.join(', ')} · Source: ${item.sourceName}`;
+        card.append(meta, heading, standfirst, details);
+        results?.append(card);
+      }
+      if (empty) empty.hidden = items.length !== 0;
+      if (status) status.textContent = query
+        ? `${items.length} ${items.length === 1 ? 'story' : 'stories'} found for “${query}”.`
+        : 'Type a word to search published Aviation Journal briefings.';
+    }
+
+    function runSearch() {
+      const query = (input?.value || '').trim().toLowerCase();
+      const terms = query.split(/\s+/).filter(Boolean);
+      const items = terms.length === 0 ? [] : index.filter((item) => {
+        const haystack = [item.title, item.standfirst, item.category, ...item.countries, ...item.tags]
+          .join(' ').toLowerCase();
+        return terms.every((term) => haystack.includes(term));
+      });
+      render(items, (input?.value || '').trim());
+      const url = new URL(location.href);
+      if (query) url.searchParams.set('q', (input?.value || '').trim()); else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+    }
+
+    async function init() {
+      const params = new URLSearchParams(location.search);
+      if (input) input.value = params.get('q') || '';
+      try {
+        const response = await fetch(results?.dataset.indexUrl || '/search-index.json', { headers: { accept: 'application/json' } });
+        index = response.ok ? await response.json() : [];
+      } catch { index = []; }
+      runSearch();
+    }
+    form?.addEventListener('submit', (event) => { event.preventDefault(); runSearch(); });
+    input?.addEventListener('input', runSearch);
+    init();
+  </script>
+</BaseLayout>

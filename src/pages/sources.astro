@@ -1,0 +1,25 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import sourcesData from '../data/sources.json';
+import { withBase } from '../lib/site';
+---
+<PageLayout title="Sources and Copyright" description="How Aviation Journal credits sources, links to originals and handles correction or removal requests." path="/sources/" draftNote>
+  <p>Aviation Journal publishes short original briefings. We report facts in our own words and link to the original source for every story.</p>
+  <h2>Original briefings</h2>
+  <p>We do not copy sentences, headlines, structure or long passages from source articles. A briefing is a summary, not a replacement for the original report.</p>
+  <h2>Source credit</h2>
+  <p>The source publication name appears near the top of each story. A read original button links to the source, and the source credit is repeated at the bottom.</p>
+  <h2>Images</h2>
+  <p>We do not use source images unless the licence clearly allows reuse. Images on Aviation Journal need alt text, credit and licence information.</p>
+  <h2>No ownership claim</h2>
+  <p>We do not claim ownership of source reporting, source images or other material belonging to publishers, airlines, airports or photographers.</p>
+  <h2>Discovery sources</h2>
+  <p>RSS may be used for discovery and draft preparation only. RSS is not permission to republish full text or images. Nothing from an external source publishes automatically.</p>
+  <ul>
+    {sourcesData.sources.map((source) => (
+      <li><a href={source.homepageUrl} rel="noopener noreferrer">{source.name}</a></li>
+    ))}
+  </ul>
+  <h2>Correction or removal requests</h2>
+  <p>If you are a rights holder or source publisher and believe material should be corrected or removed, please contact us through the <a href={withBase('/contact/')}>Contact</a> page with the page link and details of your concern.</p>
+</PageLayout>

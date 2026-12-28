@@ -1,0 +1,113 @@
+const savedKey = 'aviation-journal-saved-v1';
+
+function relative(date: Date): string {
+  const seconds = Math.round((date.getTime() - Date.now()) / 1000);
+  const abs = Math.abs(seconds);
+  const units: [Intl.RelativeTimeFormatUnit, number][] = [
+    ['year', 31536000], ['month', 2592000], ['week', 604800],
+    ['day', 86400], ['hour', 3600], ['minute', 60]
+  ];
+  const fmt = new Intl.RelativeTimeFormat('en-GB', { numeric: 'auto' });
+  for (const [unit, size] of units) if (abs >= size) return fmt.format(Math.round(seconds / size), unit);
+  return 'just now';
+}
+
+document.querySelectorAll<HTMLElement>('[data-relative-time]').forEach((el) => {
+  const value = el.getAttribute('datetime') || el.dataset.relativeTime;
+  if (value) el.textContent = relative(new Date(value));
+});
+
+const themeButton = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
+function syncThemeButton() {
+  const dark = document.documentElement.dataset.theme === 'dark' ||
+    (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+  themeButton?.setAttribute('aria-pressed', String(dark));
+  themeButton?.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  const label = themeButton?.querySelector('[data-theme-label]');
+  if (label) label.textContent = dark ? 'Light' : 'Dark';
+}
+syncThemeButton();
+themeButton?.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.theme === 'dark' ||
+    (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+  const next = dark ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('aviation-journal-theme', next); } catch {}
+  syncThemeButton();
+});
+
+type SavedStory = { slug: string; title: string; url: string; category: string; publishedAt: string; sourceName: string };
+function readSaved(): SavedStory[] {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(savedKey) || '[]');
+    return Array.isArray(parsed) ? parsed : [];
+  } catch { return []; }
+}
+function writeSaved(items: SavedStory[]) {
+  try { localStorage.setItem(savedKey, JSON.stringify(items)); } catch {}
+}
+function syncSaveButtons() {
+  const saved = new Set(readSaved().map((x) => x.slug));
+  document.querySelectorAll<HTMLButtonElement>('[data-save-story]').forEach((button) => {
+    const isSaved = saved.has(button.dataset.slug || '');
+    button.setAttribute('aria-pressed', String(isSaved));
+    button.textContent = isSaved ? 'Saved' : 'Save';
+  });
+}
+document.querySelectorAll<HTMLButtonElement>('[data-save-story]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const slug = button.dataset.slug || '';
+    const items = readSaved();
+    const exists = items.some((x) => x.slug === slug);
+    writeSaved(exists ? items.filter((x) => x.slug !== slug) : [{
+      slug,
+      title: button.dataset.title || '',
+      url: button.dataset.url || '',
+      category: button.dataset.category || '',
+      publishedAt: button.dataset.publishedAt || '',
+      sourceName: button.dataset.sourceName || ''
+    }, ...items]);
+    syncSaveButtons();
+    document.dispatchEvent(new CustomEvent('aviation-journal:saved-changed'));
+  });
+});
+syncSaveButtons();
+
+document.querySelectorAll<HTMLButtonElement>('[data-share-story]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const url = new URL(button.dataset.url || location.href, location.href).toString();
+    const title = button.dataset.title || document.title;
+    const status = document.querySelector<HTMLElement>('[data-share-status]');
+    try {
+      if (navigator.share) {
+        await navigator.share({ title, url });
+        if (status) status.textContent = 'Share sheet opened.';
+      } else {
+        await navigator.clipboard.writeText(url);
+        if (status) status.textContent = 'Link copied.';
+      }
+    } catch {
+      try {
+        await navigator.clipboard.writeText(url);
+        if (status) status.textContent = 'Link copied.';
+      } catch {
+        if (status) status.textContent = `Copy this link: ${url}`;
+      }
+    }
+  });
+});
+
+document.querySelectorAll<HTMLElement>('[data-load-more-list]').forEach((list) => {
+  const pageSize = Number(list.dataset.pageSize || 12);
+  const cards = [...list.querySelectorAll<HTMLElement>(':scope > [data-story-card]')];
+  const wrap = list.parentElement?.querySelector<HTMLElement>('[data-load-more-wrap]');
+  const button = wrap?.querySelector<HTMLButtonElement>('button');
+  if (!button || cards.length <= pageSize) return;
+  let shown = pageSize;
+  const apply = () => {
+    cards.forEach((card, index) => { card.hidden = index >= shown; });
+    if (wrap) wrap.hidden = shown >= cards.length;
+  };
+  apply();
+  button.addEventListener('click', () => { shown += pageSize; apply(); });
+});

@@ -1,0 +1,36 @@
+---
+import type { Article } from '../lib/articles';
+import { articlePath, tagHref } from '../lib/articles';
+import { relativeTime, formatDateTime } from '../lib/format';
+import { slugify, withBase } from '../lib/site';
+interface Props { article: Article; featured?: boolean }
+const { article, featured = false } = Astro.props;
+const d = article.data;
+const href = withBase(articlePath(article));
+const country = d.countries[0];
+---
+<article class:list={['card', 'glass', { featured }]} data-story-card>
+  <div class="meta" style="margin:0;padding:0">
+    <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
+    {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}
+  </div>
+  {featured ? (
+    <h2><a class="card-title" href={href}>{d.title}</a></h2>
+  ) : (
+    <h3><a class="card-title" href={href}>{d.title}</a></h3>
+  )}
+  <p class="standfirst">{d.standfirst}</p>
+  <div class="meta">
+    <time datetime={d.publishedAt.toISOString()} data-relative-time={d.publishedAt.toISOString()} title={formatDateTime(d.publishedAt)}>
+      {relativeTime(d.publishedAt)}
+    </time>
+    {country && <a class="pill" href={tagHref(country)}>{country}</a>}
+    <span>Source: {d.sourceName || 'Aviation Journal'}</span>
+  </div>
+  <div class="card-actions">
+    <button class="button" type="button" data-save-story data-slug={d.slug} data-title={d.title}
+      data-url={href} data-category={d.category} data-published-at={d.publishedAt.toISOString()}
+      data-source-name={d.sourceName} aria-pressed="false">Save</button>
+    <button class="button" type="button" data-share-story data-title={d.title} data-url={href}>Share</button>
+  </div>
+</article>

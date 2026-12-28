@@ -1,0 +1,13 @@
+---
+import { withBase } from '../lib/site';
+interface Props { items: { label: string; path?: string }[] }
+const { items } = Astro.props;
+---
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  {items.map((item, index) => (
+    <>
+      {index > 0 && <span aria-hidden="true">/</span>}
+      {item.path ? <a href={withBase(item.path)}>{item.label}</a> : <span aria-current="page">{item.label}</span>}
+    </>
+  ))}
+</nav>

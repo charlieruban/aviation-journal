@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Latest",
+    "slug": "",
+    "path": "/"
+  },
+  {
+    "name": "Airlines",
+    "slug": "airlines",
+    "path": "/airlines/"
+  },
+  {
+    "name": "Airports",
+    "slug": "airports",
+    "path": "/airports/"
+  },
+  {
+    "name": "Aircraft",
+    "slug": "aircraft",
+    "path": "/aircraft/"
+  },
+  {
+    "name": "Routes",
+    "slug": "routes",
+    "path": "/routes/"
+  },
+  {
+    "name": "Countries",
+    "slug": "countries",
+    "path": "/countries/"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "aviation-journal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aviation Journal: world aviation news briefings in simple UK English.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "validate": "node scripts/validate-content.mjs",
+    "check": "astro check",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/validate-content.mjs && astro build",
+    "preview": "astro preview",
+    "ingest": "node scripts/ingest/cli.mjs",
+    "ingest:dry-run": "node scripts/ingest/cli.mjs --dry-run"
+  },
+  "dependencies": {
+    "astro": "^7.5.4",
+    "yaml": "^2.8.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.9.2"
+  }
+}

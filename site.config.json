@@ -1,0 +1,12 @@
+{
+  "name": "Aviation Journal",
+  "tagline": "World aviation news, explained simply.",
+  "description": "Short original briefings on airlines, airports, aircraft and routes around the world, written in simple UK English.",
+  "siteUrl": "https://example.com",
+  "basePath": "/",
+  "facebookUrl": "",
+  "contactEmail": "",
+  "gaMeasurementId": "",
+  "locale": "en_GB",
+  "language": "en-GB"
+}

@@ -1,0 +1,122 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StoryFeed from '../../components/StoryFeed.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
+import { formatDateTime, relativeTime } from '../../lib/format';
+import { SITE, absoluteUrl, slugify, withBase } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const articles = await getVisibleArticles();
+  return articles.map((article) => ({
+    params: { slug: article.data.slug },
+    props: { article }
+  }));
+}
+const { article } = Astro.props;
+const d = article.data;
+const { Content } = await render(article);
+const all = await getVisibleArticles();
+const related = relatedArticles(article, all);
+const path = articlePath(article);
+const href = withBase(path);
+const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
+const breadcrumbData = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Latest', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 2, name: d.category, item: absoluteUrl(`/${slugify(d.category)}/`, Astro.site) },
+    { '@type': 'ListItem', position: 3, name: d.title, item: absoluteUrl(path, Astro.site) }
+  ]
+};
+const articleData = d.status === 'published' ? {
+  '@context': 'https://schema.org', '@type': 'NewsArticle',
+  headline: d.title,
+  description: d.standfirst,
+  datePublished: d.publishedAt.toISOString(),
+  dateModified: (d.updatedAt || d.publishedAt).toISOString(),
+  author: { '@type': 'Organization', name: d.author },
+  publisher: { '@type': 'Organization', name: SITE.name },
+  mainEntityOfPage: absoluteUrl(path, Astro.site),
+  articleSection: d.category,
+  keywords: d.tags.join(', '),
+  ...(d.image ? { image: [absoluteUrl(d.image.src, Astro.site)] } : {})
+} : null;
+const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
+---
+<BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
+  ogType="article" image={d.image?.src} structuredData={structuredData}>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: d.category, path: `/${slugify(d.category)}/` }, { label: d.title }]} />
+  <article class="article-shell">
+    <div class="meta" style="margin:0;padding:0">
+      <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
+      {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}
+    </div>
+    <h1>{d.title}</h1>
+    <p class="article-standfirst">{d.standfirst}</p>
+    <div class="article-meta">
+      <span>By {d.author}</span>
+      <span>
+        <time datetime={d.publishedAt.toISOString()} data-relative-time={d.publishedAt.toISOString()}>{relativeTime(d.publishedAt)}</time>
+        {' · '}{formatDateTime(d.publishedAt)}
+      </span>
+      {d.updatedAt && <span>Updated {formatDateTime(d.updatedAt)}</span>}
+      <span>Source: {d.sourceName}</span>
+      {d.sourcePublishedAt && <span>Source published {formatDateTime(d.sourcePublishedAt)}</span>}
+    </div>
+
+    {d.image && (
+      <figure class="article-image">
+        <img src={imageSrc} alt={d.image.alt} width="1600" height="900" loading="lazy" decoding="async" />
+        <figcaption>Image: {d.image.credit}. Licence: {d.image.licence}.</figcaption>
+      </figure>
+    )}
+
+    <div class="article-body">
+      <p>{d.summary}</p>
+      <Content />
+    </div>
+
+    <aside class="key-facts glass" aria-labelledby="key-facts-heading">
+      <h2 id="key-facts-heading">Key facts</h2>
+      <ul>{d.keyFacts.map((fact) => <li>{fact}</li>)}</ul>
+    </aside>
+
+    <section class="why" aria-labelledby="why-heading">
+      <h2 id="why-heading">Why it matters</h2>
+      <p>{d.whyItMatters}</p>
+    </section>
+
+    {d.correctionNote && (
+      <section class="correction" aria-labelledby="correction-heading">
+        <h2 id="correction-heading">Correction</h2>
+        <p>{d.correctionNote}</p>
+      </section>
+    )}
+
+    <nav class="tags" aria-label="Story tags">
+      {d.tags.map((tag) => <a class="tag" href={tagHref(tag)}>{tag}</a>)}
+    </nav>
+
+    <div class="card-actions">
+      {d.sourceUrl && <a class="button primary" href={d.sourceUrl} rel="noopener noreferrer">Read original</a>}
+      <button class="button" type="button" data-save-story data-slug={d.slug} data-title={d.title}
+        data-url={href} data-category={d.category} data-published-at={d.publishedAt.toISOString()}
+        data-source-name={d.sourceName} aria-pressed="false">Save</button>
+      <button class="button" type="button" data-share-story data-title={d.title} data-url={href}>Share</button>
+    </div>
+
+    <footer class="source-box">
+      <p>Source credit: {d.sourceName}. This Aviation Journal briefing is written in our own words and does not replace the original report.</p>
+      {d.sourceUrl && <p><a href={d.sourceUrl} rel="noopener noreferrer">Read the original source</a></p>}
+    </footer>
+  </article>
+
+  {related.length > 0 && (
+    <section aria-labelledby="related-heading">
+      <h2 id="related-heading">Related stories</h2>
+      <StoryFeed articles={related} />
+    </section>
+  )}
+</BaseLayout>

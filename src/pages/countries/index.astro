@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { COUNTRIES, POPULAR_COUNTRIES } from '../../lib/countries';
+import { getVisibleArticles } from '../../lib/articles';
+import { withBase } from '../../lib/site';
+const articles = await getVisibleArticles();
+const countFor = (name: string) => articles.filter((a) => a.data.countries.includes(name)).length;
+const popular = POPULAR_COUNTRIES.map((name) => COUNTRIES.find((c) => c.name === name)!).filter(Boolean);
+const groups = new Map<string, typeof COUNTRIES>();
+for (const country of COUNTRIES) {
+  const letter = country.name[0].toUpperCase();
+  groups.set(letter, [...(groups.get(letter) || []), country]);
+}
+---
+<BaseLayout title="Countries" description="Browse Aviation Journal stories by country, with popular countries first and every country listed A to Z." path="/countries/">
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Countries' }]} />
+  <section class="hero">
+    <p class="eyebrow">Country browser</p>
+    <h1>Countries</h1>
+    <p class="lede">Choose a country to see Aviation Journal briefings linked to that place.</p>
+  </section>
+
+  <section class="country-tools glass" aria-labelledby="popular-heading">
+    <h2 id="popular-heading" style="margin-top:0">Popular</h2>
+    <div class="country-grid">
+      {popular.map((country) => (
+        <a class="country-link" href={withBase(`/countries/${country.slug}/`)}>
+          <span>{country.name}</span><span>{countFor(country.name)} {countFor(country.name) === 1 ? 'story' : 'stories'}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="country-tools glass" aria-labelledby="all-countries-heading">
+    <h2 id="all-countries-heading" style="margin-top:0">All countries A to Z</h2>
+    <form class="search-form" role="search" data-country-search-form>
+      <label for="country-search">Search countries</label>
+      <input id="country-search" type="search" name="country" placeholder="Start typing a country name" autocomplete="off" data-country-search />
+    </form>
+    <p class="sr-only" role="status" aria-live="polite" data-country-status></p>
+    <div data-country-list>
+      {[...groups.entries()].map(([letter, countries]) => (
+        <section class="letter-group" data-letter-group aria-labelledby={`letter-${letter}`}>
+          <h2 id={`letter-${letter}`}>{letter}</h2>
+          <div class="country-grid">
+            {countries.map((country) => (
+              <a class="country-link" href={withBase(`/countries/${country.slug}/`)} data-country-name={country.name.toLowerCase()}>
+                <span>{country.name}</span><span>{countFor(country.name)} {countFor(country.name) === 1 ? 'story' : 'stories'}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+    <div class="empty" data-country-empty hidden><strong>No countries found.</strong>Try a different spelling.</div>
+  </section>
+  <script>
+    const input = document.querySelector<HTMLInputElement>('[data-country-search]');
+    const form = document.querySelector<HTMLFormElement>('[data-country-search-form]');
+    const empty = document.querySelector<HTMLElement>('[data-country-empty]');
+    const status = document.querySelector<HTMLElement>('[data-country-status]');
+    form?.addEventListener('submit', (event) => event.preventDefault());
+    input?.addEventListener('input', () => {
+      const query = (input?.value || '').trim().toLowerCase();
+      let visible = 0;
+      document.querySelectorAll<HTMLElement>('[data-letter-group]').forEach((group) => {
+        let groupVisible = 0;
+        group.querySelectorAll<HTMLElement>('[data-country-name]').forEach((link) => {
+          const show = !query || (link.dataset.countryName || '').includes(query);
+          link.hidden = !show;
+          if (show) { visible += 1; groupVisible += 1; }
+        });
+        group.hidden = groupVisible === 0;
+      });
+      if (empty) empty.hidden = visible !== 0;
+      if (status) status.textContent = query ? `${visible} countries found.` : '';
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,218 @@
+{
+  "ingestion": {
+    "enabled": false,
+    "maxTotalDraftsPerRun": 20,
+    "draftDirectory": "drafts",
+    "userAgent": "AviationJournalBot/1.0 (RSS discovery; contact via website)",
+    "priorityCountries": [
+      "United States",
+      "United Kingdom",
+      "Australia",
+      "New Zealand",
+      "Canada",
+      "Ireland"
+    ]
+  },
+  "sources": [
+    {
+      "id": "simple-flying",
+      "name": "Simple Flying",
+      "homepageUrl": "https://simpleflying.com/latest-news/",
+      "rssUrl": "https://simpleflying.com/feed/",
+      "rssStatus": "provided",
+      "enabled": false,
+      "priority": 1,
+      "maxItemsPerRun": 8,
+      "categories": [
+        "Airlines",
+        "Aircraft",
+        "Airports",
+        "Routes"
+      ],
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "guide",
+        "ranked",
+        "ranking",
+        "salary",
+        "history of",
+        "podcast",
+        "shopping",
+        "deal",
+        "quiz"
+      ],
+      "notes": "News only. Exclude guides, rankings, salary stories, history explainers, podcasts, shopping and minor incident-only stories.",
+      "excludeMinorIncidentOnly": true,
+      "requiresSecondSourceForSeriousClaims": false,
+      "excludeIndiaDomestic": false
+    },
+    {
+      "id": "aeroroutes",
+      "name": "AeroRoutes",
+      "homepageUrl": "https://www.aeroroutes.com/",
+      "rssUrl": "https://www.aeroroutes.com/eng?format=rss",
+      "rssStatus": "provided",
+      "enabled": false,
+      "priority": 2,
+      "maxItemsPerRun": 10,
+      "categories": [
+        "Routes",
+        "Aircraft"
+      ],
+      "includeKeywords": [],
+      "excludeKeywords": [],
+      "notes": "Very high volume. Prioritise major airlines and routes touching the United States, United Kingdom, Australia, New Zealand, Canada and Ireland.",
+      "excludeMinorIncidentOnly": false,
+      "requiresSecondSourceForSeriousClaims": false,
+      "excludeIndiaDomestic": false
+    },
+    {
+      "id": "aerospace-global-news",
+      "name": "Aerospace Global News",
+      "homepageUrl": "https://aerospaceglobalnews.com/",
+      "rssUrl": null,
+      "rssStatus": "not-verified-discover-from-site",
+      "enabled": false,
+      "priority": 3,
+      "maxItemsPerRun": 6,
+      "categories": [
+        "Aircraft",
+        "Airlines",
+        "Airports"
+      ],
+      "includeKeywords": [
+        "airline",
+        "airport",
+        "aircraft",
+        "airbus",
+        "boeing",
+        "passenger",
+        "commercial aviation"
+      ],
+      "excludeKeywords": [
+        "defence",
+        "defense",
+        "military",
+        "space",
+        "drone",
+        "helicopter",
+        "rotorcraft",
+        "fighter"
+      ],
+      "notes": "RSS not verified. Discover it from the site itself. Do not guess or scrape. Commercial aviation only.",
+      "excludeMinorIncidentOnly": false,
+      "requiresSecondSourceForSeriousClaims": false,
+      "excludeIndiaDomestic": false
+    },
+    {
+      "id": "aerotime",
+      "name": "AeroTime",
+      "homepageUrl": "https://www.aerotime.aero/",
+      "rssUrl": null,
+      "rssStatus": "not-verified-check-feed-robots-terms",
+      "enabled": false,
+      "priority": 4,
+      "maxItemsPerRun": 6,
+      "categories": [
+        "Airlines",
+        "Aircraft",
+        "Airports",
+        "Routes"
+      ],
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "opinion",
+        "comment"
+      ],
+      "notes": "Verify feed, robots rules and terms before enabling. Exclude minor incident-only stories and opinion.",
+      "excludeMinorIncidentOnly": true,
+      "requiresSecondSourceForSeriousClaims": false,
+      "excludeIndiaDomestic": false
+    },
+    {
+      "id": "paddle-your-own-kanoo",
+      "name": "Paddle Your Own Kanoo",
+      "homepageUrl": "https://www.paddleyourownkanoo.com/",
+      "rssUrl": "https://www.paddleyourownkanoo.com/feed/",
+      "rssStatus": "provided",
+      "enabled": false,
+      "priority": 5,
+      "maxItemsPerRun": 4,
+      "categories": [
+        "Airlines",
+        "Airports"
+      ],
+      "includeKeywords": [
+        "airline",
+        "airport",
+        "passenger",
+        "crew",
+        "flight"
+      ],
+      "excludeKeywords": [],
+      "notes": "Selective passenger, crew and airline stories only. Do not copy commentary or tone. Serious claims need official or second-source confirmation.",
+      "excludeMinorIncidentOnly": false,
+      "requiresSecondSourceForSeriousClaims": true,
+      "excludeIndiaDomestic": false
+    },
+    {
+      "id": "aviation-a2z",
+      "name": "Aviation A2Z",
+      "homepageUrl": "https://aviationa2z.com/",
+      "rssUrl": null,
+      "rssStatus": "not-verified-verify-current-feed-from-site",
+      "enabled": false,
+      "priority": 6,
+      "maxItemsPerRun": 3,
+      "categories": [
+        "Airlines",
+        "Airports",
+        "Aircraft"
+      ],
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "india domestic",
+        "domestic india"
+      ],
+      "notes": "Low priority and disabled initially. Main feed not verified. Exclude India-domestic and incident-only stories.",
+      "excludeMinorIncidentOnly": true,
+      "requiresSecondSourceForSeriousClaims": false,
+      "excludeIndiaDomestic": true
+    },
+    {
+      "id": "thetravel",
+      "name": "TheTravel",
+      "homepageUrl": "https://www.thetravel.com/travel-news/",
+      "rssUrl": null,
+      "reportedRssUrl": "https://www.thetravel.com/feed/",
+      "rssStatus": "travel-news-feed-not-verified",
+      "enabled": false,
+      "priority": 7,
+      "maxItemsPerRun": 3,
+      "categories": [
+        "Airlines",
+        "Airports"
+      ],
+      "includeKeywords": [
+        "airline",
+        "airport",
+        "flight",
+        "air travel",
+        "passenger"
+      ],
+      "excludeKeywords": [
+        "cruise",
+        "national park",
+        "hotel",
+        "theme park",
+        "destination",
+        "travel advice",
+        "beach"
+      ],
+      "notes": "Low priority. Clear air travel, airline and airport stories only. Exclude cruises, national parks, hotels, theme parks, destinations and general travel advice.",
+      "excludeMinorIncidentOnly": false,
+      "requiresSecondSourceForSeriousClaims": false,
+      "excludeIndiaDomestic": false
+    }
+  ]
+}

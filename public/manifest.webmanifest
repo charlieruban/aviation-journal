@@ -1,0 +1,13 @@
+{
+  "name": "Aviation Journal",
+  "short_name": "Aviation Journal",
+  "description": "World aviation news, explained simply.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#eaf4ff",
+  "theme_color": "#0b6fc4",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

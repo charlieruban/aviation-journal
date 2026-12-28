@@ -1,0 +1,21 @@
+---
+import { SITE, withBase } from '../lib/site';
+const links = [
+  ['About', '/about/'], ['Contact', '/contact/'], ['Privacy', '/privacy/'],
+  ['Terms', '/terms/'], ['Corrections', '/corrections/'], ['Sources', '/sources/']
+];
+---
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav class="footer-links" aria-label="Footer">
+      {links.map(([label, path]) => <a href={withBase(path)}>{label}</a>)}
+      {SITE.facebookUrl && <a href={SITE.facebookUrl} rel="noopener noreferrer">Facebook Page</a>}
+      <a href={withBase('/rss.xml')}>RSS</a>
+    </nav>
+    <p class="footer-note">
+      Aviation Journal publishes short original briefings in simple UK English and links to the original source for every story.
+      We do not claim ownership of source reporting or source images.
+    </p>
+    <p class="footer-note">© {new Date().getFullYear()} Aviation Journal.</p>
+  </div>
+</footer>

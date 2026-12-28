@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StoryFeed from '../../components/StoryFeed.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getVisibleArticles, getPublishedArticles, isListingTag } from '../../lib/articles';
+import { absoluteUrl, slugify } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const articles = await getVisibleArticles();
+  const tags = new Map<string, string>();
+  for (const article of articles) {
+    for (const tag of article.data.tags) {
+      if (isListingTag(tag)) tags.set(slugify(tag), tag);
+    }
+  }
+  return [...tags.entries()].map(([slug, tag]) => ({
+    params: { tag: slug },
+    props: { tag }
+  }));
+}
+const { tag } = Astro.props;
+const articles = (await getVisibleArticles()).filter((a) =>
+  a.data.tags.some((t) => slugify(t) === slugify(tag)));
+const publishedCount = (await getPublishedArticles()).filter((a) =>
+  a.data.tags.some((t) => slugify(t) === slugify(tag))).length;
+const path = `/tags/${slugify(tag)}/`;
+const description = `Aviation Journal briefings tagged ${tag}, written in simple UK English with source credits.`;
+const structuredData = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Latest', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 2, name: tag, item: absoluteUrl(path, Astro.site) }
+  ]
+};
+---
+<BaseLayout title={tag} description={description} path={path} noindex={publishedCount === 0} structuredData={structuredData}>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: tag }]} />
+  <section class="hero">
+    <p class="eyebrow">Tag</p>
+    <h1>{tag}</h1>
+    <p class="lede">{description}</p>
+  </section>
+  <StoryFeed articles={articles} emptyTitle="No stories yet." emptyText={`There are no Aviation Journal briefings tagged ${tag} yet.`} />
+</BaseLayout>

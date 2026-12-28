@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { withBase } from '../lib/site';
+---
+<BaseLayout title="Saved stories" description="Stories you saved on this device in Aviation Journal." path="/saved/" noindex>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Saved stories' }]} />
+  <section class="hero">
+    <p class="eyebrow">On this device</p>
+    <h1>Saved stories</h1>
+    <p class="lede">Saved stories stay in this browser on this device. No account is needed.</p>
+  </section>
+  <div class="feed" data-saved-results></div>
+  <div class="empty glass" data-saved-empty>
+    <strong>No saved stories yet.</strong>
+    Tap Save on any story and it will appear here.
+    <p><a class="button primary" href={withBase('/')}>Browse latest stories</a></p>
+  </div>
+  <script>
+    const key = 'aviation-journal-saved-v1';
+    const results = document.querySelector<HTMLElement>('[data-saved-results]');
+    const empty = document.querySelector<HTMLElement>('[data-saved-empty]');
+    function readSaved() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(key) || '[]');
+        return Array.isArray(parsed) ? parsed : [];
+      } catch { return []; }
+    }
+    function render() {
+      const items = readSaved();
+      results?.replaceChildren();
+      if (empty) empty.hidden = items.length !== 0;
+      for (const item of items) {
+        const card = document.createElement('article');
+        card.className = 'card glass';
+        const meta = document.createElement('div');
+        meta.className = 'meta'; meta.style.margin = '0'; meta.style.padding = '0';
+        const category = document.createElement('span');
+        category.className = 'pill category'; category.textContent = item.category || 'Story';
+        meta.append(category);
+        const heading = document.createElement('h3');
+        const link = document.createElement('a');
+        link.className = 'card-title'; link.href = item.url; link.textContent = item.title;
+        heading.append(link);
+        const details = document.createElement('div');
+        details.className = 'meta';
+        details.textContent = item.sourceName ? `Source: ${item.sourceName}` : '';
+        const actions = document.createElement('div');
+        actions.className = 'card-actions';
+        const remove = document.createElement('button');
+        remove.className = 'button'; remove.type = 'button'; remove.textContent = 'Remove';
+        remove.addEventListener('click', () => {
+          const next = readSaved().filter((x) => x.slug !== item.slug);
+          try { localStorage.setItem(key, JSON.stringify(next)); } catch {}
+          render();
+        });
+        actions.append(remove);
+        card.append(meta, heading, details, actions);
+        results?.append(card);
+      }
+    }
+    document.addEventListener('aviation-journal:saved-changed', render);
+    render();
+  </script>
+</BaseLayout>

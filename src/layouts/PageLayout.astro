@@ -1,0 +1,15 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+interface Props { title: string; description: string; path: string; draftNote?: boolean }
+const { title, description, path, draftNote = false } = Astro.props;
+---
+<BaseLayout title={title} description={description} path={path}>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: title }]} />
+  <article class="page-shell">
+    <p class="eyebrow">Aviation Journal</p>
+    <h1>{title}</h1>
+    {draftNote && <p class="draft-note"><strong>Draft for review.</strong> This page is plain English draft text for the site owner to review. It is not legal advice.</p>}
+    <slot />
+  </article>
+</BaseLayout>
