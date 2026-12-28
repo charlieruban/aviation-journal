@@ -29,6 +29,11 @@ publishedAt: 2026-12-28T23:46:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
+image:
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Helsinki_Airport_in_the_snow_with_a_Finair_plane.jpg/1280px-Helsinki_Airport_in_the_snow_with_a_Finair_plane.jpg"
+  alt: "Finnair Airbus A350 at a snow-covered Helsinki Airport"
+  credit: "FrogsLegs71 via Wikimedia Commons"
+  licence: "CC BY-SA 3.0"
 ---
 
 A winter storm brought hundreds of cancellations and thousands of delays to major airports in the north-eastern United States.

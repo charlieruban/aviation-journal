@@ -28,6 +28,11 @@ publishedAt: 2026-12-28T23:44:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
+image:
+  src: "https://upload.wikimedia.org/wikipedia/commons/9/97/Emirates_A350_%28A6-EXA%29.png"
+  alt: "Emirates Airbus A350 aircraft A6-EXA"
+  credit: "Militia2220 via Wikimedia Commons"
+  licence: "CC0 1.0 Universal Public Domain Dedication"
 ---
 
 Emirates plans to use its Airbus A350 between Dubai and Brisbane for the first time from 1 February 2027.

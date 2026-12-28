@@ -28,6 +28,11 @@ publishedAt: 2026-12-28T23:38:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
+image:
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/N414AL_%40_BOS%2C_2022-06-09.jpg/1280px-N414AL_%40_BOS%2C_2022-06-09.jpg"
+  alt: "American Airlines Airbus A321neo departing Boston Logan International Airport"
+  credit: "Tim via Wikimedia Commons"
+  licence: "CC0 1.0 Universal Public Domain Dedication"
 ---
 
 American Airlines plans to use the Airbus A321XLR on more transatlantic routes, including Edinburgh and Shannon, in summer 2027.

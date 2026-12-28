@@ -29,6 +29,11 @@ publishedAt: 2026-12-28T23:41:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
+image:
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/N827MH_Delta_Airlines_at_SAN.jpg/1280px-N827MH_Delta_Airlines_at_SAN.jpg"
+  alt: "Delta Boeing 767-400ER at San Diego International Airport"
+  credit: "Mertbiol via Wikimedia Commons"
+  licence: "CC0 1.0 Universal Public Domain Dedication"
 ---
 
 United States aviation officials are considering flight restrictions at San Diego as airlines plan more summer services.

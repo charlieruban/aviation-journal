@@ -8,8 +8,10 @@ const { article, featured = false } = Astro.props;
 const d = article.data;
 const href = withBase(articlePath(article));
 const country = d.countries[0];
+const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
 ---
 <article class:list={['card', 'glass', { featured }]} data-story-card>
+  {d.image && <a class="card-image" href={href} aria-label={d.title}><img src={imageSrc} alt={d.image.alt} width="1200" height="675" loading="lazy" decoding="async" /></a>}
   <div class="meta" style="margin:0;padding:0">
     <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
     {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}

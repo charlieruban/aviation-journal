@@ -28,6 +28,11 @@ publishedAt: 2026-12-28T23:43:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
+image:
+  src: "https://upload.wikimedia.org/wikipedia/commons/1/11/American_Airlines%2C_N720AN%2C_Boeing_777-323_ER.jpg"
+  alt: "American Airlines Boeing 777-300ER aircraft N720AN"
+  credit: "Anna Zvereva via Wikimedia Commons"
+  licence: "CC BY-SA 2.0"
 ---
 
 American Airlines plans a larger aircraft to London Heathrow and the return of daily Phoenix to Vancouver flights.

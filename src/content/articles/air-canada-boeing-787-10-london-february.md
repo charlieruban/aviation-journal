@@ -28,6 +28,11 @@ publishedAt: 2026-12-28T23:40:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
+image:
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/C-FNOH_AIRCRAFT_Boeing_787-9_Dreamliner_-1b.jpg/1280px-C-FNOH_AIRCRAFT_Boeing_787-9_Dreamliner_-1b.jpg"
+  alt: "Air Canada Boeing 787-9 Dreamliner at Frankfurt Airport"
+  credit: "Sg1959 via Wikimedia Commons"
+  licence: "CC BY-SA 4.0"
 ---
 
 Air Canada plans to use its first Boeing 787-10 on Toronto to London Heathrow flights from 19 February 2027.
