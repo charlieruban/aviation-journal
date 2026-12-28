@@ -1,0 +1,71 @@
+name: Ingest RSS draft leads
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run only, do not write draft files"
+        required: false
+        type: boolean
+        default: true
+  # Cron is disabled until the owner approves sources, frequency, AI provider and costs.
+  # schedule:
+  #   - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: rss-ingestion
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      # Optional future AI drafting keys. Add values only in GitHub Secrets.
+      # Never commit secret values to the repository.
+      AI_API_KEY: ${{ secrets.AI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Run tests
+        run: npm test
+      - name: Run ingestion
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            npm run ingest:dry-run
+          else
+            npm run ingest
+          fi
+      - name: Open pull request with draft leads
+        if: ${{ inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain drafts)" ]; then
+            echo "No new draft leads to commit."
+            exit 0
+          fi
+          BRANCH="ingest/drafts-$(date -u +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add drafts
+          git commit -m "Add RSS draft leads for human review"
+          git push origin "$BRANCH"
+          gh pr create \
+            --title "RSS draft leads for human review" \
+            --body "These files are internal draft leads only. Nothing publishes automatically. Review each source, write original briefings, and merge only finished approved article files." \
+            --base main \
+            --head "$BRANCH"
