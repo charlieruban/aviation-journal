@@ -12,6 +12,6 @@ import { SITE, withBase } from '../lib/site';
   <p>We cover the world, with extra attention to the United States, United Kingdom, Australia, New Zealand, Canada and Ireland.</p>
   {SITE.facebookUrl
     ? <p><a href={SITE.facebookUrl} rel="noopener noreferrer">Visit the Aviation Journal Facebook Page</a>.</p>
-    : <p>The Facebook Page link will be added here when it is configured by the site owner.</p>}
+    : null}
   <p>Read more on our <a href={withBase('/sources/')}>Sources and Copyright</a> page.</p>
 </PageLayout>
