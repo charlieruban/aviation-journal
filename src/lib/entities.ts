@@ -1,5 +1,6 @@
 import entitiesData from '../data/entities.json';
-import { withBase } from './site';
+import { withBase, slugify } from './site';
+import countriesData from '../data/countries.json';
 
 export interface Entity {
   name: string;
@@ -48,6 +49,24 @@ export function linkify(text: string, used: Set<string> = new Set(), excludeSlug
     if (pattern.test(html)) {
       html = html.replace(pattern, `<a class="entity-link" href="${withBase(entityPath(entity))}">$1</a>`);
       used.add(entity.slug);
+    }
+  }
+  return linkifyCountries(html, used);
+}
+
+const COUNTRY_NAMES: string[] = (countriesData as { countries: string[] }).countries
+  .filter((name) => name.length >= 4)
+  .sort((a, b) => b.length - a.length);
+
+/** Link country names to their country pages, e.g. United Kingdom. */
+export function linkifyCountries(html: string, used: Set<string>): string {
+  for (const name of COUNTRY_NAMES) {
+    const key = `country:${name}`;
+    if (used.has(key)) continue;
+    const pattern = new RegExp(`(?<![\\w>/-])(${escapeRegExp(escapeHtml(name))})(?![\\w-])`);
+    if (pattern.test(html)) {
+      html = html.replace(pattern, `<a class="entity-link" href="${withBase(`/countries/${slugify(name)}/`)}">$1</a>`);
+      used.add(key);
     }
   }
   return html;
