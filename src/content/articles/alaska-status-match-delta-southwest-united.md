@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Alaska_Boeing_737-900ER_N285AK_on_final_approach_to_Boston_April_2025_1.jpg/1280px-Alaska_Boeing_737-900ER_N285AK_on_final_approach_to_Boston_April_2025_1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Alaska_Boeing_737-900ER_N285AK_on_final_approach_to_Boston_April_2025_1.jpg/800px-Alaska_Boeing_737-900ER_N285AK_on_final_approach_to_Boston_April_2025_1.jpg"
   alt: "An Alaska Airlines Boeing 737-900ER on final approach to Boston Logan International Airport"
   credit: "4300streetcar via Wikimedia Commons"
   licence: "CC BY 4.0"

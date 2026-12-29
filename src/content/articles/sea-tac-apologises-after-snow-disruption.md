@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Alaska_Airlines_planes_at_Sea-Tac.jpg/1280px-Alaska_Airlines_planes_at_Sea-Tac.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Alaska_Airlines_planes_at_Sea-Tac.jpg/800px-Alaska_Airlines_planes_at_Sea-Tac.jpg"
   alt: "Alaska Airlines aircraft parked at gates at Seattle-Tacoma International Airport"
   credit: "SounderBruce via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

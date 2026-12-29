@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/EVA_Air_Boeing_787-9_B-17889_departing_Taoyuan_February_2026_1.jpg/1280px-EVA_Air_Boeing_787-9_B-17889_departing_Taoyuan_February_2026_1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/EVA_Air_Boeing_787-9_B-17889_departing_Taoyuan_February_2026_1.jpg/800px-EVA_Air_Boeing_787-9_B-17889_departing_Taoyuan_February_2026_1.jpg"
   alt: "An EVA Air Boeing 787-9 departing Taiwan Taoyuan International Airport"
   credit: "4300streetcar via Wikimedia Commons"
   licence: "CC BY 4.0"

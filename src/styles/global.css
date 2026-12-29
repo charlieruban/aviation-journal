@@ -377,3 +377,14 @@ body{font-family:var(--sans);letter-spacing:-.012em}
 }
 .standfirst,.lede,.article-standfirst{letter-spacing:-.012em}
 @media (max-width:560px){.article-body{font-size:1.06rem;line-height:1.68}}
+
+/* Solid sticky header: no text ghosting while scrolling */
+.site-header{
+  background:#fafaf8;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+}
+:root[data-theme=dark] .site-header{background:#0d1017}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .site-header{background:#0d1017}
+}

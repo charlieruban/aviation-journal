@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Air_Canada_-_Boeing_787-9_-_Toronto_to_Seoul_-_20230615_-_02.jpg/1280px-Air_Canada_-_Boeing_787-9_-_Toronto_to_Seoul_-_20230615_-_02.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Air_Canada_-_Boeing_787-9_-_Toronto_to_Seoul_-_20230615_-_02.jpg/800px-Air_Canada_-_Boeing_787-9_-_Toronto_to_Seoul_-_20230615_-_02.jpg"
   alt: "An Air Canada Boeing 787-9 Dreamliner in flight"
   credit: "Sikander Iqbal via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

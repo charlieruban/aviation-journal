@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/N211BZ_-_KHPN_-_1-10-23.jpg/1280px-N211BZ_-_KHPN_-_1-10-23.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/N211BZ_-_KHPN_-_1-10-23.jpg/800px-N211BZ_-_KHPN_-_1-10-23.jpg"
   alt: "A blue Breeze Airways Airbus A220 arriving at the terminal at Westchester County Airport"
   credit: "Dave Montiverdi via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

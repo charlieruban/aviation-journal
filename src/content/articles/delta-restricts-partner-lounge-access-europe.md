@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Delta_Air_Lines_A330-323_%28N809NW%29_landing_at_Amsterdam_Airport_Schiphol_%281%29.jpg/1280px-Delta_Air_Lines_A330-323_%28N809NW%29_landing_at_Amsterdam_Airport_Schiphol_%281%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Delta_Air_Lines_A330-323_%28N809NW%29_landing_at_Amsterdam_Airport_Schiphol_%281%29.jpg/800px-Delta_Air_Lines_A330-323_%28N809NW%29_landing_at_Amsterdam_Airport_Schiphol_%281%29.jpg"
   alt: "A Delta Air Lines Airbus A330 landing at Amsterdam Airport Schiphol"
   credit: "Gietje via Wikimedia Commons"
   licence: "Public domain"

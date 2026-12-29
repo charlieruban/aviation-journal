@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ryanair_UK_Boeing_737-800.jpg/1280px-Ryanair_UK_Boeing_737-800.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ryanair_UK_Boeing_737-800.jpg/800px-Ryanair_UK_Boeing_737-800.jpg"
   alt: "A Ryanair Boeing 737-800 aircraft in flight"
   credit: "Cameron Snape via Wikimedia Commons"
   licence: "CC0 1.0"

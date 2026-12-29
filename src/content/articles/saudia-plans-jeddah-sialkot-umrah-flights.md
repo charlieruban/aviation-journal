@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Saudia%2C_HZ-AQ28%2C_Airbus_A330-343_%2847637692041%29.jpg/1280px-Saudia%2C_HZ-AQ28%2C_Airbus_A330-343_%2847637692041%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Saudia%2C_HZ-AQ28%2C_Airbus_A330-343_%2847637692041%29.jpg/800px-Saudia%2C_HZ-AQ28%2C_Airbus_A330-343_%2847637692041%29.jpg"
   alt: "A Saudia Airbus A330 aircraft"
   credit: "Anna Zvereva from Tallinn, Estonia via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

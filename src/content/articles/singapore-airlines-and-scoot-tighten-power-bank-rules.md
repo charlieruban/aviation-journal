@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Singapore_Airlines_A350-900_%289V-SMK%29_landing_at_Melbourne_Airport.jpg/1280px-Singapore_Airlines_A350-900_%289V-SMK%29_landing_at_Melbourne_Airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Singapore_Airlines_A350-900_%289V-SMK%29_landing_at_Melbourne_Airport.jpg/800px-Singapore_Airlines_A350-900_%289V-SMK%29_landing_at_Melbourne_Airport.jpg"
   alt: "A Singapore Airlines Airbus A350-900 landing at Melbourne Airport"
   credit: "BriYYZ from Toronto, Canada via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

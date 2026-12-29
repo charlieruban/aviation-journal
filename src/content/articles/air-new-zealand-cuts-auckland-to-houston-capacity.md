@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Air_New_Zealand%2C_Boeing_787-9%2C_ZK-NZF_NRT_%2818139364859%29.jpg/1280px-Air_New_Zealand%2C_Boeing_787-9%2C_ZK-NZF_NRT_%2818139364859%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Air_New_Zealand%2C_Boeing_787-9%2C_ZK-NZF_NRT_%2818139364859%29.jpg/800px-Air_New_Zealand%2C_Boeing_787-9%2C_ZK-NZF_NRT_%2818139364859%29.jpg"
   alt: "An Air New Zealand Boeing 787-9 Dreamliner at Narita Airport"
   credit: "Masakatsu Ukon via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Turkish_Airlines%2C_TC-LSG%2C_Airbus_A321-271NX_%2849566615227%29.jpg/1280px-Turkish_Airlines%2C_TC-LSG%2C_Airbus_A321-271NX_%2849566615227%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Turkish_Airlines%2C_TC-LSG%2C_Airbus_A321-271NX_%2849566615227%29.jpg/800px-Turkish_Airlines%2C_TC-LSG%2C_Airbus_A321-271NX_%2849566615227%29.jpg"
   alt: "A Turkish Airlines Airbus A321neo in flight with landing gear down"
   credit: "Anna Zvereva from Tallinn, Estonia via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/British_Airways%2C_G-XWBA%2C_Airbus_A350-1041_%2849597221571%29.jpg/1280px-British_Airways%2C_G-XWBA%2C_Airbus_A350-1041_%2849597221571%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/British_Airways%2C_G-XWBA%2C_Airbus_A350-1041_%2849597221571%29.jpg/800px-British_Airways%2C_G-XWBA%2C_Airbus_A350-1041_%2849597221571%29.jpg"
   alt: "British Airways Airbus A350-1000 aircraft G-XWBA"
   credit: "Anna Zvereva from Tallinn, Estonia via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

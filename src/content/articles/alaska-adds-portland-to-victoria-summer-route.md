@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/N637QX_Horizon_Air_for_Alaska_Airlines_Embraer_175.jpg/1280px-N637QX_Horizon_Air_for_Alaska_Airlines_Embraer_175.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/N637QX_Horizon_Air_for_Alaska_Airlines_Embraer_175.jpg/800px-N637QX_Horizon_Air_for_Alaska_Airlines_Embraer_175.jpg"
   alt: "Horizon Air Embraer E175 N637QX in Alaska Airlines livery"
   credit: "Tomás Del Coro via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

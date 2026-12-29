@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Boeing_777-9_front_view.jpg/1280px-Boeing_777-9_front_view.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Boeing_777-9_front_view.jpg/800px-Boeing_777-9_front_view.jpg"
   alt: "Front view of a white Boeing 777-9 with landing gear down and lights on"
   credit: "AlexanderCraker via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Singapore_Airlines_9V-SKZ_Airbus_A380-841_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852284818666%29.jpg/1280px-Singapore_Airlines_9V-SKZ_Airbus_A380-841_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852284818666%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Singapore_Airlines_9V-SKZ_Airbus_A380-841_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852284818666%29.jpg/800px-Singapore_Airlines_9V-SKZ_Airbus_A380-841_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852284818666%29.jpg"
   alt: "Singapore Airlines Airbus A380 at Sydney Kingsford Smith International Airport"
   credit: "Mitchell R Hope via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

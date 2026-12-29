@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Emirates_%28A6-EVK%29_Airbus_A380-842_departing_Sydney_Airport.jpg/1280px-Emirates_%28A6-EVK%29_Airbus_A380-842_departing_Sydney_Airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Emirates_%28A6-EVK%29_Airbus_A380-842_departing_Sydney_Airport.jpg/800px-Emirates_%28A6-EVK%29_Airbus_A380-842_departing_Sydney_Airport.jpg"
   alt: "Emirates Airbus A380 A6-EVK departing Sydney Airport"
   credit: "Bidgee via Wikimedia Commons"
   licence: "CC BY-SA 3.0 AU"
