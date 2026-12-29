@@ -75,10 +75,10 @@ import { withBase } from '../lib/site';
         card.append(meta, heading, standfirst, details);
         results?.append(card);
       }
-      if (empty) empty.hidden = items.length !== 0;
+      if (empty) empty.hidden = !query || items.length !== 0;
       if (status) status.textContent = query
         ? `${items.length} ${items.length === 1 ? 'story' : 'stories'} found for “${query}”.`
-        : 'Type a word to search published Aviation Journal briefings.';
+        : '';
     }
 
     function runSearch() {
