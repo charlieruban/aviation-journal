@@ -356,3 +356,24 @@ h1{line-height:1.04}
   .article-body{font-size:1.14rem;line-height:1.72}
   .card{border-radius:24px}
 }
+
+/* Apple system typography throughout */
+:root{
+  --serif:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+body{font-family:var(--sans);letter-spacing:-.012em}
+.brand,h1,h2,h3,.card h2,.card h3,.article-shell h1{
+  font-family:var(--sans);
+  font-weight:750;
+  letter-spacing:-.028em;
+}
+.article-body{
+  font-family:var(--sans);
+  font-size:1.13rem;
+  line-height:1.72;
+  letter-spacing:-.01em;
+  font-weight:430;
+}
+.standfirst,.lede,.article-standfirst{letter-spacing:-.012em}
+@media (max-width:560px){.article-body{font-size:1.06rem;line-height:1.68}}
