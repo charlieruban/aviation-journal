@@ -8,9 +8,7 @@ const isCurrent = (path: string) => path === '/' ? current === '/' : current.sta
 <header class="site-header glass">
   <div class="header-inner">
     <a class="brand" href={withBase('/')} aria-label="Aviation Journal home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M2.5 12.8 21 3.5l-5.2 17-3.6-6.8-6.4 3.2 1.5-5.1-4.8 1Z" fill="currentColor"/></svg>
-      </span>
+      <img class="brand-logo" src={withBase('/logo.svg')} alt="" width="42" height="42" />
       <span>{SITE.name}<small>{SITE.tagline}</small></span>
     </a>
     <div class="header-actions">
