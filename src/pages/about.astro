@@ -3,13 +3,13 @@ import PageLayout from '../layouts/PageLayout.astro';
 import { SITE, withBase } from '../lib/site';
 ---
 <PageLayout title="About" description="About Aviation Journal and how its short aviation news briefings are prepared." path="/about/" draftNote>
-  <p>Aviation Journal is a world aviation news briefing website linked to the Aviation Journal Facebook Page.</p>
-  <p>We publish short original briefings in simple UK English so readers can understand important airline, airport, aircraft and route news quickly, mainly on mobile.</p>
+  <p>Aviation Journal brings you the latest airline, airport, aircraft and route news from around the world.</p>
+  <p>Every story is short, clear and easy to read, so you can catch up in under a minute.</p>
   <h2>How stories are prepared</h2>
-  <p>Each story is written in our own words from a named source. We include key facts, a short why it matters section, source credit and a link to the original report.</p>
-  <p>Nothing from an external source publishes automatically. Stories enter a draft review queue first and need human approval.</p>
+  <p>Each story is written in our own words, with the key facts, why it matters, and a link to the original report.</p>
+  <p>Stories are updated through the day as news develops.</p>
   <h2>Coverage</h2>
-  <p>Coverage is global, with particular attention to readers in the United States, United Kingdom, Australia, New Zealand, Canada and Ireland.</p>
+  <p>We cover the world, with extra attention to the United States, United Kingdom, Australia, New Zealand, Canada and Ireland.</p>
   {SITE.facebookUrl
     ? <p><a href={SITE.facebookUrl} rel="noopener noreferrer">Visit the Aviation Journal Facebook Page</a>.</p>
     : <p>The Facebook Page link will be added here when it is configured by the site owner.</p>}
