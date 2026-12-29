@@ -774,6 +774,72 @@
       "excludeMinorIncidentOnly": true,
       "requiresSecondSourceForSeriousClaims": true,
       "excludeIndiaDomestic": true
+    },
+    {
+      "id": "live-and-let’s-fly",
+      "name": "Live and Let’s Fly",
+      "homepageUrl": "https://liveandletsfly.com/",
+      "rssUrl": null,
+      "rssStatus": "not-verified-discover-from-site",
+      "enabled": false,
+      "priority": 18,
+      "maxItemsPerRun": 6,
+      "categories": [
+        "Airlines",
+        "Airports",
+        "Aircraft",
+        "Routes"
+      ],
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "guide",
+        "ranked",
+        "ranking",
+        "salary",
+        "history of",
+        "podcast",
+        "shopping",
+        "deal",
+        "quiz",
+        "opinion"
+      ],
+      "notes": "Added by Ventus on 2026-12-29. Discovery only; verify RSS, robots rules and terms before enabling. Original briefings only, link to original, no source images without a clear licence, exclude minor incident-only stories, serious claims need a second source, exclude India-domestic stories.",
+      "excludeMinorIncidentOnly": true,
+      "requiresSecondSourceForSeriousClaims": true,
+      "excludeIndiaDomestic": true
+    },
+    {
+      "id": "the-contrail",
+      "name": "The Contrail",
+      "homepageUrl": "https://www.thecontrail.org/",
+      "rssUrl": null,
+      "rssStatus": "not-verified-discover-from-site",
+      "enabled": false,
+      "priority": 18,
+      "maxItemsPerRun": 6,
+      "categories": [
+        "Airlines",
+        "Airports",
+        "Aircraft",
+        "Routes"
+      ],
+      "includeKeywords": [],
+      "excludeKeywords": [
+        "guide",
+        "ranked",
+        "ranking",
+        "salary",
+        "history of",
+        "podcast",
+        "shopping",
+        "deal",
+        "quiz",
+        "opinion"
+      ],
+      "notes": "Added by Ventus on 2026-12-29. Discovery only; verify RSS, robots rules and terms before enabling. Original briefings only, link to original, no source images without a clear licence, exclude minor incident-only stories, serious claims need a second source, exclude India-domestic stories.",
+      "excludeMinorIncidentOnly": true,
+      "requiresSecondSourceForSeriousClaims": true,
+      "excludeIndiaDomestic": true
     }
   ]
 }
