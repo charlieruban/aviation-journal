@@ -16,10 +16,6 @@ const structuredData = {
 };
 ---
 <BaseLayout title={SITE.name} description={SITE.description} path="/" structuredData={structuredData}>
-  <section class="hero">
-    <p class="eyebrow">Latest aviation news</p>
-    <h1>World aviation news, explained simply.</h1>
-    <p class="lede">Short original briefings on airlines, airports, aircraft and routes. Every story credits its source and links to the original report.</p>
-  </section>
-  <StoryFeed articles={ordered} featuredFirst emptyTitle="No stories yet." emptyText="The first checked briefings will appear here after human review." />
+  <h1 class="sr-only">Latest world aviation news</h1>
+  <StoryFeed articles={ordered} emptyTitle="No stories yet." emptyText="The first checked briefings will appear here after human review." />
 </BaseLayout>
