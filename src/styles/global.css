@@ -216,3 +216,143 @@ main{width:100%}
   body,.card,.hero,.article-shell{animation:none!important}
   .card,.card-image img,.chip,.button,.icon-button,.pill,.tag{transition:none!important}
 }
+
+/* Modern classic redesign: editorial serif + iPhone-style liquid glass */
+:root{
+  --bg1:#f4f1ea;--bg2:#eef2f5;--bg3:#f7efe6;
+  --text:#16181d;--muted:#5d6470;
+  --accent:#0a5cff;--accent-strong:#0648c9;
+  --surface:rgba(255,255,255,.58);
+  --header-surface:rgba(250,250,248,.86);
+  --surface-solid:rgba(255,255,255,.92);
+  --surface-soft:rgba(255,255,255,.48);
+  --border:rgba(255,255,255,.72);
+  --shadow:0 18px 50px rgba(31,38,52,.13),inset 0 1px 0 rgba(255,255,255,.85);
+  --radius:28px;
+  --serif:"New York",Charter,"Iowan Old Style",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display",Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+:root[data-theme=dark]{
+  --bg1:#0b0d12;--bg2:#101623;--bg3:#17131c;
+  --text:#f4f5f7;--muted:#a7aeba;
+  --accent:#5ea2ff;--accent-strong:#9cc4ff;
+  --surface:rgba(28,32,42,.55);
+  --header-surface:rgba(13,16,23,.86);
+  --surface-solid:rgba(22,26,35,.94);
+  --surface-soft:rgba(255,255,255,.08);
+  --border:rgba(255,255,255,.16);
+  --shadow:0 18px 50px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.14);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg1:#0b0d12;--bg2:#101623;--bg3:#17131c;
+    --text:#f4f5f7;--muted:#a7aeba;
+    --accent:#5ea2ff;--accent-strong:#9cc4ff;
+    --surface:rgba(28,32,42,.55);
+    --header-surface:rgba(13,16,23,.86);
+    --surface-solid:rgba(22,26,35,.94);
+    --surface-soft:rgba(255,255,255,.08);
+    --border:rgba(255,255,255,.16);
+    --shadow:0 18px 50px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.14);
+  }
+}
+body{
+  font-family:var(--sans);
+  font-size:17px;
+  letter-spacing:-.011em;
+  background:
+    radial-gradient(900px 560px at 8% -8%,rgba(125,184,255,.38),transparent 62%),
+    radial-gradient(820px 520px at 96% 2%,rgba(255,190,150,.34),transparent 60%),
+    radial-gradient(760px 620px at 55% 108%,rgba(160,230,205,.30),transparent 62%),
+    linear-gradient(155deg,var(--bg1),var(--bg2) 52%,var(--bg3));
+  background-attachment:fixed;
+}
+body::before{
+  background:
+    radial-gradient(560px 360px at 18% 12%,rgba(255,255,255,.5),transparent 65%),
+    radial-gradient(520px 340px at 88% 22%,rgba(170,205,255,.32),transparent 65%);
+}
+.glass,.card,.empty,.country-tools,.key-facts{
+  background:linear-gradient(145deg,rgba(255,255,255,.66),rgba(255,255,255,.34));
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(24px) saturate(1.7);
+  -webkit-backdrop-filter:blur(24px) saturate(1.7);
+}
+:root[data-theme=dark] .glass,:root[data-theme=dark] .card,:root[data-theme=dark] .empty,:root[data-theme=dark] .country-tools,:root[data-theme=dark] .key-facts{
+  background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.045));
+}
+.site-header{
+  background:var(--header-surface);
+  backdrop-filter:blur(28px) saturate(1.8);
+  -webkit-backdrop-filter:blur(28px) saturate(1.8);
+  border-bottom:1px solid var(--border);
+  box-shadow:0 10px 36px rgba(31,38,52,.10),inset 0 1px 0 rgba(255,255,255,.7);
+}
+.brand{font-family:var(--serif);font-size:1.28rem;font-weight:700;letter-spacing:-.02em}
+.brand small{font-family:var(--sans);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.brand-mark{
+  background:linear-gradient(145deg,#2f7bff,#7b5cff);
+  border-radius:13px;
+  box-shadow:0 8px 22px rgba(47,123,255,.35),inset 0 1px 0 rgba(255,255,255,.55);
+}
+h1,h2,.card h2,.card h3,.article-shell h1{
+  font-family:var(--serif);
+  font-weight:700;
+  letter-spacing:-.022em;
+  text-wrap:balance;
+}
+h1{line-height:1.04}
+.card h2,.card h3{font-size:1.42rem;line-height:1.14}
+.card.featured h2{font-size:clamp(2rem,5.4vw,3.1rem);line-height:1.04}
+.standfirst,.lede,.article-standfirst{font-size:1.06rem;line-height:1.55;color:var(--muted)}
+.eyebrow{color:var(--accent-strong);letter-spacing:.16em}
+.chip,.button,.icon-button,.pill,.tag{
+  background:linear-gradient(145deg,rgba(255,255,255,.62),rgba(255,255,255,.34));
+  border:1px solid var(--border);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 6px 18px rgba(31,38,52,.07);
+  backdrop-filter:blur(18px) saturate(1.6);
+  -webkit-backdrop-filter:blur(18px) saturate(1.6);
+  font-weight:650;
+}
+:root[data-theme=dark] .chip,:root[data-theme=dark] .button,:root[data-theme=dark] .icon-button,:root[data-theme=dark] .pill,:root[data-theme=dark] .tag{
+  background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.05));
+}
+.chip[aria-current=page],.button.primary{
+  background:linear-gradient(145deg,#2f7bff,#6a5cff);
+  border-color:transparent;color:#fff;
+  box-shadow:0 10px 26px rgba(47,123,255,.32),inset 0 1px 0 rgba(255,255,255,.5);
+}
+.card{border-radius:28px}
+.card-image{border-radius:20px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.meta{font-size:.86rem;letter-spacing:.005em}
+.pill.category{color:var(--accent-strong);text-transform:uppercase;letter-spacing:.07em;font-size:.74rem}
+.article-shell,.page-shell{
+  background:linear-gradient(160deg,rgba(255,255,255,.82),rgba(255,255,255,.62));
+  border:1px solid var(--border);
+  border-radius:32px;
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(26px) saturate(1.55);
+  -webkit-backdrop-filter:blur(26px) saturate(1.55);
+}
+:root[data-theme=dark] .article-shell,:root[data-theme=dark] .page-shell{
+  background:linear-gradient(160deg,rgba(30,35,47,.88),rgba(20,24,33,.82));
+}
+.article-body{font-family:var(--serif);font-size:1.22rem;line-height:1.78;letter-spacing:-.006em}
+.article-body p{margin:0 0 1.35em}
+.key-facts{border-radius:24px}
+.key-facts h2,.why h2{font-family:var(--sans);letter-spacing:-.015em}
+.site-footer{
+  background:var(--header-surface);
+  backdrop-filter:blur(24px) saturate(1.6);
+  -webkit-backdrop-filter:blur(24px) saturate(1.6);
+  border-top:1px solid var(--border);
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .brand{font-size:1.12rem}
+  .card h2,.card h3{font-size:1.3rem}
+  .card.featured h2{font-size:1.85rem}
+  .article-body{font-size:1.14rem;line-height:1.72}
+  .card{border-radius:24px}
+}
