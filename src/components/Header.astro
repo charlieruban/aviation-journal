@@ -19,6 +19,21 @@ const isCurrent = (path: string) => path === '/' ? current === '/' : current.sta
       <button class="icon-button" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
         <span data-theme-label>Dark</span>
       </button>
+      <div class="menu-wrap">
+        <button class="icon-button menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <nav class="site-menu glass" id="site-menu" data-site-menu aria-label="Site menu" hidden>
+          <a href={withBase('/about/')}>About</a>
+          <a href={withBase('/contact/')}>Contact</a>
+          <a href={withBase('/privacy/')}>Privacy</a>
+          <a href={withBase('/terms/')}>Terms</a>
+          <a href={withBase('/corrections/')}>Corrections</a>
+          <a href={withBase('/sources/')}>Sources</a>
+          {SITE.facebookUrl && <a href={SITE.facebookUrl} rel="noopener noreferrer">Facebook Page</a>}
+          <a href={withBase('/rss.xml')}>RSS</a>
+        </nav>
+      </div>
     </div>
   </div>
   <nav class="category-bar" aria-label="Main categories">

@@ -388,3 +388,54 @@ body{font-family:var(--sans);letter-spacing:-.012em}
 @media (prefers-color-scheme:dark){
   :root:not([data-theme=light]) .site-header{background:#0d1017}
 }
+
+/* Dark theme polish and top-right menu */
+.chip[aria-current=page]{color:#fff!important}
+:root[data-theme=dark] .chip[aria-current=page],
+:root[data-theme=dark] .button.primary{color:#fff!important}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .chip[aria-current=page],
+  :root:not([data-theme=light]) .button.primary{color:#fff!important}
+}
+:root[data-theme=dark]{
+  --bg1:#0a0e16;--bg2:#0e1422;--bg3:#14101f;
+  --muted:#b3bdcc;
+  --border:rgba(255,255,255,.20);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg1:#0a0e16;--bg2:#0e1422;--bg3:#14101f;
+    --muted:#b3bdcc;
+    --border:rgba(255,255,255,.20);
+  }
+}
+:root[data-theme=dark] .glass,:root[data-theme=dark] .card,:root[data-theme=dark] .empty,:root[data-theme=dark] .country-tools,:root[data-theme=dark] .key-facts{
+  background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.06));
+}
+.menu-wrap{position:relative}
+.menu-button{width:48px;padding:0}
+.menu-lines{display:grid;gap:5px;width:20px}
+.menu-lines span{display:block;height:2.5px;border-radius:999px;background:currentColor}
+.site-menu{
+  position:absolute;right:0;top:calc(100% + 10px);z-index:80;
+  min-width:220px;padding:10px;border-radius:22px;display:grid;gap:2px;
+  animation:cardIn .28s ease both;
+}
+.site-menu[hidden]{display:none!important}
+.site-menu a{
+  color:var(--text);text-decoration:none;font-weight:650;
+  padding:12px 14px;border-radius:14px;min-height:44px;display:flex;align-items:center;
+}
+.site-menu a:hover{background:var(--surface-soft)}
+:root[data-theme=dark] .site-menu{
+  background:linear-gradient(145deg,rgba(38,45,62,.96),rgba(22,27,39,.96));
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .site-menu{
+    background:linear-gradient(145deg,rgba(38,45,62,.96),rgba(22,27,39,.96));
+  }
+}
+@media (max-width:560px){
+  .site-menu{min-width:200px}
+  .header-actions .icon-button{padding:8px 11px}
+}
