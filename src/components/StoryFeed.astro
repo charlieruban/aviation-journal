@@ -8,11 +8,13 @@ const { articles, featuredFirst = false, emptyTitle = 'No stories yet.', emptyTe
   <div class="empty glass"><strong>{emptyTitle}</strong>{emptyText}</div>
 ) : (
   <section aria-label="Stories">
-    <div class="feed" data-load-more-list data-page-size="12">
+    <div class="feed" data-load-more-list data-page-size="9">
       {articles.map((article, index) => <StoryCard article={article} featured={featuredFirst && index === 0} />)}
     </div>
     <div class="load-more-wrap" data-load-more-wrap hidden>
+      <p class="feed-status" data-feed-status aria-live="polite">Keep scrolling for more stories</p>
       <button class="button primary" type="button">Load more stories</button>
+      <div class="feed-sentinel" data-feed-sentinel aria-hidden="true"></div>
     </div>
   </section>
 )}

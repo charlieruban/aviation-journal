@@ -104,10 +104,25 @@ document.querySelectorAll<HTMLElement>('[data-load-more-list]').forEach((list) =
   const button = wrap?.querySelector<HTMLButtonElement>('button');
   if (!button || cards.length <= pageSize) return;
   let shown = pageSize;
+  const status = wrap?.querySelector<HTMLElement>('[data-feed-status]');
+  const sentinel = wrap?.querySelector<HTMLElement>('[data-feed-sentinel]');
   const apply = () => {
     cards.forEach((card, index) => { card.hidden = index >= shown; });
-    if (wrap) wrap.hidden = shown >= cards.length;
+    if (wrap) wrap.hidden = false;
+    button.hidden = shown >= cards.length;
+    if (status) status.textContent = shown >= cards.length ? 'You are up to date. New stories will appear here.' : 'Keep scrolling for more stories';
+  };
+  const revealMore = () => {
+    if (shown >= cards.length) return;
+    shown = Math.min(cards.length, shown + pageSize);
+    apply();
   };
   apply();
-  button.addEventListener('click', () => { shown += pageSize; apply(); });
+  button.addEventListener('click', revealMore);
+  if (sentinel && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) revealMore();
+    }, { rootMargin: '900px 0px' });
+    observer.observe(sentinel);
+  }
 });

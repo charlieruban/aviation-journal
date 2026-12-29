@@ -18,7 +18,7 @@ const { article } = Astro.props;
 const d = article.data;
 const { Content } = await render(article);
 const all = await getVisibleArticles();
-const related = relatedArticles(article, all);
+const related = [...relatedArticles(article, all), ...all.filter((item) => item.data.slug !== d.slug && !relatedArticles(article, all).some((rel) => rel.data.slug === item.data.slug))];
 const path = articlePath(article);
 const href = withBase(path);
 const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
@@ -118,7 +118,7 @@ const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbD
 
   {related.length > 0 && (
     <section aria-labelledby="related-heading">
-      <h2 id="related-heading">Related stories</h2>
+      <h2 id="related-heading">Keep reading</h2>
       <StoryFeed articles={related} />
     </section>
   )}
