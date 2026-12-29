@@ -439,3 +439,8 @@ body{font-family:var(--sans);letter-spacing:-.012em}
   .site-menu{min-width:200px}
   .header-actions .icon-button{padding:8px 11px}
 }
+.site-header.glass{background:var(--header-surface)!important}
+:root[data-theme=dark] .site-header.glass{background:#0d1017!important}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .site-header.glass{background:#0d1017!important}
+}
