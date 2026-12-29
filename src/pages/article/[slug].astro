@@ -40,8 +40,11 @@ const articleData = d.status === 'published' ? {
   description: d.standfirst,
   datePublished: d.publishedAt.toISOString(),
   dateModified: (d.updatedAt || d.publishedAt).toISOString(),
-  author: { '@type': 'Organization', name: d.author },
-  publisher: { '@type': 'Organization', name: SITE.name },
+  author: { '@type': 'Organization', name: d.author, url: absoluteUrl('/about/', Astro.site) },
+  publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/favicon.svg', Astro.site) } },
+  inLanguage: 'en-GB',
+  isAccessibleForFree: true,
+  wordCount: d.summary.split(/\s+/).length,
   mainEntityOfPage: absoluteUrl(path, Astro.site),
   articleSection: d.category,
   keywords: d.tags.join(', '),
@@ -50,7 +53,7 @@ const articleData = d.status === 'published' ? {
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
-  ogType="article" image={d.image?.src} structuredData={structuredData}>
+  ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
   <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: d.category, path: `/${slugify(d.category)}/` }, { label: d.title }]} />
   <article class="article-shell">
     <div class="meta" style="margin:0;padding:0">

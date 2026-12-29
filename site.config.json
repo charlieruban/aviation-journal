@@ -1,9 +1,9 @@
 {
   "name": "Aviation Journal",
   "tagline": "World aviation news, explained simply.",
-  "description": "Short original briefings on airlines, airports, aircraft and routes around the world, written in simple UK English.",
-  "siteUrl": "https://example.com",
-  "basePath": "/",
+  "description": "Latest world aviation news in simple UK English: short original briefings on airlines, airports, aircraft and routes, updated through the day with source credits.",
+  "siteUrl": "https://charlieruban.github.io",
+  "basePath": "/aviation-journal/",
   "facebookUrl": "",
   "contactEmail": "",
   "gaMeasurementId": "",

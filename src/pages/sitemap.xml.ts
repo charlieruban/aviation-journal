@@ -5,8 +5,8 @@ import { CATEGORIES, absoluteUrl, slugify } from '../lib/site';
 
 export const GET: APIRoute = async ({ site }) => {
   const articles = await getPublishedArticles();
-  const urls = new Map<string, string | undefined>();
-  const add = (path: string, lastmod?: Date) => urls.set(path, lastmod?.toISOString());
+  const urls = new Map<string, { lastmod?: string; image?: string; imageTitle?: string }>();
+  const add = (path: string, lastmod?: Date, image?: string, imageTitle?: string) => urls.set(path, { lastmod: lastmod?.toISOString(), image, imageTitle });
   add('/');
   for (const path of ['/about/', '/contact/', '/privacy/', '/terms/', '/corrections/', '/sources/']) add(path);
   if (articles.length > 0) add('/countries/');
@@ -20,11 +20,11 @@ export const GET: APIRoute = async ({ site }) => {
   }
   const tags = new Set<string>();
   for (const article of articles) {
-    add(articlePath(article), article.data.updatedAt || article.data.publishedAt);
+    add(articlePath(article), article.data.updatedAt || article.data.publishedAt, article.data.image?.src, article.data.title);
     for (const tag of article.data.tags) if (isListingTag(tag)) tags.add(slugify(tag));
   }
   for (const tag of tags) add(`/tags/${tag}/`);
-  const body = [...urls.entries()].map(([path, lastmod]) => `<url><loc>${escapeXml(absoluteUrl(path, site))}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n');
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>`;
+  const body = [...urls.entries()].map(([path, entry]) => `<url><loc>${escapeXml(absoluteUrl(path, site))}</loc>${entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''}${entry.image ? `<image:image><image:loc>${escapeXml(entry.image.startsWith('http') ? entry.image : absoluteUrl(entry.image, site))}</image:loc><image:title>${escapeXml(entry.imageTitle || '')}</image:title></image:image>` : ''}</url>`).join('\n');
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${body}\n</urlset>`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 };

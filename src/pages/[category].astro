@@ -15,10 +15,10 @@ const { category } = Astro.props;
 const articles = (await getVisibleArticles()).filter((a) => a.data.category === category);
 const publishedCount = (await getPublishedArticles()).filter((a) => a.data.category === category).length;
 const descriptions: Record<string, string> = {
-  Airlines: 'Airline news briefings in simple UK English, with source credits and links to original reports.',
-  Airports: 'Airport news briefings in simple UK English, with source credits and links to original reports.',
-  Aircraft: 'Aircraft news briefings in simple UK English, with source credits and links to original reports.',
-  Routes: 'Airline route news briefings in simple UK English, with source credits and links to original reports.'
+  Airlines: 'Latest airline news in simple UK English: short original briefings on flights, fares, disruption and airline plans, with source credits and links to original reports.',
+  Airports: 'Latest airport news in simple UK English: short original briefings on delays, terminals, security and airport plans, with source credits and links to original reports.',
+  Aircraft: 'Latest aircraft news in simple UK English: short original briefings on new planes, fleets and deliveries, with source credits and links to original reports.',
+  Routes: 'Latest airline route news in simple UK English: new flights, route changes and seasonal services, with source credits and links to original reports.'
 };
 const path = `/${slugify(category)}/`;
 const structuredData = {
@@ -29,7 +29,7 @@ const structuredData = {
   ]
 };
 ---
-<BaseLayout title={category} description={descriptions[category]} path={path} noindex={publishedCount === 0} structuredData={structuredData}>
+<BaseLayout title={`${category} news`} description={descriptions[category]} path={path} noindex={publishedCount === 0} structuredData={structuredData}>
   <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: category }]} />
   <section class="hero">
     <p class="eyebrow">Category</p>
