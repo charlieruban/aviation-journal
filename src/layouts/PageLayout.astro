@@ -9,7 +9,6 @@ const { title, description, path, draftNote = false } = Astro.props;
   <article class="page-shell">
     <p class="eyebrow">Aviation Journal</p>
     <h1>{title}</h1>
-    {draftNote && <p class="draft-note"><strong>Draft for review.</strong> This page is plain English draft text for the site owner to review. It is not legal advice.</p>}
     <slot />
   </article>
 </BaseLayout>
