@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Etihad_Airways%2C_A6-AEI%2C_Airbus_A321-231_%2847584656712%29.jpg/800px-Etihad_Airways%2C_A6-AEI%2C_Airbus_A321-231_%2847584656712%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Etihad_Airways%2C_A6-AEI%2C_Airbus_A321-231_%2847584656712%29.jpg/640px-Etihad_Airways%2C_A6-AEI%2C_Airbus_A321-231_%2847584656712%29.jpg"
   alt: "An Etihad Airways Airbus A321 taxiing at an airport"
   credit: "Anna Zvereva from Tallinn, Estonia via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

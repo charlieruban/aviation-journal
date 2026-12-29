@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Emirates_A350_%28A6-EXA%29.png/800px-Emirates_A350_%28A6-EXA%29.png"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Emirates_A350_%28A6-EXA%29.png/640px-Emirates_A350_%28A6-EXA%29.png"
   alt: "Emirates Airbus A350 aircraft A6-EXA"
   credit: "Militia2220 via Wikimedia Commons"
   licence: "CC0 1.0 Universal Public Domain Dedication"

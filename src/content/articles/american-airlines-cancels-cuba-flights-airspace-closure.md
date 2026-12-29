@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: true
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/American_Airlines_-_N896NN_-_Boeing_737-823_-_San_Francisco_International_Airport-0720.jpg/800px-American_Airlines_-_N896NN_-_Boeing_737-823_-_San_Francisco_International_Airport-0720.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/American_Airlines_-_N896NN_-_Boeing_737-823_-_San_Francisco_International_Airport-0720.jpg/640px-American_Airlines_-_N896NN_-_Boeing_737-823_-_San_Francisco_International_Airport-0720.jpg"
   alt: "American Airlines Boeing 737-800 at San Francisco International Airport"
   credit: "\u00a9 Raimond Spekking via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

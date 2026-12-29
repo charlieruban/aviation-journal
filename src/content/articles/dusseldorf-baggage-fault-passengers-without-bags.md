@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Air_Berlin_Airbus_A320-200_D-ABDQ_DUS.jpg/800px-Air_Berlin_Airbus_A320-200_D-ABDQ_DUS.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Air_Berlin_Airbus_A320-200_D-ABDQ_DUS.jpg/640px-Air_Berlin_Airbus_A320-200_D-ABDQ_DUS.jpg"
   alt: "An Airbus A320-200 aircraft at Düsseldorf Airport"
   credit: "Arcturus via Wikimedia Commons"
   licence: "CC BY-SA 3.0"

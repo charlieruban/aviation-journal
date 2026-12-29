@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/WestJet_Snow_Calgary.jpg/800px-WestJet_Snow_Calgary.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/WestJet_Snow_Calgary.jpg/640px-WestJet_Snow_Calgary.jpg"
   alt: "A WestJet Boeing 737 at Calgary International Airport in winter"
   credit: "Acefitt via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

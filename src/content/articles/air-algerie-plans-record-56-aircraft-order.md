@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Airbus_A330neo_-_7T-VLA_from_Air_Alg%C3%A9rie_at_LFBT_airport.jpg/800px-Airbus_A330neo_-_7T-VLA_from_Air_Alg%C3%A9rie_at_LFBT_airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Airbus_A330neo_-_7T-VLA_from_Air_Alg%C3%A9rie_at_LFBT_airport.jpg/640px-Airbus_A330neo_-_7T-VLA_from_Air_Alg%C3%A9rie_at_LFBT_airport.jpg"
   alt: "Air Algérie Airbus A330neo 7T-VLA at Tarbes-Lourdes Pyrénées Airport"
   credit: "Hugo LUC via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

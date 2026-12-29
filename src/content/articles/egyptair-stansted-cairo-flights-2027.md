@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/EgyptAir_Boeing_737-866_SU-GCM_MUC_2015_01.jpg/800px-EgyptAir_Boeing_737-866_SU-GCM_MUC_2015_01.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/EgyptAir_Boeing_737-866_SU-GCM_MUC_2015_01.jpg/640px-EgyptAir_Boeing_737-866_SU-GCM_MUC_2015_01.jpg"
   alt: "An EgyptAir Boeing 737 departing Munich Airport"
   credit: "Julian Herzog via Wikimedia Commons"
   licence: "CC BY 4.0"

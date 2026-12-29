@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/AP-BID%2C_Boeing_777-300ER_of_Pakistan_International_Airlines_at_Manchester_Airport%2C_2008_%285649868483%29.jpg/800px-AP-BID%2C_Boeing_777-300ER_of_Pakistan_International_Airlines_at_Manchester_Airport%2C_2008_%285649868483%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/AP-BID%2C_Boeing_777-300ER_of_Pakistan_International_Airlines_at_Manchester_Airport%2C_2008_%285649868483%29.jpg/640px-AP-BID%2C_Boeing_777-300ER_of_Pakistan_International_Airlines_at_Manchester_Airport%2C_2008_%285649868483%29.jpg"
   alt: "Pakistan International Airlines Boeing 777-300ER AP-BID at Manchester Airport"
   credit: "Craig Sunter from Manchester, UK via Wikimedia Commons"
   licence: "CC BY 2.0"

@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Embraer_EMB-190-400_STD_E195-E2_%28C-GKQV%2C_cn_19020094%29_%282-3-2024%29.jpg/800px-Embraer_EMB-190-400_STD_E195-E2_%28C-GKQV%2C_cn_19020094%29_%282-3-2024%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Embraer_EMB-190-400_STD_E195-E2_%28C-GKQV%2C_cn_19020094%29_%282-3-2024%29.jpg/640px-Embraer_EMB-190-400_STD_E195-E2_%28C-GKQV%2C_cn_19020094%29_%282-3-2024%29.jpg"
   alt: "A Porter Airlines Embraer E195-E2 at Orlando International Airport"
   credit: "ZLEA via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

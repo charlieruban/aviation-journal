@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/AirSERBIA_Airbus_A330-202_YU-ARA_at_JFK_Airport_-_starboard.jpg/800px-AirSERBIA_Airbus_A330-202_YU-ARA_at_JFK_Airport_-_starboard.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/AirSERBIA_Airbus_A330-202_YU-ARA_at_JFK_Airport_-_starboard.jpg/640px-AirSERBIA_Airbus_A330-202_YU-ARA_at_JFK_Airport_-_starboard.jpg"
   alt: "An Air Serbia Airbus A330-200 at New York JFK Airport"
   credit: "Adam Moreira (AEMoreira042281) via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

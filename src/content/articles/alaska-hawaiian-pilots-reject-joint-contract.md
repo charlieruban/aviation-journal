@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/N378HA_Hawaiian_Airlines_2015_Airbus_A330-243_-_cn_1615_%22Kaukamalama%22_%2836159048652%29.jpg/800px-N378HA_Hawaiian_Airlines_2015_Airbus_A330-243_-_cn_1615_%22Kaukamalama%22_%2836159048652%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/N378HA_Hawaiian_Airlines_2015_Airbus_A330-243_-_cn_1615_%22Kaukamalama%22_%2836159048652%29.jpg/640px-N378HA_Hawaiian_Airlines_2015_Airbus_A330-243_-_cn_1615_%22Kaukamalama%22_%2836159048652%29.jpg"
   alt: "A Hawaiian Airlines Airbus A330-200 at Las Vegas airport"
   credit: "Tomás Del Coro via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

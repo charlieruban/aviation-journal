@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/N414AL_%40_BOS%2C_2022-06-09.jpg/800px-N414AL_%40_BOS%2C_2022-06-09.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/N414AL_%40_BOS%2C_2022-06-09.jpg/640px-N414AL_%40_BOS%2C_2022-06-09.jpg"
   alt: "American Airlines Airbus A321neo departing Boston Logan International Airport"
   credit: "Tim via Wikimedia Commons"
   licence: "CC0 1.0 Universal Public Domain Dedication"

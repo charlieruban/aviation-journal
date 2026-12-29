@@ -31,7 +31,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Arrecife-Airport.jpg/800px-Arrecife-Airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Arrecife-Airport.jpg/640px-Arrecife-Airport.jpg"
   alt: "César Manrique Airport on Lanzarote"
   credit: "Frank Härtelt via Wikimedia Commons"
   licence: "CC BY-SA 3.0"

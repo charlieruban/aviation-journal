@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/C-FNOH_AIRCRAFT_Boeing_787-9_Dreamliner_-1b.jpg/800px-C-FNOH_AIRCRAFT_Boeing_787-9_Dreamliner_-1b.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/C-FNOH_AIRCRAFT_Boeing_787-9_Dreamliner_-1b.jpg/640px-C-FNOH_AIRCRAFT_Boeing_787-9_Dreamliner_-1b.jpg"
   alt: "Air Canada Boeing 787-9 Dreamliner at Frankfurt Airport"
   credit: "Sg1959 via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/N284NV_Allegiant_Air_Airbus_A320-214.jpg/800px-N284NV_Allegiant_Air_Airbus_A320-214.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/N284NV_Allegiant_Air_Airbus_A320-214.jpg/640px-N284NV_Allegiant_Air_Airbus_A320-214.jpg"
   alt: "An Allegiant Air Airbus A320 at Las Vegas airport"
   credit: "Tomás Del Coro via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

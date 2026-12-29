@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Queens_Park_100519_gnangarra-111.jpg/800px-Queens_Park_100519_gnangarra-111.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Queens_Park_100519_gnangarra-111.jpg/640px-Queens_Park_100519_gnangarra-111.jpg"
   alt: "A Qantas Boeing 787-9 in special artwork livery flying against a clear sky"
   credit: "Photographs by Gnangarra...commons.wikimedia.org via Wikimedia Commons"
   licence: "CC BY 2.5 Australia"

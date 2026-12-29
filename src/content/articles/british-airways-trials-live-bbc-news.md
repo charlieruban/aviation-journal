@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/British_Airways%2C_G-ZBJH%2C_Boeing_787-8_Dreamliner.jpg/800px-British_Airways%2C_G-ZBJH%2C_Boeing_787-8_Dreamliner.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/British_Airways%2C_G-ZBJH%2C_Boeing_787-8_Dreamliner.jpg/640px-British_Airways%2C_G-ZBJH%2C_Boeing_787-8_Dreamliner.jpg"
   alt: "British Airways Boeing 787-8 Dreamliner aircraft G-ZBJH"
   credit: "Anna Zvereva via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

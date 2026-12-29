@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Orville_Wright_Federal_Building.jpg/800px-Orville_Wright_Federal_Building.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Orville_Wright_Federal_Building.jpg/640px-Orville_Wright_Federal_Building.jpg"
   alt: "The Orville Wright Federal Building in Washington, home of the Federal Aviation Administration"
   credit: "APK via Wikimedia Commons"
   licence: "CC BY 4.0"

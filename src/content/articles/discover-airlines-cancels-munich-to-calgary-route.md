@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Eurowings_Discover_A330_landing_in_Frankfurt.jpg/800px-Eurowings_Discover_A330_landing_in_Frankfurt.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Eurowings_Discover_A330_landing_in_Frankfurt.jpg/640px-Eurowings_Discover_A330_landing_in_Frankfurt.jpg"
   alt: "A Discover Airlines Airbus A330 landing at Frankfurt Airport"
   credit: "Gameplayzz via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

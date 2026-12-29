@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Airliners_Adelaide_2024_%2801%29.jpg/800px-Airliners_Adelaide_2024_%2801%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Airliners_Adelaide_2024_%2801%29.jpg/640px-Airliners_Adelaide_2024_%2801%29.jpg"
   alt: "Two airliners taxiing at Adelaide Airport in South Australia"
   credit: "Bahnfrend via Wikimedia Commons"
   licence: "CC BY-SA 4.0"
