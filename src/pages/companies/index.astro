@@ -3,12 +3,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { ENTITIES, entityPath } from '../../lib/entities';
 import { withBase } from '../../lib/site';
-const groups = [
+const allGroups: [string, typeof ENTITIES][] = [
   ['Airlines', ENTITIES.filter((e) => e.type === 'airline')],
   ['Aircraft manufacturers', ENTITIES.filter((e) => e.type === 'manufacturer')],
   ['Aircraft', ENTITIES.filter((e) => e.type === 'aircraft')],
   ['Airports', ENTITIES.filter((e) => e.type === 'airport')]
-].filter(([, items]) => items.length > 0);
+];
+const groups = allGroups.filter(([, items]) => items.length > 0);
 ---
 <BaseLayout title="Airlines, aircraft, airports and companies" description="Profiles of the airlines, aircraft, airports and aviation companies covered by Aviation Journal." path="/companies/">
   <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Companies' }]} />
