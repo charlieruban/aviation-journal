@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/QantasLink%2C_operated_by_National_Jet_Systems%2C_%28VH-X4A%29_Airbus_A220-300_taxiing_at_Canberra_Airport.jpg/640px-QantasLink%2C_operated_by_National_Jet_Systems%2C_%28VH-X4A%29_Airbus_A220-300_taxiing_at_Canberra_Airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/QantasLink%2C_operated_by_National_Jet_Systems%2C_%28VH-X4A%29_Airbus_A220-300_taxiing_at_Canberra_Airport.jpg/500px-QantasLink%2C_operated_by_National_Jet_Systems%2C_%28VH-X4A%29_Airbus_A220-300_taxiing_at_Canberra_Airport.jpg"
   alt: "A QantasLink Airbus A220-300 taxiing at Canberra Airport"
   credit: "Robert Myers via Wikimedia Commons"
   licence: "CC BY-SA 3.0 AU"

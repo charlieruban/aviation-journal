@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/HL8530%40PEK_%2820250104090732%29.jpg/640px-HL8530%40PEK_%2820250104090732%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/HL8530%40PEK_%2820250104090732%29.jpg/500px-HL8530%40PEK_%2820250104090732%29.jpg"
   alt: "Korean Air Airbus A321neo HL8530 landing at Beijing Capital Airport"
   credit: "N509FZ via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

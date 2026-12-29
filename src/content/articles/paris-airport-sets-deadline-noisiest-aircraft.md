@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jet_bridge%2C_Paris-Charles_de_Gaulle_Airport%2C_Roissy_%28SIAE2156%29.jpg/640px-Jet_bridge%2C_Paris-Charles_de_Gaulle_Airport%2C_Roissy_%28SIAE2156%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jet_bridge%2C_Paris-Charles_de_Gaulle_Airport%2C_Roissy_%28SIAE2156%29.jpg/500px-Jet_bridge%2C_Paris-Charles_de_Gaulle_Airport%2C_Roissy_%28SIAE2156%29.jpg"
   alt: "Air bridges at Terminal 2 of Paris Charles de Gaulle Airport"
   credit: "Matti Blume via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

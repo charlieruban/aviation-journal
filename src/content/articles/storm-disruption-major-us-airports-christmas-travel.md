@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Helsinki_Airport_in_the_snow_with_a_Finair_plane.jpg/640px-Helsinki_Airport_in_the_snow_with_a_Finair_plane.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Helsinki_Airport_in_the_snow_with_a_Finair_plane.jpg/500px-Helsinki_Airport_in_the_snow_with_a_Finair_plane.jpg"
   alt: "Finnair Airbus A350 at a snow-covered Helsinki Airport"
   credit: "FrogsLegs71 via Wikimedia Commons"
   licence: "CC BY-SA 3.0"

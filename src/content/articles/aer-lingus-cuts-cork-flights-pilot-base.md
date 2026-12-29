@@ -31,7 +31,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Aer_Lingus%2C_EI-LRC%2C_Airbus_A321-253NX_%2849585196473%29.jpg/640px-Aer_Lingus%2C_EI-LRC%2C_Airbus_A321-253NX_%2849585196473%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Aer_Lingus%2C_EI-LRC%2C_Airbus_A321-253NX_%2849585196473%29.jpg/500px-Aer_Lingus%2C_EI-LRC%2C_Airbus_A321-253NX_%2849585196473%29.jpg"
   alt: "An Aer Lingus Airbus A321neo aircraft"
   credit: "Anna Zvereva via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Delta_Boeing_757-200_N663DN_on_final_approach_to_Boston_Feb_2025_1.jpg/640px-Delta_Boeing_757-200_N663DN_on_final_approach_to_Boston_Feb_2025_1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Delta_Boeing_757-200_N663DN_on_final_approach_to_Boston_Feb_2025_1.jpg/500px-Delta_Boeing_757-200_N663DN_on_final_approach_to_Boston_Feb_2025_1.jpg"
   alt: "A Delta Air Lines Boeing 757-200 on final approach to Boston Logan International Airport"
   credit: "4300streetcar via Wikimedia Commons"
   licence: "CC BY 4.0"

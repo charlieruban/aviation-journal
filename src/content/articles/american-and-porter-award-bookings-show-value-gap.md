@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Porter_Airlines_%28Dash8-400%29_01.jpg/640px-Porter_Airlines_%28Dash8-400%29_01.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Porter_Airlines_%28Dash8-400%29_01.jpg/500px-Porter_Airlines_%28Dash8-400%29_01.jpg"
   alt: "A Porter Airlines Dash 8-400 turboprop landing at Billy Bishop Toronto City Airport"
   credit: "Fabian Roudra Baroi via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

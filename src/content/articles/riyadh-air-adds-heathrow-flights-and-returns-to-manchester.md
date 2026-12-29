@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/HZ-RXX_-_Boeing_787-9_Dreamliner_-_Riyadh_Air_LHR_010426.jpg/640px-HZ-RXX_-_Boeing_787-9_Dreamliner_-_Riyadh_Air_LHR_010426.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/HZ-RXX_-_Boeing_787-9_Dreamliner_-_Riyadh_Air_LHR_010426.jpg/500px-HZ-RXX_-_Boeing_787-9_Dreamliner_-_Riyadh_Air_LHR_010426.jpg"
   alt: "Riyadh Air Boeing 787-9 HZ-RXX at London Heathrow Airport"
   credit: "kitmasterbloke via Wikimedia Commons"
   licence: "CC BY 4.0"

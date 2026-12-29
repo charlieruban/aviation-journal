@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/AIR_INDIA_AIRBUS_A350-900_VT-JRH_%2854119910249%29.jpg/640px-AIR_INDIA_AIRBUS_A350-900_VT-JRH_%2854119910249%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/AIR_INDIA_AIRBUS_A350-900_VT-JRH_%2854119910249%29.jpg/500px-AIR_INDIA_AIRBUS_A350-900_VT-JRH_%2854119910249%29.jpg"
   alt: "Air India Airbus A350-900 VT-JRH in flight"
   credit: "simon butler from halesowen, uk via Wikimedia Commons"
   licence: "CC BY 2.0"

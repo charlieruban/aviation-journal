@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Delta_Airbus_A350-900_N501DN.jpg/640px-Delta_Airbus_A350-900_N501DN.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Delta_Airbus_A350-900_N501DN.jpg/500px-Delta_Airbus_A350-900_N501DN.jpg"
   alt: "A Delta Air Lines Airbus A350-900 aircraft in flight"
   credit: "N509FZ via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

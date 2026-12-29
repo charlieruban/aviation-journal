@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Swiss_Boeing_777-300_ER_20180513_3638.jpg/640px-Swiss_Boeing_777-300_ER_20180513_3638.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Swiss_Boeing_777-300_ER_20180513_3638.jpg/500px-Swiss_Boeing_777-300_ER_20180513_3638.jpg"
   alt: "SWISS Boeing 777-300ER HB-JNE landing at Zurich Airport"
   credit: "Premkudva via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

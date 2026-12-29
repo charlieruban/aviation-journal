@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/D-AIXO_Lufthansa_A359_MUC_%22Ulm%22_%2849033191421%29.jpg/640px-D-AIXO_Lufthansa_A359_MUC_%22Ulm%22_%2849033191421%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/D-AIXO_Lufthansa_A359_MUC_%22Ulm%22_%2849033191421%29.jpg/500px-D-AIXO_Lufthansa_A359_MUC_%22Ulm%22_%2849033191421%29.jpg"
   alt: "Lufthansa Airbus A350-900 D-AIXO taxiing at Munich Airport"
   credit: "TJDarmstadt via Wikimedia Commons"
   licence: "CC BY 2.0"

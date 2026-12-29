@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flair_737_MAX_8_1.jpg/640px-Flair_737_MAX_8_1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flair_737_MAX_8_1.jpg/500px-Flair_737_MAX_8_1.jpg"
   alt: "Flair Airlines Boeing 737 MAX 8 moving along an airport runway"
   credit: "AeroMcFly220 via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

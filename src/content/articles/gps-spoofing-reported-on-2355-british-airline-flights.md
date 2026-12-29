@@ -31,7 +31,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Virgin_Atlantic._G-VSPY%2C_Boeing_787-9_Dreamliner.jpg/640px-Virgin_Atlantic._G-VSPY%2C_Boeing_787-9_Dreamliner.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Virgin_Atlantic._G-VSPY%2C_Boeing_787-9_Dreamliner.jpg/500px-Virgin_Atlantic._G-VSPY%2C_Boeing_787-9_Dreamliner.jpg"
   alt: "A Virgin Atlantic Boeing 787-9 Dreamliner"
   credit: "Anna Zvereva via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

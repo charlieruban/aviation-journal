@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/20250407_Airbus_A330-343_of_VietJetAir_%28VN-A810%29_taking_off_from_SYD.jpg/640px-20250407_Airbus_A330-343_of_VietJetAir_%28VN-A810%29_taking_off_from_SYD.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/20250407_Airbus_A330-343_of_VietJetAir_%28VN-A810%29_taking_off_from_SYD.jpg/500px-20250407_Airbus_A330-343_of_VietJetAir_%28VN-A810%29_taking_off_from_SYD.jpg"
   alt: "VietJet Airbus A330-300 VN-A810 taking off from Sydney Airport"
   credit: "Windmemories via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

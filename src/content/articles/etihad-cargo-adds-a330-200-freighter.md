@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/A6-DDE_Etihad_Airways_Boeing_777-FFX_n62745_at_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands_pic1.JPG/640px-A6-DDE_Etihad_Airways_Boeing_777-FFX_n62745_at_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands_pic1.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/A6-DDE_Etihad_Airways_Boeing_777-FFX_n62745_at_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands_pic1.JPG/500px-A6-DDE_Etihad_Airways_Boeing_777-FFX_n62745_at_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands_pic1.JPG"
   alt: "An Etihad Cargo Boeing 777 freighter at Amsterdam Schiphol Airport"
   credit: "Alf van Beem via Wikimedia Commons"
   licence: "Public domain"
