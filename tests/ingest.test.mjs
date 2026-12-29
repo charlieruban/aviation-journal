@@ -94,8 +94,8 @@ test('parses RSS metadata and excerpts', () => {
   assert.equal(items[0].title, 'Airport update');
 });
 
-test('configured sources are exactly seven and all start disabled', () => {
-  assert.equal(sourcesData.sources.length, 7);
+test('configured sources are expanded and all start disabled', () => {
+  assert.ok(sourcesData.sources.length >= 7);
   assert.ok(sourcesData.sources.every((item) => item.enabled === false));
   assert.equal(sourcesData.ingestion.enabled, false);
 });

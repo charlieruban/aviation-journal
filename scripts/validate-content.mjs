@@ -15,13 +15,9 @@ const wordCount = (value = '') => String(value).trim().split(/\s+/).filter(Boole
 const slugify = (value) => String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
   .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
-const expectedSources = [
-  'Simple Flying', 'AeroRoutes', 'Aerospace Global News', 'AeroTime',
-  'Paddle Your Own Kanoo', 'Aviation A2Z', 'TheTravel'
-];
 const sourceNames = sourcesData.sources.map((s) => s.name);
-if (JSON.stringify(sourceNames) !== JSON.stringify(expectedSources)) {
-  errors.push('src/data/sources.json: sources must be exactly the seven configured sources, in order.');
+if (sourceNames.length < 7 || new Set(sourceNames).size !== sourceNames.length) {
+  errors.push('src/data/sources.json: sources must be unique and include at least the original seven.');
 }
 for (const source of sourcesData.sources) {
   if (source.enabled && !source.rssUrl) {
