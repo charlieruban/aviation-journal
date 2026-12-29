@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Southwest_Boeing_737-8_MAX_N8976K_BWI_MD1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Southwest_Boeing_737-8_MAX_N8976K_BWI_MD1.jpg/1280px-Southwest_Boeing_737-8_MAX_N8976K_BWI_MD1.jpg"
   alt: "A Southwest Airlines Boeing 737 MAX 8 taking off from Baltimore-Washington International Airport"
   credit: "Acroterion via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

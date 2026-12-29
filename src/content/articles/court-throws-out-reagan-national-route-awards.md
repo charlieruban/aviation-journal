@@ -31,7 +31,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/d/de/Southwest_737s_parked_at_Terminal_A_at_DCA_%2839815401742%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Southwest_737s_parked_at_Terminal_A_at_DCA_%2839815401742%29.jpg/1280px-Southwest_737s_parked_at_Terminal_A_at_DCA_%2839815401742%29.jpg"
   alt: "Southwest Airlines Boeing 737 aircraft parked at Terminal A at Ronald Reagan Washington National Airport"
   credit: "airbus777 from Washington, DC, USA via Wikimedia Commons"
   licence: "CC BY 2.0"

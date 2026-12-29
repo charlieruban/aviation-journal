@@ -31,7 +31,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/1/13/Brussels_Airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Brussels_Airport.jpg/1280px-Brussels_Airport.jpg"
   alt: "Brussels Airport terminal building"
   credit: "-jvl- via Wikimedia Commons"
   licence: "CC BY 2.0"

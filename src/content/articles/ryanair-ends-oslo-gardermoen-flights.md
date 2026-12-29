@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/3/36/Hamburg_Airport_Ryanair_Boeing_737-8200_MAX_EI-HGZ_%28DSC06013%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Hamburg_Airport_Ryanair_Boeing_737-8200_MAX_EI-HGZ_%28DSC06013%29.jpg/1280px-Hamburg_Airport_Ryanair_Boeing_737-8200_MAX_EI-HGZ_%28DSC06013%29.jpg"
   alt: "A Ryanair Boeing 737-8200 MAX at Hamburg Airport"
   credit: "MarcelX42 via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

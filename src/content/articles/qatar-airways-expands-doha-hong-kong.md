@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/4/41/Qatar_Airways%2C_A7-ALP%2C_Airbus_A350-941_%2847625645911%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Qatar_Airways%2C_A7-ALP%2C_Airbus_A350-941_%2847625645911%29.jpg/1280px-Qatar_Airways%2C_A7-ALP%2C_Airbus_A350-941_%2847625645911%29.jpg"
   alt: "A Qatar Airways Airbus A350-900 on final approach"
   credit: "Anna Zvereva from Tallinn, Estonia via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

@@ -31,7 +31,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/e/e4/American_Airlines_Boeing_737-823_%28N951AA%29_at_Miami_International_Airport.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/American_Airlines_Boeing_737-823_%28N951AA%29_at_Miami_International_Airport.jpg/1280px-American_Airlines_Boeing_737-823_%28N951AA%29_at_Miami_International_Airport.jpg"
   alt: "An American Airlines Boeing 737 on the ground at Miami International Airport at night"
   credit: "Venkat Mangudi via Wikimedia Commons"
   licence: "CC BY 2.0"

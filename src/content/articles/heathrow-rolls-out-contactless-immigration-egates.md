@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/7/70/London_Heathrow_Airport_-_Terminal_Two_%28geograph_5244392%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/London_Heathrow_Airport_-_Terminal_Two_%28geograph_5244392%29.jpg/1280px-London_Heathrow_Airport_-_Terminal_Two_%28geograph_5244392%29.jpg"
   alt: "The exterior of Terminal 2 at London Heathrow Airport"
   credit: "Lewis Clarke / London Heathrow Airport : Terminal Two / CC BY-SA 2.0 via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

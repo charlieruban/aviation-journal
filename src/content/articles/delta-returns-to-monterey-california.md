@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/b/b3/N258SY_%2855091586384%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/N258SY_%2855091586384%29.jpg/1280px-N258SY_%2855091586384%29.jpg"
   alt: "A Delta Connection Embraer E175 operated by SkyWest at Los Angeles International Airport"
   credit: "Liam Thompson via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

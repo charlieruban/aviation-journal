@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Qantas_%28VH-ZNN%29_Boeing_787-9_Dreamliner_on_final_at_Melbourne_Airport_%281%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Qantas_%28VH-ZNN%29_Boeing_787-9_Dreamliner_on_final_at_Melbourne_Airport_%281%29.jpg/1280px-Qantas_%28VH-ZNN%29_Boeing_787-9_Dreamliner_on_final_at_Melbourne_Airport_%281%29.jpg"
   alt: "A Qantas Boeing 787-9 Dreamliner on final approach to Melbourne Airport"
   credit: "Mitchul Hope via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

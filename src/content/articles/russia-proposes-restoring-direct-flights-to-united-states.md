@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aeroflot_-_Russian_Airlines%2C_Boeing_777-300ER%2C_VP-BGC.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Aeroflot_-_Russian_Airlines%2C_Boeing_777-300ER%2C_VP-BGC.jpg/1280px-Aeroflot_-_Russian_Airlines%2C_Boeing_777-300ER%2C_VP-BGC.jpg"
   alt: "An Aeroflot Boeing 777-300ER at Vladivostok Airport"
   credit: "Fedor Leukhin via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

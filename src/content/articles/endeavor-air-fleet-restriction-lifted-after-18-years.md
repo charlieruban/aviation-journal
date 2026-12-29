@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Delta_Connection_CRJ-900LR_%E2%80%98N311PQ%E2%80%99_%40IND.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Delta_Connection_CRJ-900LR_%E2%80%98N311PQ%E2%80%99_%40IND.jpg/1280px-Delta_Connection_CRJ-900LR_%E2%80%98N311PQ%E2%80%99_%40IND.jpg"
   alt: "An Endeavor Air Bombardier CRJ-900LR operating for Delta Connection at Indianapolis International Airport"
   credit: "AVA Navigate via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

@@ -22,7 +22,8 @@ const related = [...relatedArticles(article, all), ...all.filter((item) => item.
 const path = articlePath(article);
 const href = withBase(path);
 const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
-const summarySentences = d.summary.match(/[^.!?]+[.!?]+(?:\s|$)/g)?.map((sentence) => sentence.trim()) || [d.summary];
+const protectedSummary = d.summary.replace(/(\d)\.(\d)/g, '$1\u0001$2');
+const summarySentences = protectedSummary.match(/[^.!?]+[.!?]+(?:\s|$)/g)?.map((sentence) => sentence.trim().replace(/\u0001/g, '.')) || [d.summary];
 const summaryParagraphs = [];
 for (let i = 0; i < summarySentences.length; i += 2) summaryParagraphs.push(summarySentences.slice(i, i + 2).join(' '));
 const breadcrumbData = {

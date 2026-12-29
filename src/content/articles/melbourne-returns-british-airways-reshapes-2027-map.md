@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/b/be/British_Airways_G-STBM_Boeing_777-300%28ER%29_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852577471768%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/British_Airways_G-STBM_Boeing_777-300%28ER%29_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852577471768%29.jpg/1280px-British_Airways_G-STBM_Boeing_777-300%28ER%29_Sydney_Kingsford_Smith_International_Airport_%28SYD_YSSY%29_%2852577471768%29.jpg"
   alt: "A British Airways Boeing 777-300ER at Sydney Kingsford Smith International Airport"
   credit: "Mitchell R Hope via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

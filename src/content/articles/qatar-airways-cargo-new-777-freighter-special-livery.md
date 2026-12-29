@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/2/22/A7-BFS_%283_Nov_2023%29.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/A7-BFS_%283_Nov_2023%29.jpg/1280px-A7-BFS_%283_Nov_2023%29.jpg"
   alt: "A Qatar Airways Cargo Boeing 777 freighter departing Hong Kong"
   credit: "Dltl2010 via Wikimedia Commons"
   licence: "CC0 1.0 Universal Public Domain Dedication"

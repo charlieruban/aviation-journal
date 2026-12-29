@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/9/9b/F-ONEO_Airbus_A330-900neo_of_Aircalin_at_Narita_International_Airport,_January_2022.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/F-ONEO_Airbus_A330-900neo_of_Aircalin_at_Narita_International_Airport,_January_2022.jpg/1280px-F-ONEO_Airbus_A330-900neo_of_Aircalin_at_Narita_International_Airport,_January_2022.jpg"
   alt: "An Aircalin Airbus A330-900neo at Tokyo Narita International Airport"
   credit: "空飛ぶミニカー via Wikimedia Commons"
   licence: "CC BY-SA 4.0"

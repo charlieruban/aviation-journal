@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/1/11/American_Airlines%2C_N720AN%2C_Boeing_777-323_ER.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/American_Airlines%2C_N720AN%2C_Boeing_777-323_ER.jpg/1280px-American_Airlines%2C_N720AN%2C_Boeing_777-323_ER.jpg"
   alt: "American Airlines Boeing 777-300ER aircraft N720AN"
   credit: "Anna Zvereva via Wikimedia Commons"
   licence: "CC BY-SA 2.0"

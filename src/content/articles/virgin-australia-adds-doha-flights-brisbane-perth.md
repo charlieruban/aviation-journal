@@ -29,7 +29,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/8/80/%28AUS-Victoria%29_Virgin_Australia_Boeing_737-8FE_VH-YFH_%40_YMML_2025-12-06.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/%28AUS-Victoria%29_Virgin_Australia_Boeing_737-8FE_VH-YFH_%40_YMML_2025-12-06.jpg/1280px-%28AUS-Victoria%29_Virgin_Australia_Boeing_737-8FE_VH-YFH_%40_YMML_2025-12-06.jpg"
   alt: "A Virgin Australia Boeing 737-800 at Melbourne Airport"
   credit: "S5A-0043 via Wikimedia Commons"
   licence: "CC BY 4.0"

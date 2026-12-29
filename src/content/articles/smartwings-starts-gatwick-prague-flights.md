@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Boeing_737-522_OK-SWU_SmartWings.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Boeing_737-522_OK-SWU_SmartWings.jpg/1280px-Boeing_737-522_OK-SWU_SmartWings.jpg"
   alt: "A Smartwings Boeing 737 aircraft"
   credit: "RadekS via Wikimedia Commons"
   licence: "CC BY-SA 3.0"

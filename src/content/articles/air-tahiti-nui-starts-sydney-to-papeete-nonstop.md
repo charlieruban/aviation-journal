@@ -30,7 +30,7 @@ author: "Aviation Journal"
 status: "published"
 featured: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/7/72/N1015X_Air_Tahiti_Nui_Boeing_787-9_Dreamliner_31.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/N1015X_Air_Tahiti_Nui_Boeing_787-9_Dreamliner_31.jpg/1280px-N1015X_Air_Tahiti_Nui_Boeing_787-9_Dreamliner_31.jpg"
   alt: "An Air Tahiti Nui Boeing 787-9 Dreamliner in flight"
   credit: "New York-air via Wikimedia Commons"
   licence: "CC BY-SA 4.0"
