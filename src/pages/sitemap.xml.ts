@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getPublishedArticles, articlePath, escapeXml, isListingTag } from '../lib/articles';
 import { COUNTRIES } from '../lib/countries';
 import { CATEGORIES, absoluteUrl, slugify } from '../lib/site';
+import { ENTITIES, entityPath } from '../lib/entities';
 
 export const GET: APIRoute = async ({ site }) => {
   const articles = await getPublishedArticles();
@@ -24,6 +25,7 @@ export const GET: APIRoute = async ({ site }) => {
     for (const tag of article.data.tags) if (isListingTag(tag)) tags.add(slugify(tag));
   }
   for (const tag of tags) add(`/tags/${tag}/`);
+  for (const entity of ENTITIES) add(entityPath(entity));
   const body = [...urls.entries()].map(([path, entry]) => `<url><loc>${escapeXml(absoluteUrl(path, site))}</loc>${entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''}${entry.image ? `<image:image><image:loc>${escapeXml(entry.image.startsWith('http') ? entry.image : absoluteUrl(entry.image, site))}</image:loc><image:title>${escapeXml(entry.imageTitle || '')}</image:title></image:image>` : ''}</url>`).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${body}\n</urlset>`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });

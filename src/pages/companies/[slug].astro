@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StoryFeed from '../../components/StoryFeed.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { ENTITIES, entityPath, entityMentionedIn, linkify } from '../../lib/entities';
+import { getVisibleArticles } from '../../lib/articles';
+import { absoluteUrl } from '../../lib/site';
+
+export function getStaticPaths() {
+  return ENTITIES.map((entity) => ({ params: { slug: entity.slug }, props: { entity } }));
+}
+const { entity } = Astro.props;
+const path = entityPath(entity);
+const all = await getVisibleArticles();
+const stories = all.filter((article) => {
+  const d = article.data;
+  return d.tags.some((tag) => entityMentionedIn(entity, tag)) ||
+    entityMentionedIn(entity, `${d.title} ${d.standfirst} ${d.summary}`);
+}).slice(0, 12);
+const typeLabel = entity.type === 'airline' ? 'Airline profile'
+  : entity.type === 'airport' ? 'Airport profile'
+  : entity.type === 'aircraft' ? 'Aircraft profile' : 'Company profile';
+const schemaType = entity.type === 'airline' ? 'Airline'
+  : entity.type === 'airport' ? 'Airport'
+  : entity.type === 'aircraft' ? 'Product' : 'Organization';
+const used = new Set<string>();
+const paragraphs = entity.paragraphs.map((paragraph) => linkify(paragraph, used, entity.slug));
+const facts = [
+  ['Founded', entity.founded],
+  [entity.type === 'airport' ? 'Location and operator' : 'Headquarters', entity.headquarters],
+  ['Chief executive', entity.ceo],
+  ['People', entity.employees],
+  [entity.type === 'airport' ? 'Runways, terminals and passengers' : entity.type === 'aircraft' ? 'Seats, range and engines' : 'Fleet and products', entity.fleet],
+  [entity.type === 'airport' ? 'Terminals and catchment' : 'Main locations', entity.locations]
+].filter(([, value]) => value);
+const structuredData = {
+  '@context': 'https://schema.org', '@type': schemaType,
+  name: entity.name,
+  description: entity.paragraphs[0],
+  url: absoluteUrl(path, Astro.site),
+  ...(entity.founded && /^\d{4}/.test(entity.founded) ? { foundingDate: entity.founded.slice(0, 4) } : {})
+};
+---
+<BaseLayout title={`${entity.name}: history, fleet, leadership and facts`} description={entity.paragraphs[0]} path={path} structuredData={structuredData}>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: entity.name }]} />
+  <article class="article-shell">
+    <div class="meta" style="margin:0;padding:0"><span class="pill category">{typeLabel}</span></div>
+    <h1>{entity.name}</h1>
+    <dl class="entity-facts">
+      {facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+    </dl>
+    <div class="article-body">
+      {paragraphs.map((paragraph) => <p set:html={paragraph}></p>)}
+    </div>
+    {entity.sourceUrls && entity.sourceUrls.length > 0 && (
+      <p class="meta">Profile sources: {entity.sourceUrls.map((url, index) => (
+        <>{index > 0 ? ' · ' : ''}<a href={url} rel="noopener noreferrer">{new URL(url).hostname.replace(/^www\./, '')}</a></>
+      ))}</p>
+    )}
+  </article>
+  {stories.length > 0 && (
+    <section aria-labelledby="entity-stories-heading">
+      <h2 id="entity-stories-heading">Latest {entity.name} stories</h2>
+      <StoryFeed articles={stories} />
+    </section>
+  )}
+</BaseLayout>

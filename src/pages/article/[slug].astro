@@ -6,6 +6,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
 import { formatDateTime, relativeTime } from '../../lib/format';
 import { SITE, absoluteUrl, slugify, withBase } from '../../lib/site';
+import { linkify } from '../../lib/entities';
 
 export async function getStaticPaths() {
   const articles = await getVisibleArticles();
@@ -51,6 +52,11 @@ const articleData = d.status === 'published' ? {
   ...(d.image ? { image: [absoluteUrl(d.image.src, Astro.site)] } : {})
 } : null;
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
+const linkedEntities = new Set<string>();
+const linkedStandfirst = linkify(d.standfirst, linkedEntities);
+const linkedParagraphs = summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
+const linkedKeyFacts = d.keyFacts.map((fact) => linkify(fact, linkedEntities));
+const linkedWhy = linkify(d.whyItMatters, linkedEntities);
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
   ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
@@ -61,7 +67,7 @@ const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbD
       {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}
     </div>
     <h1>{d.title}</h1>
-    <p class="article-standfirst">{d.standfirst}</p>
+    <p class="article-standfirst" set:html={linkedStandfirst}></p>
     <div class="article-meta">
       <span>By {d.author}</span>
       <span>
@@ -81,18 +87,18 @@ const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbD
     )}
 
     <div class="article-body">
-      {summaryParagraphs.map((paragraph) => <p>{paragraph}</p>)}
+      {linkedParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
       <Content />
     </div>
 
     <aside class="key-facts glass" aria-labelledby="key-facts-heading">
       <h2 id="key-facts-heading">Key facts</h2>
-      <ul>{d.keyFacts.map((fact) => <li>{fact}</li>)}</ul>
+      <ul>{linkedKeyFacts.map((fact) => <li set:html={fact}></li>)}</ul>
     </aside>
 
     <section class="why" aria-labelledby="why-heading">
       <h2 id="why-heading">Why it matters</h2>
-      <p>{d.whyItMatters}</p>
+      <p set:html={linkedWhy}></p>
     </section>
 
     {d.correctionNote && (

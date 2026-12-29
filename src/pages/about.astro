@@ -1,81 +1,20 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
 import { SITE, withBase } from '../lib/site';
-const countries = ['United Kingdom','United States','Hong Kong','United Arab Emirates','India','Australia'];
 ---
 <PageLayout title="About Aviation Journal" description="The story of Aviation Journal, from TheFledge in 2021 to a global aviation news brand today." path="/about/">
-  <div class="about">
-    <section class="about-row">
-      <div class="about-art" aria-hidden="true">
-        <svg viewBox="0 0 320 220" role="img"><rect width="320" height="220" rx="18" fill="#eaf2ff"/><circle cx="252" cy="48" r="24" fill="#ffd166"/><path d="M20 170 C90 110 170 150 300 70" fill="none" stroke="#0b5fff" stroke-width="3" stroke-dasharray="7 8" stroke-linecap="round"/><path d="M238 62l52-20-18 30-10 22-7-18-24 4z" fill="#10233f"/><rect x="34" y="150" width="10" height="42" fill="#10233f"/><rect x="58" y="132" width="10" height="60" fill="#33507a"/><rect x="82" y="158" width="10" height="34" fill="#5b7aa6"/></svg>
-      </div>
-      <div>
-        <p class="about-kicker">Our story</p>
-        <h2>From TheFledge to Aviation Journal</h2>
-        <p>Aviation Journal began in 2021 as <strong>TheFledge</strong>, a home for aviation and travel articles written by people who love flight.</p>
-        <p>In 2023, the brand was relaunched as <strong>Aviation Journal</strong> with a sharper focus: clear, up-to-date reporting on the airlines, airports, aircraft and routes shaping travel around the world.</p>
-      </div>
-    </section>
+  <h2>From TheFledge to Aviation Journal</h2>
+  <p>Aviation Journal began in 2021 as <strong>TheFledge</strong>, a home for aviation and travel articles written by people who love flight.</p>
+  <p>In 2023, the brand was relaunched as <strong>Aviation Journal</strong> with a sharper focus: clear, up-to-date reporting on the airlines, airports, aircraft and routes shaping travel around the world.</p>
 
-    <section class="about-row reverse">
-      <div class="about-art" aria-hidden="true">
-        <svg viewBox="0 0 320 220" role="img"><rect width="320" height="220" rx="18" fill="#10233f"/><circle cx="160" cy="110" r="72" fill="none" stroke="#7fb2ff" stroke-width="3"/><ellipse cx="160" cy="110" rx="34" ry="72" fill="none" stroke="#7fb2ff" stroke-width="2"/><path d="M88 110h144M100 66h120M100 154h120" stroke="#7fb2ff" stroke-width="2"/><circle cx="112" cy="82" r="7" fill="#ffd166"/><circle cx="205" cy="128" r="7" fill="#ffd166"/><circle cx="160" cy="164" r="7" fill="#fff"/><path d="M112 82 Q160 40 205 128" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/></svg>
-      </div>
-      <div>
-        <p class="about-kicker">What we do</p>
-        <h2>Aviation news, gathered from around the world</h2>
-        <p>On our Facebook Page, we cover the latest aviation and travel news as it happens. On this website, we bring together important aviation stories from trusted sources around the world and present them as short, clear briefings.</p>
-        <p>Every story links to its original report, so readers can always go deeper.</p>
-      </div>
-    </section>
+  <h2>What we do</h2>
+  <p>On our Facebook Page, we cover the latest aviation and travel news as it happens. On this website, we bring together important aviation stories from trusted sources around the world and present them as short, clear briefings.</p>
+  <p>Every story links to its original report, so readers can always go deeper.</p>
 
-    <section class="about-row">
-      <div class="about-art" aria-hidden="true">
-        <svg viewBox="0 0 320 220" role="img"><rect width="320" height="220" rx="18" fill="#fff4e0"/><circle cx="92" cy="82" r="26" fill="#0b5fff"/><circle cx="160" cy="66" r="26" fill="#10233f"/><circle cx="228" cy="82" r="26" fill="#ffb703"/><path d="M48 176c8-34 28-50 44-50s36 16 44 50z" fill="#0b5fff"/><path d="M116 176c8-38 28-56 44-56s36 18 44 56z" fill="#10233f"/><path d="M184 176c8-34 28-50 44-50s36 16 44 50z" fill="#ffb703"/></svg>
-      </div>
-      <div>
-        <p class="about-kicker">Our people</p>
-        <h2>More than 12 contributors, one newsroom without walls</h2>
-        <p>Aviation Journal is powered by more than 12 people: independent contributors, volunteers and freelancers who spot stories, check facts and write for readers in their own regions.</p>
-        <p>Our team is based mainly across six places, giving the brand eyes on aviation news in almost every time zone.</p>
-      </div>
-    </section>
+  <h2>Our people</h2>
+  <p>Aviation Journal is powered by more than 12 people: independent contributors, volunteers and freelancers who spot stories, check facts and write for readers in their own regions.</p>
+  <p>Our team is based mainly in the United Kingdom, the United States, Hong Kong, the United Arab Emirates, India and Australia, giving the brand eyes on aviation news in almost every time zone.</p>
 
-    <section class="about-places" aria-label="Where our team is based">
-      {countries.map((country) => <div class="about-place"><span aria-hidden="true">✈</span>{country}</div>)}
-    </section>
-
-    <section class="about-stats" aria-label="Aviation Journal at a glance">
-      <div><strong>2021</strong><span>Founded as TheFledge</span></div>
-      <div><strong>2023</strong><span>Rebranded as Aviation Journal</span></div>
-      <div><strong>12+</strong><span>Contributors worldwide</span></div>
-      <div><strong>6</strong><span>Team locations</span></div>
-    </section>
-
-    <p class="about-close">Whether you fly every week or simply love watching aircraft cross the sky, Aviation Journal is here to keep you informed, clearly and quickly.</p>
-    {SITE.facebookUrl ? <p><a href={SITE.facebookUrl} rel="noopener noreferrer">Follow Aviation Journal on Facebook</a> · <a href={withBase('/sources/')}>Sources and Copyright</a></p> : null}
-  </div>
+  <p>Whether you fly every week or simply love watching aircraft cross the sky, Aviation Journal is here to keep you informed, clearly and quickly.</p>
+  {SITE.facebookUrl ? <p><a href={SITE.facebookUrl} rel="noopener noreferrer">Follow Aviation Journal on Facebook</a> · <a href={withBase('/sources/')}>Sources and Copyright</a></p> : null}
 </PageLayout>
-<style>
-  .about{display:grid;gap:34px}
-  .about-row{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
-  .about-row.reverse .about-art{order:2}
-  .about-art svg{width:100%;height:auto;display:block;border-radius:18px}
-  .about-kicker{margin:0 0 6px;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#0b5fff}
-  .about h2{margin:0 0 12px;line-height:1.2}
-  .about p{line-height:1.65}
-  .about-places{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .about-place{display:flex;gap:8px;align-items:center;padding:12px 14px;border:1px solid #e3e7ee;border-radius:12px;font-weight:650}
-  .about-place span{color:#0b5fff}
-  .about-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
-  .about-stats div{padding:16px 8px;border:1px solid #e3e7ee;border-radius:14px}
-  .about-stats strong{display:block;font-size:1.5rem;color:#0b5fff}
-  .about-stats span{font-size:.85rem;opacity:.75}
-  .about-close{font-size:1.05rem}
-  @media (max-width:700px){
-    .about-row{grid-template-columns:1fr;gap:16px}
-    .about-row.reverse .about-art{order:0}
-    .about-places{grid-template-columns:repeat(2,1fr)}
-    .about-stats{grid-template-columns:repeat(2,1fr)}
-  }
-</style>
