@@ -451,3 +451,5 @@ body{font-family:var(--sans);letter-spacing:-.012em}
 @media (prefers-color-scheme:dark){
   :root:not([data-theme=light]) .site-header.glass{background:#0d1017!important}
 }
+.site-header{z-index:9999!important}
+main{position:relative;z-index:0}
