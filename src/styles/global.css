@@ -526,3 +526,7 @@ body::before,body::after{display:none!important}
 .entity-facts dt{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
 .entity-facts dd{margin:4px 0 0;font-weight:600;line-height:1.45}
 @media (max-width:700px){.entity-facts{grid-template-columns:1fr}}
+
+/* Headings use the same font and feel as article text */
+h1,h2,h3,.brand,.card h2,.card h3,.article-shell h1{
+  font-family:var(--sans)!important;font-weight:650;letter-spacing:-.015em}
