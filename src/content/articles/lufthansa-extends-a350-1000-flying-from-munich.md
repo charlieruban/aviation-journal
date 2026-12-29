@@ -37,4 +37,3 @@ image:
 
 Lufthansa is extending Airbus A350-1000 flying from Munich into March 2027, including near-daily Newark services.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

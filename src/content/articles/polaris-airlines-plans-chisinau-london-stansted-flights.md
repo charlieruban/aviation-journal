@@ -39,4 +39,3 @@ image:
 
 Moldova's Polaris Airlines plans three flights a week between Chisinau and London Stansted from late March 2027, alongside a new Nice route.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

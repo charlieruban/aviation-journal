@@ -39,4 +39,3 @@ image:
 
 Royal Jordanian plans new Airbus A320neo services from Amman City airport to Baku, Batumi and Giza Sphinx in the northern summer 2027 season.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

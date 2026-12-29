@@ -37,4 +37,3 @@ image:
 
 American Airlines plans a larger aircraft to London Heathrow and the return of daily Phoenix to Vancouver flights.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

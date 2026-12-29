@@ -38,4 +38,3 @@ image:
 
 Qantas is due to launch the first regular nonstop service between Australia and Las Vegas, with three flights a week from Sydney over the summer season.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

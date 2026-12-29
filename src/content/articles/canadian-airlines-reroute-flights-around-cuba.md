@@ -38,4 +38,3 @@ image:
 
 Air Canada, WestJet and Porter are flying around Cuban airspace after a Canadian safety notice, adding time to some Caribbean and Latin America flights.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

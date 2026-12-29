@@ -37,4 +37,3 @@ image:
 
 Turkish Airlines plans to raise Istanbul to Yerevan flights to 24 a week in March 2027 and 28 a week by May.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

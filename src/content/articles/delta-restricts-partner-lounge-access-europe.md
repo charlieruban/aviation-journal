@@ -38,4 +38,3 @@ image:
 
 Delta elite members will no longer get partner lounge access on trips flown entirely within the Schengen area of Europe.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

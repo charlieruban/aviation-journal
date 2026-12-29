@@ -29,4 +29,3 @@ image:
 
 Discover Airlines plans twice weekly charter flights between Frankfurt and Marsa Alam in Egypt from May 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

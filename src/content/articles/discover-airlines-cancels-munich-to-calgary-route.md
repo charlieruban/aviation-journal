@@ -37,4 +37,3 @@ image:
 
 Discover Airlines has dropped its planned Munich to Calgary service for summer 2027, although its Frankfurt to Calgary flights continue.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

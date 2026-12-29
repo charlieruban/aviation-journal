@@ -37,4 +37,3 @@ image:
 
 WestJet plans to cut flights by 4.5 per cent between January and April 2027, blaming higher fuel costs and tougher competition in Canada.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

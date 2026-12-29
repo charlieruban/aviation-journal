@@ -38,4 +38,3 @@ image:
 
 Smartwings has begun four flights a week between London Gatwick and Prague using Boeing 737-800 aircraft.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

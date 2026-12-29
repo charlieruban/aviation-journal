@@ -39,4 +39,3 @@ image:
 
 Data covering six UK carriers recorded thousands of misleading satellite-navigation signals in a year, with no official attribution.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

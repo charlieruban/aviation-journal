@@ -37,4 +37,3 @@ image:
 
 SWISS said accepting the pilots' union package could force it to ground nearly one-third of its aircraft.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

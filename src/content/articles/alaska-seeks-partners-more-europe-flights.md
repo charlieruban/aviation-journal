@@ -38,4 +38,3 @@ image:
 
 Alaska Airlines has applied to join a major transatlantic joint venture, which could support up to four additional European routes.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

@@ -38,4 +38,3 @@ image:
 
 Ryanair will launch twice-weekly Edinburgh flights to Reus in Spain and Trieste in Italy in March 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

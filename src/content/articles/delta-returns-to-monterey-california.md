@@ -37,4 +37,3 @@ image:
 
 Delta Air Lines has returned to Monterey Regional Airport in California, linking the coastal city with Los Angeles and Salt Lake City.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

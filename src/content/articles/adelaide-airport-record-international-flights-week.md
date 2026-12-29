@@ -38,4 +38,3 @@ image:
 
 Adelaide Airport expected 75 scheduled international flights in one week, its busiest week yet, helped by returning seasonal services to China and the United States.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

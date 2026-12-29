@@ -29,4 +29,3 @@ image:
 
 UNI Air plans to restart flights between Taipei Taoyuan and Chongqing in March 2027, a route last served in 2020.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

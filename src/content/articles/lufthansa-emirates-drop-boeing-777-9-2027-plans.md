@@ -37,4 +37,3 @@ image:
 
 Lufthansa and Emirates have removed the Boeing 777-9 from their 2027 passenger schedules as certification delays continue.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

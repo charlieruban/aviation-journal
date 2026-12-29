@@ -38,4 +38,3 @@ image:
 
 A baggage screening fault at Düsseldorf Airport caused long queues on 26 December and delayed several departures.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

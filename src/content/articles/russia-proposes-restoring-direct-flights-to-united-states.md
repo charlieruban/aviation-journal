@@ -38,4 +38,3 @@ image:
 
 Moscow has sent Washington a phased plan for nonstop services, but sanctions, safety status and the war in Ukraine leave any restart far from agreed.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

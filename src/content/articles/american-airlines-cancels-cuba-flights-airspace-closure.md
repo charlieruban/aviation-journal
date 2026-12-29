@@ -38,4 +38,3 @@ image:
 
 American Airlines cancelled all its Cuba flights on 28 December after US authorities barred American carriers from Cuban airspace.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

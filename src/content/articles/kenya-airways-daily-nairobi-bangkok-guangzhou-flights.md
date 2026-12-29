@@ -29,4 +29,3 @@ image:
 
 Kenya Airways plans daily flights on its Nairobi to Bangkok to Guangzhou route from late March 2027, up from four flights a week.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

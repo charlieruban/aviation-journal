@@ -37,4 +37,3 @@ image:
 
 Air Canada will end Vancouver to Singapore flights in January 2027, removing Canada's only nonstop link with Singapore.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

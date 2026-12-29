@@ -38,4 +38,3 @@ image:
 
 Eligible Heathrow arrivals can use contactless eGates in all four terminals, with facial recognition replacing the usual passport scan in most cases.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

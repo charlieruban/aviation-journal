@@ -37,4 +37,3 @@ image:
 
 Breeze Airways will start seven nonstop services in early January, linking smaller United States cities with Florida, Mexico and the Dominican Republic.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

@@ -37,4 +37,3 @@ image:
 
 Pilots at Alaska Airlines and Hawaiian Airlines have voted against a proposed joint contract covering both carriers.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

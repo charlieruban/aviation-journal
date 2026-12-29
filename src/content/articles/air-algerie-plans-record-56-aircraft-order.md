@@ -37,4 +37,3 @@ image:
 
 Air Algérie plans to seek up to 56 aircraft, with a tender due in early 2027 and several sizes under consideration.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

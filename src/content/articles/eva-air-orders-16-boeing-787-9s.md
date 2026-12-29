@@ -37,4 +37,3 @@ image:
 
 Taiwan carrier EVA Air has approved the purchase of 16 Boeing 787-9 aircraft in a deal worth up to 6.76 billion US dollars.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

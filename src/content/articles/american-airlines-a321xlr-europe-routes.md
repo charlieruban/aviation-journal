@@ -37,4 +37,3 @@ image:
 
 American Airlines plans to use the Airbus A321XLR on more transatlantic routes, including Edinburgh and Shannon, in summer 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

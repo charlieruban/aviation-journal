@@ -37,4 +37,3 @@ image:
 
 Emirates plans to use its Airbus A350 between Dubai and Brisbane for the first time from 1 February 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

@@ -37,4 +37,3 @@ image:
 
 Etihad has pushed back the first flights of its 194-seat Airbus A321LR from January to late March 2027 at the earliest.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

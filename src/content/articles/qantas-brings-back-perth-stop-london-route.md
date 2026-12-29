@@ -38,4 +38,3 @@ image:
 
 Qantas plans to restore Melbourne to London Heathrow through Perth in March, reversing a diversion through Singapore.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

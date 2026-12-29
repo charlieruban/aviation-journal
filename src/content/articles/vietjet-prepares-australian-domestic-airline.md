@@ -37,4 +37,3 @@ image:
 
 VietJet is preparing an Australian domestic airline for the first half of 2027, but still needs regulatory approval.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

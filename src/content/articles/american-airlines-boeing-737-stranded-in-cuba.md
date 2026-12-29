@@ -39,4 +39,3 @@ image:
 
 An American Airlines aircraft that went out of service in Santa Clara on Christmas Day is still in Cuba as flights between the two countries are suspended.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

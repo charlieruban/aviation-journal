@@ -29,4 +29,3 @@ image:
 
 China Southern will keep its twice weekly Guangzhou to Addis Ababa service through the northern summer 2027 season.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

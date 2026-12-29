@@ -37,4 +37,3 @@ image:
 
 Air New Zealand will use a smaller Dreamliner to Houston from September 2027, cutting seats while raising business class share.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

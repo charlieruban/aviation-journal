@@ -37,4 +37,3 @@ image:
 
 A 48-hour pay strike disrupted Ryanair services at Lisbon, Porto and Faro, while protected routes included Manchester and London.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

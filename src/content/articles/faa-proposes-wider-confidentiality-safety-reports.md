@@ -38,4 +38,3 @@ image:
 
 The Federal Aviation Administration wants to extend confidentiality protection for voluntary airline safety reports shared with third parties.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

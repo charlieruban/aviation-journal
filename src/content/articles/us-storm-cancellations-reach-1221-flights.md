@@ -40,4 +40,3 @@ image:
 
 Monday's nor'easter ended with 1,221 United States flight cancellations, while Tuesday started calmer with possible delays at Boston and New York JFK.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

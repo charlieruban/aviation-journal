@@ -37,4 +37,3 @@ image:
 
 Delta ended or moved seven warm-weather services after they filled a smaller share of seats than its international average.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

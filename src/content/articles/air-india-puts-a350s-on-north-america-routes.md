@@ -37,4 +37,3 @@ image:
 
 Air India is putting Airbus A350-900s on Toronto, Newark and New York JFK routes in January.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

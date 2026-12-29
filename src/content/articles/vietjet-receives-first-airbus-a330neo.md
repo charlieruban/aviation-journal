@@ -37,4 +37,3 @@ image:
 
 VietJet's first A330neo begins a major widebody expansion with a more efficient, longer-range aircraft.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

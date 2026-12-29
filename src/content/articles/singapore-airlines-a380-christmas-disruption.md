@@ -37,4 +37,3 @@ image:
 
 Cancellations, diversions and long delays affected five Singapore Airlines Airbus A380s during the Christmas travel period.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

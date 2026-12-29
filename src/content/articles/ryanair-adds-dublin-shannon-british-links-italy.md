@@ -38,4 +38,3 @@ image:
 
 Ryanair is adding dozens of Italian routes for summer 2027, including services to Ireland and the United Kingdom and a new base at Rimini.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

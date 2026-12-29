@@ -38,4 +38,3 @@ image:
 
 A winter storm brought hundreds of cancellations and thousands of delays to major airports in the north-eastern United States.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

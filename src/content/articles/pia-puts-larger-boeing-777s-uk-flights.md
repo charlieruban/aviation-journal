@@ -37,4 +37,3 @@ image:
 
 Pakistan International Airlines is putting larger Boeing 777-300ERs on UK flights over New Year, covering Heathrow and Manchester.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

@@ -39,4 +39,3 @@ image:
 
 TAP Air Portugal has put its newest Airbus A330-900 into service wearing the red and green colours the airline used from 1979 to 2005.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

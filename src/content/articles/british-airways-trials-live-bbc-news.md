@@ -38,4 +38,3 @@ image:
 
 British Airways passengers on selected Starlink-equipped aircraft can watch live BBC News on their own devices during a six-week trial.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

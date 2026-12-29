@@ -40,4 +40,3 @@ image:
 
 American Airlines will not fly to Cuba until after New Year as airspace restrictions and safety advice continue to disrupt Caribbean travel.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

@@ -37,4 +37,3 @@ image:
 
 Qatar Airways Cargo has received another Boeing 777 freighter, painted in a special livery promoting its aerospace cargo product.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

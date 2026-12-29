@@ -38,4 +38,3 @@ image:
 
 About 50 British Airways passengers could not board a Vancouver to London flight after oxygen bottles were used during an earlier medical emergency.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

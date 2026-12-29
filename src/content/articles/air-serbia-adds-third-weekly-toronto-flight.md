@@ -37,4 +37,3 @@ image:
 
 Air Serbia plans to add a third weekly flight between Belgrade and Toronto during the peak summer weeks of 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

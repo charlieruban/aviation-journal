@@ -38,4 +38,3 @@ image:
 
 Alaska Airlines will link Portland, Oregon with Victoria in Canada next summer with a daily seasonal route.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

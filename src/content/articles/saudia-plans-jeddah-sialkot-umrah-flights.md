@@ -37,4 +37,3 @@ image:
 
 Saudia has filed plans for three Umrah flights a week between Jeddah and Sialkot from 7 January 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

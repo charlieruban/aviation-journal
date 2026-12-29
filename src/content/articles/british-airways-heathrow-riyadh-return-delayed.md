@@ -38,4 +38,3 @@ image:
 
 Updated schedule data suggests British Airways will wait much longer before restarting flights between London Heathrow and Riyadh.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

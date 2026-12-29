@@ -37,4 +37,3 @@ image:
 
 Emirates is restoring a third daily Melbourne flight and returning Sydney to all-A380 operation in summer 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

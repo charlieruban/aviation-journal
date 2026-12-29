@@ -37,4 +37,3 @@ image:
 
 Southwest is adding Nashville links and restoring Florida flying in January as Nashville becomes a bigger connecting point.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

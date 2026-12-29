@@ -37,4 +37,3 @@ image:
 
 From 1 January 2027, passengers on both carriers will be limited to two smaller power banks in the cabin.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

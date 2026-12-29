@@ -37,4 +37,3 @@ image:
 
 Virgin Australia has approval for seven extra return services a week between Australia and Doha, allowing daily Brisbane and Perth flights from late June 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

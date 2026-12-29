@@ -37,4 +37,3 @@ image:
 
 Air Canada plans to use its first Boeing 787-10 on Toronto to London Heathrow flights from 19 February 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

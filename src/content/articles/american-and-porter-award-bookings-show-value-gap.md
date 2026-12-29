@@ -37,4 +37,3 @@ image:
 
 American members can use AAdvantage miles for Porter flights, but a comparison found Porter points usually gave better value.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

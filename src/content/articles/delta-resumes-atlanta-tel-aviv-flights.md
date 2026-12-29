@@ -37,4 +37,3 @@ image:
 
 Delta Air Lines has resumed nonstop flights between Atlanta and Tel Aviv after a pause of more than three years.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

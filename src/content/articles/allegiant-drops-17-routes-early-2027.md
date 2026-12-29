@@ -38,4 +38,3 @@ image:
 
 Schedule analysis shows 17 Allegiant Air routes from early 2026 will not operate in the same period of 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

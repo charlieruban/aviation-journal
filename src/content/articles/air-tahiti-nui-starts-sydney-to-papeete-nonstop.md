@@ -38,4 +38,3 @@ image:
 
 Air Tahiti Nui has started twice weekly nonstop flights between Papeete and Sydney, giving Australia a direct link with Tahiti.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

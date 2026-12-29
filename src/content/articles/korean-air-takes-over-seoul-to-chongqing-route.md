@@ -37,4 +37,3 @@ image:
 
 Korean Air will take over Seoul Incheon to Chongqing next summer through its merger with Asiana Airlines.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

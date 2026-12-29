@@ -38,4 +38,3 @@ image:
 
 Arrivals at Auckland Airport were halted for about two hours on 27 December after a security incident on a boarded Air New Zealand aircraft.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

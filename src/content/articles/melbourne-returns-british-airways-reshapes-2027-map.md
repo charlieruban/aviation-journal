@@ -38,4 +38,3 @@ image:
 
 British Airways plans at least eight international route additions or changes in 2027, including a return to Melbourne after more than twenty years.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

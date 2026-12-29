@@ -38,4 +38,3 @@ image:
 
 Ryanair will leave Oslo Gardermoen at the end of March 2027 after a dispute with airport operator Avinor over charges.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

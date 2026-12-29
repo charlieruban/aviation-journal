@@ -37,4 +37,3 @@ image:
 
 Pakistani carrier AirSial has started twice weekly Airbus A320 flights between Multan and Muscat.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

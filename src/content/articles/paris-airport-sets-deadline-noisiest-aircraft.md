@@ -38,4 +38,3 @@ image:
 
 France will gradually exclude the noisiest aircraft from Paris Charles de Gaulle, with a complete daytime ban in 2033.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

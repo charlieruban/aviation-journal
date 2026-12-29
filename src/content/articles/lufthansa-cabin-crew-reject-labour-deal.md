@@ -37,4 +37,3 @@ image:
 
 Lufthansa cabin crew have voted against a proposed labour agreement, leaving pay and staffing talks unresolved.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

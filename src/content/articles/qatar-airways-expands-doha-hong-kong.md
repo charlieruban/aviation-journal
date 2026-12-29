@@ -37,4 +37,3 @@ image:
 
 Qatar Airways plans to raise Doha to Hong Kong flights to 16 a week in March 2027 and 21 a week from June 2027.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

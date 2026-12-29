@@ -39,4 +39,3 @@ image:
 
 Saharan dust and a crosswind forced 18 Lanzarote-bound flights to divert or turn back on Christmas Eve.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

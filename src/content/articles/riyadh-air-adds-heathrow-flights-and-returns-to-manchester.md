@@ -37,4 +37,3 @@ image:
 
 Riyadh Air is increasing Heathrow flights to ten a week and resuming Manchester services in March.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

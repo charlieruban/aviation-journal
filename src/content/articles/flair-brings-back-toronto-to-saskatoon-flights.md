@@ -37,4 +37,3 @@ image:
 
 Flair Airlines is bringing back Toronto Pearson to Saskatoon flights next April after more than two years.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

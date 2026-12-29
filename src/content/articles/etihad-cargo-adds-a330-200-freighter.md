@@ -37,4 +37,3 @@ image:
 
 Etihad Cargo has added an Airbus A330-200P2F converted freighter to its fleet, starting with a service to Karachi.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

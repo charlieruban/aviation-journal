@@ -38,4 +38,3 @@ image:
 
 Porter Airlines has launched nonstop flights between Calgary and Phoenix, its first route from Calgary to the United States.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

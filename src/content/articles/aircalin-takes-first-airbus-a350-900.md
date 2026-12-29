@@ -37,4 +37,3 @@ image:
 
 New Caledonia carrier Aircalin has received its first Airbus A350-900, the first of two ordered in December 2024.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

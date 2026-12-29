@@ -39,4 +39,3 @@ image:
 
 American Airlines faces criticism after a passenger reported that a boy using an electric wheelchair and his family were taken off a Miami to New York flight.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

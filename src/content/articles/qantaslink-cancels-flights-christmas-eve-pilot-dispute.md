@@ -38,4 +38,3 @@ image:
 
 Qantas cancelled at least 50 domestic flights on Christmas Eve as a pay dispute with QantasLink pilots disrupted travel across Australia.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

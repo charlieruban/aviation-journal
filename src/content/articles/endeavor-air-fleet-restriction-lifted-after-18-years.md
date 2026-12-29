@@ -37,4 +37,3 @@ image:
 
 Regulators lifted a long-standing fleet-size restriction on Delta regional subsidiary Endeavor Air, clearing more CRJ-900s.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.

@@ -39,4 +39,3 @@ image:
 
 Aer Lingus will reduce its Cork operation for summer 2027 and may close the airport pilot base.
 
-This briefing reports the main facts in simple UK English. Readers can use the source link on this page to read the original report in full.
