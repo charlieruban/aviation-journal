@@ -13,12 +13,12 @@ for (const country of COUNTRIES) {
   groups.set(letter, [...(groups.get(letter) || []), country]);
 }
 ---
-<BaseLayout title="Countries" description="Browse Aviation Journal stories by country, with popular countries first and every country listed A to Z." path="/countries/">
+<BaseLayout title="Countries" description="Browse Airways Record stories by country, with popular countries first and every country listed A to Z." path="/countries/">
   <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Countries' }]} />
   <section class="hero">
     <p class="eyebrow">Country browser</p>
     <h1>Countries</h1>
-    <p class="lede">Choose a country to see Aviation Journal briefings linked to that place.</p>
+    <p class="lede">Choose a country to see Airways Record briefings linked to that place.</p>
   </section>
 
   <section class="country-tools glass" aria-labelledby="popular-heading">

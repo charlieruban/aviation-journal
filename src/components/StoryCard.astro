@@ -27,7 +27,7 @@ const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withB
       {relativeTime(d.publishedAt)}
     </time>
     {country && <a class="pill" href={tagHref(country)}>{country}</a>}
-    <span>Source: {d.sourceName || 'Aviation Journal'}</span>
+    <span>Source: {d.sourceName || 'Airways Record'}</span>
   </div>
   <div class="card-actions">
     <button class="button" type="button" data-save-story data-slug={d.slug} data-title={d.title}

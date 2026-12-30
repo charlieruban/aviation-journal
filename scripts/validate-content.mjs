@@ -51,7 +51,7 @@ for (const file of files) {
     if (data[field] === undefined || data[field] === '') fail(file, `missing ${field}`);
   }
   if (!body) fail(file, 'missing article body');
-  if (data.author !== 'Aviation Journal') fail(file, 'author must be Aviation Journal');
+  if (!['Airways Record', 'Aviation Journal'].includes(data.author)) fail(file, 'author must be Airways Record');
   if (!categories.includes(data.category)) fail(file, `unknown category ${data.category}`);
   if (!['draft','published','sample'].includes(data.status)) fail(file, `unknown status ${data.status}`);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(data.slug || '')) fail(file, 'slug must use lowercase letters, numbers and hyphens');

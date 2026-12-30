@@ -1,7 +1,7 @@
 {
-  "name": "Aviation Journal",
-  "short_name": "Aviation Journal",
-  "description": "World aviation news, explained simply.",
+  "name": "Airways Record",
+  "short_name": "Airways Record",
+  "description": "Every airline story matters.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

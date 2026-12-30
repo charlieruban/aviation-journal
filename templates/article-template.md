@@ -16,7 +16,7 @@ sourceName: "Name of source publication"
 sourceUrl: "https://example.com/replace-with-original-source"
 sourcePublishedAt: 2026-01-01T08:00:00Z
 publishedAt: 2026-01-01T09:00:00Z
-author: "Aviation Journal"
+author: "Airways Record"
 status: "draft"
 featured: false
 # image:

@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { withBase } from '../lib/site';
 ---
-<BaseLayout title="Search" description="Search Aviation Journal briefings by title, category, country and tag." path="/search/" noindex>
+<BaseLayout title="Search" description="Search Airways Record briefings by title, category, country and tag." path="/search/" noindex>
   <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Search' }]} />
   <section class="hero">
     <p class="eyebrow">Search</p>
@@ -12,7 +12,7 @@ import { withBase } from '../lib/site';
   </section>
   <section class="country-tools glass" aria-label="Search panel">
     <form class="search-form" method="get" action={withBase('/search/')} data-search-form>
-      <label for="site-search">Search Aviation Journal</label>
+      <label for="site-search">Search Airways Record</label>
       <input id="site-search" type="search" name="q" placeholder="Try an airline, airport, country or aircraft" autocomplete="off" data-search-input />
       <button class="button primary" type="submit">Search</button>
     </form>

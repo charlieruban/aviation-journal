@@ -41,7 +41,7 @@ const articleData = d.status === 'published' ? {
   description: d.standfirst,
   datePublished: d.publishedAt.toISOString(),
   dateModified: (d.updatedAt || d.publishedAt).toISOString(),
-  author: { '@type': 'Organization', name: d.author, url: absoluteUrl('/about/', Astro.site) },
+  author: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
   publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.svg', Astro.site) } },
   inLanguage: 'en-GB',
   isAccessibleForFree: true,
@@ -69,7 +69,7 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     <h1>{d.title}</h1>
     <p class="article-standfirst" set:html={linkedStandfirst}></p>
     <div class="article-meta">
-      <span>By {d.author}</span>
+      <span>By {SITE.name}</span>
       <span>
         <time datetime={d.publishedAt.toISOString()} data-relative-time={d.publishedAt.toISOString()}>{relativeTime(d.publishedAt)}</time>
         {' · '}{formatDateTime(d.publishedAt)}

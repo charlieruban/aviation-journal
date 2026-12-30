@@ -655,3 +655,15 @@ html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
 input[type="search"],.search-input{border:2px solid #9db8d2!important;border-radius:12px;background:var(--surface-solid);color:var(--text);padding:12px 14px}
 :root[data-theme="dark"] input[type="search"],:root[data-theme="dark"] .search-input{border-color:#4a6a8a!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) input[type="search"],:root:not([data-theme="light"]) .search-input{border-color:#4a6a8a!important}}
+
+/* Airways Record masthead: classic serif name only, clean type elsewhere */
+.brand-text{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.brand-name{font-family:Georgia,'Times New Roman',Times,serif;font-size:1.32rem;font-weight:700;letter-spacing:.01em;line-height:1.05;white-space:nowrap}
+.brand small{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.01em;text-transform:none;color:var(--muted);margin-top:2px;white-space:nowrap}
+@media (max-width:700px){
+  .brand{gap:8px}
+  .brand-name{font-size:1.08rem}
+  .brand small{display:none}
+  .brand-logo{width:38px;height:38px}
+}
+@media (max-width:380px){.brand-name{font-size:.98rem}}

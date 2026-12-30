@@ -1,7 +1,7 @@
 {
-  "name": "Aviation Journal",
-  "tagline": "World aviation news, explained simply.",
-  "description": "Latest world aviation news in simple UK English: short original briefings on airlines, airports, aircraft and routes, updated through the day with source credits.",
+  "name": "Airways Record",
+  "tagline": "Every airline story matters.",
+  "description": "Airways Record is an independent global aviation news publication covering airlines, airports, aircraft, routes and fleets. Every airline story matters.",
   "siteUrl": "https://charlieruban.github.io",
   "basePath": "/aviation-journal/",
   "facebookUrl": "",
