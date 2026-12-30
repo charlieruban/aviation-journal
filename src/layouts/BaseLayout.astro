@@ -105,6 +105,7 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
       <slot />
     </main>
     <Footer />
+    <slot name="after-footer" />
     <p class="sr-only" role="status" aria-live="polite" data-share-status></p>
     <script>
       import '../scripts/site.ts';

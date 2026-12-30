@@ -117,7 +117,7 @@ document.querySelectorAll<HTMLElement>('[data-load-more-list]').forEach((list) =
     cards.forEach((card, index) => { card.hidden = index >= shown; });
     if (wrap) wrap.hidden = false;
     button.hidden = shown >= cards.length;
-    if (status) status.textContent = shown >= cards.length ? 'You are up to date. New stories will appear here.' : 'Keep scrolling for more stories';
+    if (status) status.textContent = shown >= cards.length ? 'You are up to date. New stories will appear here.' : (list.dataset.manualOnly ? '' : 'Keep scrolling for more stories');
   };
   const revealMore = () => {
     if (shown >= cards.length) return;

@@ -642,3 +642,12 @@ html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
   .ticker-item{font-size:.98rem}
 }
 @media (prefers-reduced-motion:reduce){.ticker-item{transition:none}}
+
+.popular{margin:26px 0 8px}
+.stock-strip{background:#0d1017;color:#fff;overflow:hidden;padding:10px 0}
+.stock-track{display:flex;gap:36px;width:max-content;animation:stockRoll 70s linear infinite;padding-left:12px}
+.stock-strip:hover .stock-track{animation-play-state:paused}
+.stock-item{white-space:nowrap;font-size:.9rem;font-weight:600}
+.stock-up{color:#3ddc84}.stock-down{color:#ff6b6b}
+@keyframes stockRoll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.stock-track{animation:none;flex-wrap:wrap;width:auto}}

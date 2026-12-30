@@ -1,20 +1,20 @@
 ---
 import type { Article } from '../lib/articles';
 import StoryCard from './StoryCard.astro';
-interface Props { articles: Article[]; featuredFirst?: boolean; emptyTitle?: string; emptyText?: string }
-const { articles, featuredFirst = false, emptyTitle = 'No stories yet.', emptyText = 'New briefings will appear here after human review.' } = Astro.props;
+interface Props { articles: Article[]; featuredFirst?: boolean; emptyTitle?: string; emptyText?: string; pageSize?: number; manualOnly?: boolean; buttonText?: string }
+const { articles, featuredFirst = false, emptyTitle = 'No stories yet.', emptyText = 'New briefings will appear here after human review.', pageSize = 9, manualOnly = false, buttonText = 'Load more stories' } = Astro.props;
 ---
 {articles.length === 0 ? (
   <div class="empty glass"><strong>{emptyTitle}</strong>{emptyText}</div>
 ) : (
   <section aria-label="Stories">
-    <div class="feed" data-load-more-list data-page-size="9">
+    <div class="feed" data-load-more-list data-page-size={pageSize} data-manual-only={manualOnly ? "true" : undefined}>
       {articles.map((article, index) => <StoryCard article={article} featured={featuredFirst && index === 0} />)}
     </div>
     <div class="load-more-wrap" data-load-more-wrap hidden>
       <p class="feed-status" data-feed-status aria-live="polite">Keep scrolling for more stories</p>
-      <button class="button primary" type="button">Load more stories</button>
-      <div class="feed-sentinel" data-feed-sentinel aria-hidden="true"></div>
+      <button class="button primary" type="button">{buttonText}</button>
+      {!manualOnly && <div class="feed-sentinel" data-feed-sentinel aria-hidden="true"></div>}
     </div>
   </section>
 )}
