@@ -8,9 +8,9 @@ const articles = await getVisibleArticles();
 const trending = articles.slice(0, 5);
 const latest = articles.slice(5);
 const weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
-const popular = articles.filter((a) => a.data.publishedAt.getTime() >= weekAgo).slice(15, 20).length === 5
-  ? articles.filter((a) => a.data.publishedAt.getTime() >= weekAgo).slice(15, 20)
-  : articles.slice(15, 20);
+const popular = articles.filter((a) => a.data.publishedAt.getTime() >= weekAgo).slice(14, 22).length === 8
+  ? articles.filter((a) => a.data.publishedAt.getTime() >= weekAgo).slice(14, 22)
+  : articles.slice(14, 22);
 const stocks: { name: string; symbol: string }[] = [
   { name: 'Delta Air Lines', symbol: 'DAL' }, { name: 'United Airlines', symbol: 'UAL' },
   { name: 'American Airlines', symbol: 'AAL' }, { name: 'Southwest Airlines', symbol: 'LUV' },
@@ -79,7 +79,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
 
   <section aria-label="Latest news">
     <h2 class="section-heading">Latest news</h2>
-    <StoryFeed articles={latest} pageSize={10} manualOnly buttonText="See more" emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
+    <StoryFeed articles={latest} pageSize={9} manualOnly buttonText="See more" emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
   </section>
 
   <section class="popular" aria-label="Popular this week">
@@ -99,7 +99,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
   </section>
 
   {quotes.length > 0 && (
-    <div slot="after-footer" class="stock-strip" aria-label="Aviation and aerospace share prices">
+    <div slot="above-header" class="stock-strip" aria-label="Aviation and aerospace share prices">
       <div class="stock-track">
         {[...quotes, ...quotes].map((q) => (
           <span class="stock-item">{q.name} <strong class:list={[q.change >= 0 ? 'stock-up' : 'stock-down']}>{q.change >= 0 ? '▲' : '▼'} {Math.abs(q.change).toFixed(2)}%</strong></span>
