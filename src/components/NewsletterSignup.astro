@@ -7,15 +7,19 @@ const { idSuffix, compact = false } = Astro.props;
 {NEWSLETTER.enabled && newsletterConnected && (
   <section class:list={['split-signup', { compact }]} aria-labelledby={`newsletter-heading-${idSuffix}`}>
     <div class="split-panel">
-      <p class="eyebrow">Newsletter</p>
-      <h2 id={`newsletter-heading-${idSuffix}`}>The Airways Record briefing</h2>
-      <p class="split-copy">Every week, the biggest airline stories summarised in one email. Airlines, airports, aircraft and fleet highlights in simple English, because every airline story matters.</p>
+      <p class="eyebrow split-eyebrow">
+        <svg class="split-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Newsletter
+      </p>
+      <h2 id={`newsletter-heading-${idSuffix}`}>The weekly briefing</h2>
+      <p class="split-copy">Every week, the biggest airline, airport, aircraft and fleet stories summarised in one email, in simple English.</p>
+      <p class="split-price">Free <span>forever</span></p>
       <a class="split-button" href={NEWSLETTER.landingPageUrl} target="_blank" rel="noopener">Subscribe free</a>
-      <p class="split-note">You will finish signup on our secure Kit page. Unsubscribe anytime. No spam ever. See our <a href={withBase('/privacy/')}>Privacy</a> page.</p>
+      <p class="split-note">Secure signup with Kit. Unsubscribe anytime. No spam ever.</p>
     </div>
     <div class="split-panel split-panel-premium">
-      <p class="eyebrow split-eyebrow-premium">
-        <svg class="split-crown" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 18.5h18l-1.2-9.1-4.8 3.8L12 5l-3 8.2-4.8-3.8L3 18.5Zm0 2h18v1.6H3v-1.6Z"/></svg>
+      <p class="eyebrow split-eyebrow split-eyebrow-premium">
+        <svg class="split-icon split-crown" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 18.5h18l-1.2-9.1-4.8 3.8L12 5l-3 8.2-4.8-3.8L3 18.5Zm0 2h18v1.6H3v-1.6Z"/></svg>
         Premium
       </p>
       <h2 id={`premium-heading-${idSuffix}`}>Airways Record Premium</h2>

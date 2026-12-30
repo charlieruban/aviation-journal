@@ -798,29 +798,32 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
   :root:not([data-theme="light"]) .header-actions .premium-button{color:#f5c542!important}
 }
 
-/* Split newsletter + Premium box (Ventus, 2026-12-30) */
-.split-signup{display:grid;grid-template-columns:1fr 1fr;background:var(--surface-solid);border:1px solid var(--border);border-radius:16px;margin:28px 0;color:var(--text);overflow:hidden}
-.split-panel{padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+/* Split newsletter + Premium box (Ventus, 2026-12-30) — mirrored, uniform panels */
+.split-signup{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:var(--surface-solid);border:1px solid var(--border);border-radius:16px;margin:28px 0;color:var(--text);overflow:hidden}
+.split-panel{padding:26px;display:grid;grid-template-rows:20px auto 1fr auto auto auto;align-items:start;justify-items:start}
 .split-panel-premium{border-left:1px solid var(--border)}
-.split-panel h2{margin:0 0 8px;font-size:1.35rem;line-height:1.2}
-.split-panel .eyebrow{color:var(--accent-strong);margin:0 0 8px}
-.split-eyebrow-premium{display:inline-flex;align-items:center;gap:6px;color:#a87400!important}
+.split-panel .eyebrow{margin:0}
+.split-eyebrow{display:inline-flex;align-items:center;gap:6px;height:20px;line-height:20px;color:var(--accent-strong)}
+.split-eyebrow-premium{color:#a87400!important}
 :root[data-theme="dark"] .split-eyebrow-premium{color:#f5c542!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .split-eyebrow-premium{color:#f5c542!important}}
-.split-crown{flex:0 0 auto}
-.split-copy{margin:0;color:var(--muted);line-height:1.55}
-.split-price{margin:14px 0 0;font-size:1.25rem;font-weight:750;line-height:1.2}
+.split-icon{flex:0 0 auto;width:16px;height:16px}
+.split-panel h2{margin:10px 0 0;font-size:1.35rem;line-height:1.2;min-height:1.2em}
+.split-copy{margin:10px 0 0;color:var(--muted);font-size:1rem;line-height:1.55;min-height:calc(1.55em * 3)}
+.split-price{margin:18px 0 0;font-size:1.25rem;font-weight:750;line-height:1.2;min-height:1.2em;white-space:nowrap}
 .split-price span{font-size:.92rem;font-weight:600;color:var(--muted)}
-.split-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;margin-top:16px;border-radius:12px;background:#111111!important;border:1px solid #111111!important;color:#ffffff!important;font-size:.95rem;font-weight:650;text-decoration:none;box-shadow:none;filter:none}
+.split-button{display:inline-flex;align-items:center;justify-content:center;width:190px;max-width:100%;height:46px;min-height:46px;padding:0 20px;margin-top:16px;border-radius:12px;background:#111111!important;border:1px solid #111111!important;color:#ffffff!important;font-size:.95rem;font-weight:650;line-height:1;text-decoration:none;box-shadow:none;filter:none;box-sizing:border-box}
 .split-button:hover{background:#2a2a2a!important;border-color:#2a2a2a!important}
 :root[data-theme="dark"] .split-button{background:#ffffff!important;border-color:#ffffff!important;color:#111111!important}
 :root[data-theme="dark"] .split-button:hover{background:#e8e8e8!important;border-color:#e8e8e8!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .split-button{background:#ffffff!important;border-color:#ffffff!important;color:#111111!important}:root:not([data-theme="light"]) .split-button:hover{background:#e8e8e8!important;border-color:#e8e8e8!important}}
-.split-note{margin:12px 0 0;color:var(--muted);font-size:.88rem;line-height:1.5}
-.split-signup.compact .split-panel{padding:18px}
+.split-note{margin:12px 0 0;color:var(--muted);font-size:.88rem;line-height:1.5;min-height:3em}
+.split-signup.compact .split-panel{padding:20px}
 @media (max-width:700px){
   .split-signup{grid-template-columns:1fr}
-  .split-panel{padding:18px 16px}
+  .split-panel{padding:20px 18px}
   .split-panel-premium{border-left:0;border-top:1px solid var(--border)}
-  .split-button{width:100%;box-sizing:border-box}
+  .split-copy{min-height:0}
+  .split-note{min-height:0}
+  .split-button{width:100%}
 }
