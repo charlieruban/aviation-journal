@@ -596,3 +596,17 @@ h1,h2,h3,.brand,.card h2,.card h3,.article-shell h1{
 @media (prefers-color-scheme:dark){.fleet-table tbody tr:nth-child(even) td{background:#1d2534}.fleet-table-total td{background:#24365c!important}}
 html[data-theme="dark"] .fleet-table tbody tr:nth-child(even) td{background:#1d2534}
 html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
+
+/* Fleet theme fix: readable in light and dark */
+.fleet-profile{background:var(--surface-solid);color:var(--text)}
+.fleet-profile h2,.fleet-profile .fleet-total strong{color:var(--text)}
+.fleet-table td{color:var(--text);background:var(--surface-solid)}
+.fleet-table tbody tr:nth-child(even) td{background:#eef4fb;color:#122033}
+.fleet-table-total td{background:#dbe9ff!important;color:#122033}
+.fleet-stats div{background:var(--surface-solid);color:var(--text)}
+:root[data-theme="dark"] .fleet-table tbody tr:nth-child(even) td{background:#1d2b3d;color:#eef6ff}
+:root[data-theme="dark"] .fleet-table-total td{background:#274a7c!important;color:#ffffff}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .fleet-table tbody tr:nth-child(even) td{background:#1d2b3d;color:#eef6ff}
+  :root:not([data-theme="light"]) .fleet-table-total td{background:#274a7c!important;color:#ffffff}
+}

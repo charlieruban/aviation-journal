@@ -39,7 +39,6 @@ const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00
       return (
       <article class="card fleet-card" data-fleet-card data-name={name.toLowerCase()} data-search={`${name} ${entity?.headquarters || ''}`.toLowerCase()}>
         <h2><a class="card-title" href={withBase(profilePath)}>{name}</a></h2>
-        {entity?.headquarters && <div class="meta">Headquarters: {entity.headquarters}</div>}
         <div class="card-actions">
           <a class="button" href={withBase(profilePath)}>Airline profile</a>
         </div>
