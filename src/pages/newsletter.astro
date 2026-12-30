@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
+import { SITE, withBase } from '../lib/site';
+---
+<BaseLayout title="Newsletter" description="The Airways Record briefing: every week, the biggest airline stories summarised in one email, in simple English. Every airline story matters." path="/newsletter/">
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Newsletter' }]} />
+  <section class="premium-hero">
+    <p class="eyebrow">Newsletter</p>
+    <h1>The Airways Record briefing</h1>
+    <p class="premium-tagline">{SITE.tagline}</p>
+    <p class="lede">Every week, the biggest airline stories summarised in one email. Read the week in aviation in minutes, in simple English, wherever you are.</p>
+  </section>
+
+  <NewsletterSignup idSuffix="page" />
+
+  <section aria-labelledby="newsletter-editions-heading">
+    <h2 id="newsletter-editions-heading" class="section-heading">What you get every week</h2>
+    <ul class="premium-benefits">
+      <li><strong>The week's top stories</strong><span>The biggest airline stories of the week, summarised clearly in one email.</span></li>
+      <li><strong>Airlines and routes</strong><span>New routes, airline plans and the changes that affect passengers.</span></li>
+      <li><strong>Airports and aircraft</strong><span>Airport developments and the aircraft stories everyone is talking about.</span></li>
+      <li><strong>Fleet highlights</strong><span>Orders, deliveries and fleet changes from airlines around the world.</span></li>
+    </ul>
+    <p>One email a week, written in simple English. No spam, no selling your email address, and every email includes an unsubscribe link so you can leave at any time.</p>
+    <p>Premium members will also receive a deeper Premium briefing in future. See <a href={withBase('/premium/')}>Airways Record Premium</a>.</p>
+  </section>
+
+  <section aria-labelledby="newsletter-sponsor-heading">
+    <h2 id="newsletter-sponsor-heading" class="section-heading">Sponsor the briefing</h2>
+    <p>Aviation businesses can sponsor The Airways Record briefing and reach readers who follow airlines, airports and aircraft every day. Sponsored messages are always clearly labelled.</p>
+    <p><a class="button primary" href={withBase('/advertise/')}>Advertise with us</a></p>
+  </section>
+</BaseLayout>

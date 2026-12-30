@@ -453,3 +453,34 @@ this public repository. Real member accounts, entitlement checks and secure
 premium content require the Phase 2 backend with authentication, a database
 and Stripe webhooks. Do not publish genuinely sensitive premium content
 until that backend exists.
+
+## Newsletter (provider-ready)
+
+The Airways Record briefing signup appears on the homepage (after Popular
+this week), at the end of articles, and on `/newsletter/`. Config lives in
+`src/data/newsletter.json`: `enabled`, `provider`, `providerName`,
+`formAction`, `emailFieldName`.
+
+While `formAction` is empty, Subscribe honestly opens the reader's email app
+with a prefilled message to the contact email to confirm subscription. No
+emails are stored by the website and no instant subscription is faked.
+
+### Connecting a provider (Brevo / Mailchimp / Buttondown)
+
+1. Create a free account with Brevo, Mailchimp or Buttondown.
+2. Create a list/audience called "Airways Record briefing".
+3. Turn ON double opt-in, so subscribers confirm by email. This protects
+   deliverability and proves consent.
+4. Create a signup form in the provider and copy its form action URL
+   (Brevo: Contacts > Forms > share/embed, copy the `action="..."` URL;
+   Mailchimp: Audience > Signup forms > Embedded forms, copy the form
+   action; Buttondown: Settings > Embedding, copy the form action).
+5. In `src/data/newsletter.json` set `provider` (e.g. `"brevo"`),
+   `providerName` (e.g. `"Brevo"`), `formAction` to that URL, and
+   `emailFieldName` to the provider's email field name if it is not
+   `email` (Mailchimp uses `EMAIL`, Brevo usually `EMAIL`, Buttondown
+   uses `email`).
+6. Rebuild and deploy. The form then POSTs directly to the provider, which
+   sends the confirmation email and handles unsubscribes.
+7. Never put provider API keys in this repository. Form action URLs are
+   public; API keys belong only in a backend.

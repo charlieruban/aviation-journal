@@ -5,6 +5,7 @@ import StoryFeed from '../../components/StoryFeed.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateBox from '../../components/AffiliateBox.astro';
 import PremiumPaywall from '../../components/PremiumPaywall.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
 import { formatDateTime, relativeTime } from '../../lib/format';
@@ -143,6 +144,8 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     </div>
 
   </article>
+
+  <NewsletterSignup idSuffix="article" compact />
 
   {related.length > 0 && (
     <section aria-labelledby="related-heading">

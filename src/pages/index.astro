@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryFeed from '../components/StoryFeed.astro';
 import AdSlot from '../components/AdSlot.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { getVisibleArticles, articlePath } from '../lib/articles';
 import { relativeTime } from '../lib/format';
 import { SITE, absoluteUrl, withBase, slugify } from '../lib/site';
@@ -107,6 +108,8 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
       ))}
     </div>
   </section>
+
+  <NewsletterSignup idSuffix="home" />
 
   {quotes.length > 0 && (
     <div slot="above-header" class="stock-strip" aria-label="Aviation and aerospace share prices">
