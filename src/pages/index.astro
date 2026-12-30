@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryFeed from '../components/StoryFeed.astro';
-import { getVisibleArticles } from '../lib/articles';
-import { SITE, absoluteUrl } from '../lib/site';
+import { getVisibleArticles, articlePath } from '../lib/articles';
+import { relativeTime } from '../lib/format';
+import { SITE, absoluteUrl, withBase, slugify } from '../lib/site';
 const articles = await getVisibleArticles();
-const featured = articles.find((a) => a.data.featured) || articles[0];
-const ordered = featured ? [featured, ...articles.filter((a) => a.data.slug !== featured.data.slug)] : [];
+const trending = articles.slice(0, 5);
+const latest = articles.slice(5);
+const ticker = articles.slice(0, 8);
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -14,8 +16,62 @@ const structuredData = {
   description: SITE.description,
   inLanguage: 'en-GB'
 };
+const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.startsWith('http') ? a.data.image.src : withBase(a.data.image.src)) : undefined;
 ---
 <BaseLayout title={SITE.name} description={SITE.description} path="/" structuredData={structuredData}>
   <h1 class="sr-only">Latest world aviation news</h1>
-  <StoryFeed articles={ordered} emptyTitle="No stories yet." emptyText="The first checked briefings will appear here after human review." />
+
+  <div class="news-ticker" aria-label="Latest updates">
+    <span class="ticker-label">Latest update</span>
+    <div class="ticker-viewport">
+      {ticker.map((a, i) => (
+        <a class:list={['ticker-item', { active: i === 0 }]} href={withBase(articlePath(a))} data-ticker-item>{a.data.title}</a>
+      ))}
+    </div>
+  </div>
+
+  <section class="trending" aria-label="Trending now">
+    <h2 class="section-heading">Trending now</h2>
+    <div class="trending-grid">
+      {trending.map((a, i) => (
+        <article class:list={['trend-card', { lead: i === 0 }]}>
+          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={img(a)} alt={a.data.image.alt} width="1200" height="675" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" /></a>}
+          <div class="trend-body">
+            <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
+            <h3><a class="card-title" href={withBase(articlePath(a))}>{a.data.title}</a></h3>
+            {i === 0 && <p class="standfirst">{a.data.standfirst}</p>}
+            <div class="meta"><time datetime={a.data.publishedAt.toISOString()} data-relative-time={a.data.publishedAt.toISOString()}>{relativeTime(a.data.publishedAt)}</time></div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section aria-label="Latest news">
+    <h2 class="section-heading">Latest news</h2>
+    <StoryFeed articles={latest} emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
+  </section>
+
+  <script is:inline>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll('[data-ticker-item]'));
+      if (items.length < 2) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var index = 0, timer = null;
+      function show(next) {
+        items[index].classList.remove('active');
+        index = next % items.length;
+        items[index].classList.add('active');
+      }
+      function start() { timer = setInterval(function () { show(index + 1); }, 4500); }
+      function stop() { if (timer) clearInterval(timer); timer = null; }
+      var strip = document.querySelector('.news-ticker');
+      if (strip) {
+        strip.addEventListener('mouseenter', stop);
+        strip.addEventListener('mouseleave', start);
+        strip.addEventListener('touchstart', stop, { passive: true });
+      }
+      start();
+    })();
+  </script>
 </BaseLayout>

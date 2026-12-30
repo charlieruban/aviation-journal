@@ -612,3 +612,33 @@ html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
 }
 
 .fleet-flag{font-size:1.05em;margin-left:4px}
+
+/* Homepage: ticker, trending, latest (mobile first) */
+.news-ticker{display:flex;align-items:center;gap:10px;background:#0b5fff;color:#fff;border-radius:12px;padding:8px 12px;margin:0 0 18px;min-height:40px}
+.ticker-label{flex:0 0 auto;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.18);padding:4px 8px;border-radius:999px;white-space:nowrap}
+.ticker-viewport{position:relative;flex:1;min-width:0;height:1.35em;overflow:hidden}
+.ticker-item{position:absolute;inset:0;color:#fff;text-decoration:none;font-weight:650;font-size:.92rem;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(6px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
+.ticker-item.active{opacity:1;transform:none;pointer-events:auto}
+.section-heading{font-size:1.25rem;font-weight:750;letter-spacing:-.015em;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--text)}
+.trending{margin:0 0 26px}
+.trending-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.trend-card{background:var(--surface-solid);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.trend-image{display:block;aspect-ratio:16/9;overflow:hidden;background:var(--surface-soft)}
+.trend-image img{width:100%;height:100%;object-fit:cover;display:block}
+.trend-body{padding:14px 16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.trend-card h3{margin:0;font-size:1.08rem;line-height:1.3}
+.trend-card.lead h3{font-size:1.45rem;line-height:1.22}
+.trend-card .standfirst{margin:0}
+@media (min-width:640px){
+  .trending-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trend-card.lead{grid-column:1/-1}
+  .trend-card.lead .trend-image{aspect-ratio:21/9}
+}
+@media (min-width:1024px){
+  .trending-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .trend-card.lead{grid-column:span 2;grid-row:span 2}
+  .trend-card.lead .trend-image{aspect-ratio:16/10}
+  .trend-card.lead h3{font-size:1.7rem}
+  .ticker-item{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){.ticker-item{transition:none}}
