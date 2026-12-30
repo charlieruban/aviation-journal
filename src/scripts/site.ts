@@ -29,7 +29,6 @@ function syncThemeButton() {
   const dark = document.documentElement.dataset.theme === 'dark' ||
     (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
   themeButton?.setAttribute('aria-pressed', String(dark));
-  themeButton?.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   const label = themeButton?.querySelector('[data-theme-label]');
   if (label) label.textContent = dark ? 'Light' : 'Dark';
 }

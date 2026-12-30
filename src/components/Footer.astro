@@ -1,22 +1,30 @@
 ---
-import { SITE, withBase } from '../lib/site';
+import { withBase } from '../lib/site';
 import AdSlot from './AdSlot.astro';
-const links = [
-  ['About', '/about/'], ['Contact', '/contact/'], ['Privacy', '/privacy/'],
-  ['Terms', '/terms/'], ['Corrections', '/corrections/'], ['Advertise', '/advertise/'], ['Premium', '/premium/'], ['Newsletter', '/newsletter/']
+const groups = [
+  { heading: 'Company', links: [['About', '/about/'], ['Contact', '/contact/'], ['Advertise', '/advertise/']] },
+  { heading: 'Legal', links: [['Privacy', '/privacy/'], ['Terms', '/terms/'], ['Corrections', '/corrections/']] },
+  { heading: 'Reader', links: [['Premium', '/premium/'], ['Newsletter', '/newsletter/'], ['Saved', '/saved/'], ['RSS', '/rss.xml']] }
 ];
 ---
 <footer class="site-footer">
   <div class="footer-inner">
     <AdSlot placement="footer" />
-    <nav class="footer-links" aria-label="Footer">
-      {links.map(([label, path]) => <a href={withBase(path)}>{label}</a>)}
-      <a href={withBase('/saved/')}>Saved</a>
-      <a href={withBase('/rss.xml')}>RSS</a>
-      <button class="icon-button footer-theme-button" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
-        <span data-theme-label>Dark</span>
-      </button>
+    <a class="footer-brand" href={withBase('/')} aria-label="Airways Record home">
+      <span>AIRWAYS</span>
+      <img src={withBase('/logo.svg')} alt="" width="34" height="34" />
+      <span>RECORD</span>
+    </a>
+    <nav class="footer-groups" aria-label="Footer">
+      {groups.map((group) => (
+        <div class="footer-group">
+          <h2>{group.heading}</h2>
+          <ul>
+            {group.links.map(([label, path]) => <li><a href={withBase(path)}>{label}</a></li>)}
+          </ul>
+        </div>
+      ))}
     </nav>
-    <p class="footer-note">© {new Date().getFullYear()} Airways Record. Every airline story matters.</p>
+    <p class="footer-note">© {new Date().getFullYear()} Airways Record</p>
   </div>
 </footer>
