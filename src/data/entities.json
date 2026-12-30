@@ -2862,5 +2862,31 @@
       "From Vienna, the network reaches more than 120 destinations, with dense coverage of central, eastern and south-eastern Europe and long-haul flights to North America and Asia. Cities such as Bangkok, Chicago, Montreal, New York, Toronto and Washington feature in the long-haul programme, while European services feed those flights with connecting passengers. The airline sells itself on Austrian hospitality, food and music, but the commercial core is the hub: short flights from smaller European cities meeting long-haul departures in timed banks. Competition at Vienna from low-cost airlines keeps fares and costs under constant pressure.",
       "Planned nonstop flights between Vienna and Perth from December 2027 would take Austrian Airlines into Australia for the first time and give Lufthansa Group its longest route. The seasonal service uses the Boeing 787-9, whose range makes a flight of about 15 hours eastbound and 16 hours westbound possible. Success would depend on premium demand, cargo and connecting traffic beyond Vienna, since three weekly flights offer limited choice. The route also tests whether Perth can support a European nonstop alongside established services through Asia and the Middle East."
     ]
+  },
+  {
+    "name": "Icelandair",
+    "slug": "icelandair",
+    "type": "airline",
+    "aliases": [
+      "Icelandair"
+    ],
+    "founded": "Roots in Flugfelag Akureyrar, founded on 3 June 1937; Icelandair name adopted in 1979",
+    "headquarters": "Hafnarfjordur, Iceland",
+    "ceo": "Bogi Nils Bogason (president and chief executive of Icelandair Group since December 2018)",
+    "employees": "About 3,638 across Icelandair Group in 2023",
+    "fleet": "Boeing 737 MAX 8 and MAX 9 and Airbus A321LR aircraft, replacing Boeing 757 and Boeing 767 passenger aircraft in early January 2027, plus Dash 8 aircraft on domestic services",
+    "locations": "Hub at Keflavik International Airport, with domestic services from Reykjavik Airport and about 60 destinations in Europe and North America",
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/Icelandair",
+      "https://www.Icelandair.com/en-gb/about/management/",
+      "https://www.aeroroutes.com/eng/261229-fijan27"
+    ],
+    "paragraphs": [
+      "Icelandair is the flag carrier of Iceland and the main airline of Icelandair Group, a listed aviation and tourism company. Its roots go back to 3 June 1937, when Flugfelag Akureyrar was founded in Akureyri on the north coast. The modern airline took shape through the 1973 merger of domestic carrier Flugfelag Islands and international airline Loftleidir, with the Icelandair name adopted in 1979. Headquarters are in Hafnarfjordur, near Reykjavik, while almost all international flying passes through Keflavik International Airport. Domestic services and flights to Greenland use Reykjavik Airport, close to the city centre.",
+      "Iceland sits midway between Europe and North America, and that position defines the business. Icelandair sells stopovers in Iceland and one-stop journeys between the two continents through Keflavik, where banks of arriving and departing flights meet each day. The network covers about 60 destinations, with European cities such as London, Copenhagen, Paris, Amsterdam and Frankfurt on one side and North American cities including Boston, New York, Toronto, Chicago, Denver and Seattle on the other. Tourism to Iceland itself is the third leg, so volcanic eruptions, winter weather and the strength of the krona all affect demand. Passengers can add a stop in Iceland for up to seven days without extra airfare, turning a connection into a short holiday and filling seats that might otherwise travel empty.",
+      "For decades the Boeing 757 was the aircraft that made the model work, with the range for North America and the size for thinner European routes. Icelandair also operated Boeing 767 aircraft on busier services. Fleet renewal has replaced that pairing with Boeing 737 MAX 8 and MAX 9 aircraft for shorter sectors and Airbus A321LR aircraft, first delivered in December 2024, for longer routes. Airbus A321XLR aircraft are planned to extend range further. The last Boeing 757 and Boeing 767 passenger flights are scheduled for early January 2027, earlier than once planned because of high fuel costs.",
+      "Bogi Nils Bogason has been president and chief executive of Icelandair Group since December 2018, after serving as chief financial officer from 2008. The group employed about 3,638 people in 2023, and its wider businesses include Icelandair Cargo and aircraft leasing company Loftleidir Icelandic. Cargo matters in a country that imports much of what it consumes and exports fresh fish by air. The airline names its aircraft after Icelandic volcanoes, a tradition that links the fleet to the landscape visitors come to see, and Saga Premium is its business class cabin.",
+      "Competition is intense for a small home market. Low-cost rivals have repeatedly entered the Keflavik market, and large European and North American airlines compete for the same connecting passengers through their own hubs. Icelandair answers with frequency, stopover holidays and partnerships, including codeshares that widen its reach beyond its own network. Weather at Keflavik, airspace disruption from volcanic ash and swings in fuel prices remain constant risks. Its advantage stays geographic: no other hub sits so neatly between the two continents it connects. Seasonal flying to places such as Faro and Venice, and newer links including Istanbul and Edinburgh, show how the airline keeps testing markets while protecting the core transatlantic banks at Keflavik through the winter."
+    ]
   }
 ]
