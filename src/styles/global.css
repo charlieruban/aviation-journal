@@ -735,7 +735,12 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
 :root[data-theme="dark"] .newsletter-form input[type="email"]{border-color:#4a6a8a}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .newsletter-form input[type="email"]{border-color:#4a6a8a}}
 .newsletter-form input[type="email"]:focus{outline:3px solid var(--focus,#ffb14e);outline-offset:1px}
-.newsletter-form .button{min-height:44px;padding:10px 20px;font-size:.95rem;cursor:pointer}
+.newsletter-form .button{min-height:44px;padding:10px 20px;font-size:.95rem;font-weight:600;cursor:pointer;border-radius:12px;box-shadow:none;filter:none}
+.newsletter-form .button.primary{background:#111111;border-color:#111111;color:#ffffff}
+.newsletter-form .button.primary:hover{filter:none;background:#2a2a2a;border-color:#2a2a2a}
+:root[data-theme="dark"] .newsletter-form .button.primary{background:#ffffff;border-color:#ffffff;color:#111111}
+:root[data-theme="dark"] .newsletter-form .button.primary:hover{background:#e8e8e8;border-color:#e8e8e8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .newsletter-form .button.primary{background:#ffffff;border-color:#ffffff;color:#111111}:root:not([data-theme="light"]) .newsletter-form .button.primary:hover{background:#e8e8e8;border-color:#e8e8e8}}
 .newsletter-status{flex:1 1 100%;margin:0;color:var(--accent-strong);font-weight:600;font-size:.92rem}
 .newsletter-status:empty{display:none}
 .newsletter-note{margin:12px 0 0;color:var(--muted);font-size:.88rem;line-height:1.5}
