@@ -11,7 +11,6 @@ type Tier = (typeof PREMIUM.tiers)[number];
 export function tierCtaHref(tier: Tier): string {
   const links = PREMIUM.stripePaymentLinks as Record<string, string>;
   if (tier.id === 'premium' && links.premiumMonthly) return links.premiumMonthly;
-  if (tier.id === 'corporate' && links.corporateYearly) return links.corporateYearly;
   if ('ctaPath' in tier && tier.ctaPath) return tier.ctaPath;
   const subject = encodeURIComponent(`Airways Record ${tier.name} membership enquiry`);
   const body = encodeURIComponent([
