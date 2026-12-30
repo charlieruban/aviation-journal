@@ -1664,6 +1664,35 @@
   "flag": "🇦🇪"
  },
  {
+  "name": "Eurowings",
+  "slug": "eurowings",
+  "sourceUrl": "https://www.planespotters.net/airline/Eurowings",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 69,
+  "inService": 65,
+  "parked": 4,
+  "future": 0,
+  "averageAge": 14.1,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 23
+   },
+   {
+    "type": "Airbus A320",
+    "count": 35
+   },
+   {
+    "type": "Airbus A321",
+    "count": 11
+   }
+  ],
+  "verified": true,
+  "country": "Germany",
+  "countryCode": "DE",
+  "flag": "🇩🇪"
+ },
+ {
   "name": "EVA Air",
   "slug": "eva-air",
   "sourceUrl": "https://www.planespotters.net/airline/EVA-Airways",
