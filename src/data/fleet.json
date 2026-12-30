@@ -2264,6 +2264,22 @@
     "flag": "🇺🇸"
   },
   {
+    "name": "JSX",
+    "slug": "jsx",
+    "sourceUrl": "https://www.planespotters.net/airline/JSX",
+    "lastUpdated": null,
+    "totalCurrent": null,
+    "inService": null,
+    "parked": null,
+    "future": null,
+    "averageAge": null,
+    "breakdown": [],
+    "verified": false,
+    "country": "United States",
+    "countryCode": "US",
+    "flag": "🇺🇸"
+  },
+  {
     "name": "Kenya Airways",
     "slug": "kenya-airways",
     "sourceUrl": "https://www.planespotters.net/airline/Kenya-Airways",
@@ -3924,6 +3940,22 @@
     "flag": "🇺🇸"
   },
   {
+    "name": "Uzbekistan Airways",
+    "slug": "uzbekistan-airways",
+    "sourceUrl": "https://www.planespotters.net/airline/Uzbekistan-Airways",
+    "lastUpdated": null,
+    "totalCurrent": null,
+    "inService": null,
+    "parked": null,
+    "future": null,
+    "averageAge": null,
+    "breakdown": [],
+    "verified": false,
+    "country": "Uzbekistan",
+    "countryCode": "UZ",
+    "flag": "🇺🇿"
+  },
+  {
     "name": "VietJet Air",
     "slug": "vietjet-air",
     "sourceUrl": "https://www.planespotters.net/airline/VietJetAir",
@@ -4179,21 +4211,5 @@
     "country": "China",
     "countryCode": "CN",
     "flag": "🇨🇳"
-  },
-  {
-    "name": "Uzbekistan Airways",
-    "slug": "uzbekistan-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Uzbekistan-Airways",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Uzbekistan",
-    "countryCode": "UZ",
-    "flag": "🇺🇿"
   }
 ]
