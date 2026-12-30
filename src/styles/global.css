@@ -849,3 +849,9 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
 .related-feed .card{height:100%}
 .related-feed .card-actions{margin-top:auto;padding-top:8px}
 @media (min-width:1024px){.related-feed{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Long-form report tables */
+.review-body table,.article-body table{width:100%;border-collapse:collapse;margin:22px 0;font-family:var(--sans);font-size:.96rem;line-height:1.55}
+.review-body th,.article-body th{background:var(--surface-soft,#f1f4f8);color:var(--text);text-align:left;padding:12px 14px;border:1px solid var(--border)}
+.review-body td,.article-body td{padding:11px 14px;border:1px solid var(--border);vertical-align:top;color:var(--text)}
+.review-body tbody tr:nth-child(even),.article-body tbody tr:nth-child(even){background:var(--surface-soft,#f6f8fb)}
+.premium-teaser p{margin:0 0 1em}

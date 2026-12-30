@@ -25,8 +25,9 @@ const articles = defineCollection({
     sourcePublishedAt: z.coerce.date().optional(),
     publishedAt: z.coerce.date(),
     updatedAt: z.coerce.date().optional(),
-    author: z.enum(['Airways Record', 'Aviation Journal']).default('Airways Record'),
-    format: z.enum(['news', 'review']).default('news'),
+    author: z.string().min(2).default('Airways Record'),
+    format: z.enum(['news', 'review', 'report']).default('news'),
+    readingMinutes: z.number().int().positive().optional(),
     status: z.enum(['draft', 'published', 'sample']),
     featured: z.boolean().default(false),
     image: z.object({

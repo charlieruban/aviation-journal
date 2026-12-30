@@ -372,9 +372,9 @@ exist; the media kit and rate card are "available on request".
 Direct-sold creatives: set `provider: "custom"`, `href` to the advertiser
 landing page, `alt` text, and `creatives` with `desktop`, `tablet` and
 `mobile` image entries (`src`, `width`, `height`) in `src/data/ads.json`.
-The Sensoory campaign uses this format. Direct advertisements are served by
-Airways Record with no tracking cookies, are labelled "Advertisement", link
-with `rel="sponsored nofollow noopener"`, and show without cookie consent.
+Direct advertisements are served by Airways Record with no tracking cookies,
+are labelled "Advertisement", link with `rel="sponsored nofollow noopener"`,
+and show without cookie consent. All placements are currently disabled.
 Legacy trusted markup can still go in `html`; treat it like code.
 
 ### Sponsored articles

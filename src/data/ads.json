@@ -2,228 +2,94 @@
   "adsenseClientId": "",
   "placements": {
     "homepage-top": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/billboard-970x250.svg",
-          "width": 970,
-          "height": 250
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/large-mobile-320x100.svg",
-          "width": 320,
-          "height": 100
-        }
-      }
+      "creatives": {}
     },
     "homepage-between-sections": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "creatives": {}
     },
     "homepage-half-page": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/half-page-300x600.svg",
-          "width": 300,
-          "height": 600
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "creatives": {}
     },
     "article-below-headline": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/large-mobile-320x100.svg",
-          "width": 320,
-          "height": 100
-        }
-      }
+      "creatives": {}
     },
     "article-mid": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/medium-rectangle-300x250.svg",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "creatives": {}
     },
     "article-end": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/large-rectangle-336x280.svg",
-          "width": 336,
-          "height": 280
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/large-rectangle-336x280.svg",
-          "width": 336,
-          "height": 280
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/large-rectangle-336x280.svg",
-          "width": 336,
-          "height": 280
-        }
-      }
+      "creatives": {}
     },
     "category-top": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/mobile-banner-320x50.svg",
-          "width": 320,
-          "height": 50
-        }
-      }
+      "creatives": {}
     },
     "footer": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "desktop": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "tablet": {
-          "src": "/images/ads/sensoory/leaderboard-728x90.svg",
-          "width": 728,
-          "height": 90
-        },
-        "mobile": {
-          "src": "/images/ads/sensoory/mobile-banner-320x50.svg",
-          "width": 320,
-          "height": 50
-        }
-      }
+      "creatives": {}
     },
     "mobile-sticky": {
-      "enabled": true,
-      "provider": "custom",
-      "href": "https://sensoory.com",
-      "alt": "Sensoory. Rate your feelings. Every feeling counts.",
+      "enabled": false,
+      "provider": "none",
+      "href": "",
+      "alt": "",
       "adsenseSlot": "",
       "format": "auto",
       "html": "",
-      "creatives": {
-        "mobile": {
-          "src": "/images/ads/sensoory/mobile-banner-320x50.svg",
-          "width": 320,
-          "height": 50
-        }
-      }
+      "creatives": {}
     }
   }
 }

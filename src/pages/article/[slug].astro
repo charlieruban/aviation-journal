@@ -45,7 +45,7 @@ const articleData = d.status === 'published' ? {
   description: d.standfirst,
   datePublished: d.publishedAt.toISOString(),
   dateModified: (d.updatedAt || d.publishedAt).toISOString(),
-  author: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
+  author: (d.author && d.author !== 'Airways Record' && d.author !== 'Aviation Journal') ? { '@type': 'Person', name: d.author } : { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
   publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.svg', Astro.site) } },
   inLanguage: 'en-GB',
   isAccessibleForFree: !(d.access === 'premium' || d.access === 'corporate'),
@@ -58,11 +58,13 @@ const articleData = d.status === 'published' ? {
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
 const isPaid = d.access === 'premium' || d.access === 'corporate';
 const isReview = d.format === 'review';
+const displayAuthor = (!d.author || d.author === 'Aviation Journal') ? SITE.name : d.author;
 const linkedEntities = new Set<string>();
 const linkedStandfirst = linkify(d.standfirst, linkedEntities);
 const linkedParagraphs = summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
 const linkedKeyFacts = d.keyFacts.map((fact) => linkify(fact, linkedEntities));
 const linkedWhy = linkify(d.whyItMatters, linkedEntities);
+const teaserParagraphs = linkedParagraphs.slice(0, 2);
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
   ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
@@ -83,7 +85,8 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     <h1>{d.title}</h1>
     <p class="article-standfirst" set:html={linkedStandfirst}></p>
     <div class="article-meta">
-      <span>By {SITE.name}</span>
+      <span>By {displayAuthor}</span>
+      {d.format === 'report' && <span>Premium Aviation Report{d.readingMinutes ? ` · ${d.readingMinutes} min read` : ''}</span>}
       <span>
         <time datetime={d.publishedAt.toISOString()} data-relative-time={d.publishedAt.toISOString()}>{relativeTime(d.publishedAt)}</time>
         {' · '}{formatDateTime(d.publishedAt)}
@@ -101,7 +104,12 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     )}
 
     {isPaid ? (
-      <PremiumPaywall access={d.access} />
+      <>
+        <div class="article-body premium-teaser">
+          {teaserParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
+        </div>
+        <PremiumPaywall access={d.access} />
+      </>
     ) : isReview ? (
       <>
     <aside class="key-facts glass review-glance" aria-labelledby="key-facts-heading">
