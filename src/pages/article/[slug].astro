@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import StoryFeed from '../../components/StoryFeed.astro';
+import StoryCard from '../../components/StoryCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateBox from '../../components/AffiliateBox.astro';
 import PremiumPaywall from '../../components/PremiumPaywall.astro';
@@ -23,7 +23,7 @@ const { article } = Astro.props;
 const d = article.data;
 const { Content } = await render(article);
 const all = await getVisibleArticles();
-const related = [...relatedArticles(article, all), ...all.filter((item) => item.data.slug !== d.slug && !relatedArticles(article, all).some((rel) => rel.data.slug === item.data.slug))];
+const related = relatedArticles(article, all, 3);
 const path = articlePath(article);
 const href = withBase(path);
 const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
@@ -163,9 +163,11 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
   <NewsletterSignup idSuffix="article" compact />
 
   {related.length > 0 && (
-    <section aria-labelledby="related-heading">
-      <h2 id="related-heading">Keep reading</h2>
-      <StoryFeed articles={related} />
+    <section class="related-articles" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related articles</h2>
+      <div class="feed related-feed">
+        {related.map((item) => <StoryCard article={item} hideStandfirst />)}
+      </div>
     </section>
   )}
 </BaseLayout>

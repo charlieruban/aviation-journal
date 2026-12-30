@@ -837,3 +837,10 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
 .review-body figcaption{color:var(--muted);font-family:var(--sans);font-size:.88rem;line-height:1.5;margin-top:8px}
 .review-body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:560px){.review-body h2{font-size:1.35rem}.review-body figure{margin:22px 0}.review-body figure img{border-radius:16px}}
+
+/* Related articles: exactly three compact uniform cards, no endless feed */
+.related-articles{margin-top:8px}
+.related-feed{align-items:stretch}
+.related-feed .card{height:100%}
+.related-feed .card-actions{margin-top:auto;padding-top:8px}
+@media (min-width:1024px){.related-feed{grid-template-columns:repeat(3,minmax(0,1fr))}}
