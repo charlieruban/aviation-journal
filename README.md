@@ -423,7 +423,7 @@ verified payment/advertising/affiliate reports once that backend exists.
 
 ## Premium membership (front-end foundation)
 
-`/premium/` presents Free, Premium (£4.99/month or £49/year) and Corporate
+`/premium/` presents Free and Premium ($1.99/month or $19.99/year)
 (£299/year) tiers. Prices, benefits and checkout links live in
 `src/data/premium.json` and are editable there.
 

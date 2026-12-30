@@ -1,1 +1,43 @@
-{"currency":"GBP","enabled":true,"note":"Editable prices. Add Stripe Payment Links below when the Stripe account is ready. Never put Stripe secret keys in this file or anywhere in the repository. Payment Links are public URLs only.","stripePaymentLinks":{"premiumMonthly":"","premiumYearly":""},"tiers":[{"benefits":["All Latest News briefings","Airlines, Aircraft, Airports, Fleet and Routes coverage","Saved stories on your device","Search across every story"],"ctaLabel":"Read free news","ctaPath":"/","id":"free","name":"Free","priceLabel":"£0","priceNote":"forever","summary":"Everyday aviation news, free for everyone."},{"benefits":["Exclusive investigations and analysis","Premium aviation reports","Fleet intelligence and deeper fleet data","Ad-free reading when advertising is live","Exclusive Premium newsletter","Saved reading lists"],"ctaLabel":"Join Premium","featured":true,"id":"premium","name":"Premium","priceLabel":"£4.99/month","priceNote":"or £49/year","summary":"Deeper reporting for readers who want the full story."}]}
+{
+  "currency": "USD",
+  "enabled": true,
+  "note": "Editable prices. Add Stripe Payment Links below when the Stripe account is ready. Never put Stripe secret keys in this file or anywhere in the repository. Payment Links are public URLs only.",
+  "stripePaymentLinks": {
+    "premiumMonthly": "",
+    "premiumYearly": ""
+  },
+  "tiers": [
+    {
+      "benefits": [
+        "All Latest News briefings",
+        "Airlines, Aircraft, Airports, Fleet and Routes coverage",
+        "Saved stories on your device",
+        "Search across every story"
+      ],
+      "ctaLabel": "Read free news",
+      "ctaPath": "/",
+      "id": "free",
+      "name": "Free",
+      "priceLabel": "$0",
+      "priceNote": "forever",
+      "summary": "Everyday aviation news, free for everyone."
+    },
+    {
+      "benefits": [
+        "Exclusive investigations and analysis",
+        "Premium aviation reports",
+        "Fleet intelligence and deeper fleet data",
+        "Ad-free reading when advertising is live",
+        "Exclusive Premium newsletter",
+        "Saved reading lists"
+      ],
+      "ctaLabel": "Join Premium",
+      "featured": true,
+      "id": "premium",
+      "name": "Premium",
+      "priceLabel": "$1.99/month",
+      "priceNote": "or $19.99/year",
+      "summary": "Deeper reporting for readers who want the full story."
+    }
+  ]
+}
