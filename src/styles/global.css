@@ -885,3 +885,9 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
 .header-left{display:flex;align-items:center;gap:6px}
 .theme-button{width:38px;height:38px;min-width:38px;min-height:38px;padding:0;border-radius:999px;display:grid;place-items:center;cursor:pointer;color:var(--text)}
 @media (max-width:700px){.theme-button{width:34px;height:34px;min-width:34px;min-height:34px}.header-left{gap:5px}}
+
+/* Tighten space before footer (Ventus, 2026-12-30): split box margin + main padding stacked to ~100px */
+main{padding-bottom:32px}
+main>.split-signup,main>.newsletter-signup{margin-bottom:0}
+main>.split-signup+.related-articles{margin-top:28px}
+@media (max-width:700px){main{padding-bottom:28px}}
