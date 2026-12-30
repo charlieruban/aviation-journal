@@ -7,7 +7,8 @@ export const NAV = [
   { name: 'Airports', path: '/airports/' },
   { name: 'Aircraft', path: '/aircraft/' },
   { name: 'Routes', path: '/routes/' },
-  { name: 'Countries', path: '/countries/' }
+  { name: 'Countries', path: '/countries/' },
+  { name: 'Fleet', path: '/fleet/' }
 ] as const;
 export const CATEGORIES = ['Airlines', 'Airports', 'Aircraft', 'Routes'] as const;
 export type Category = (typeof CATEGORIES)[number];

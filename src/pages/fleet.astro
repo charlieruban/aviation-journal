@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { ENTITIES, entityPath } from '../lib/entities';
+import { withBase } from '../lib/site';
+
+const airlines = ENTITIES.filter((e) => e.type === 'airline')
+  .slice()
+  .sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
+
+// Planespotters.net airline pages use the airline name with hyphens.
+// A few names differ there, so they are mapped explicitly.
+const planespottersSlug: Record<string, string> = {
+  'Air Algérie': 'Air-Algerie',
+  'China Southern Airlines': 'China-Southern-Airlines',
+  'China Eastern Airlines': 'China-Eastern-Airlines',
+  'Delta Air Lines': 'Delta-Air-Lines',
+  'Pakistan International Airlines': 'Pakistan-International-Airlines',
+  'TAP Air Portugal': 'TAP-Air-Portugal',
+  'UNI Air': 'UNI-Air',
+  'VietJet Air': 'VietJet-Air'
+};
+const planespottersUrl = (name: string) =>
+  `https://www.planespotters.net/airline/${planespottersSlug[name] || name.replace(/\s+/g, '-')}`;
+const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').replace(/\bjet\b/gi, 'aircraft');
+---
+<BaseLayout title="Airline fleets" description="Search airline fleet information, with a live fleet list for every airline from Planespotters.net." path="/fleet/">
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Fleet' }]} />
+  <section class="hero">
+    <p class="eyebrow">Fleet</p>
+    <h1>Airline fleets</h1>
+    <p class="lede">Search an airline to see its fleet. Each card links to that airline's live, up-to-date fleet list on Planespotters.net.</p>
+  </section>
+  <section class="country-tools" aria-label="Fleet search">
+    <form class="search-form" data-fleet-form>
+      <label for="fleet-search">Search airlines</label>
+      <input id="fleet-search" type="search" name="q" placeholder="Try British Airways, Emirates, Ryanair or Qantas" autocomplete="off" data-fleet-input />
+    </form>
+    <p role="status" aria-live="polite" data-fleet-status>{airlines.length} airlines</p>
+  </section>
+  <div class="feed" data-fleet-list>
+    {airlines.map((airline) => (
+      <article class="card" data-fleet-card data-search={`${airline.name} ${airline.headquarters} ${airline.fleet}`.toLowerCase()}>
+        <div class="meta"><span class="pill category">Airline fleet</span></div>
+        <h2><a class="card-title" href={withBase(entityPath(airline))}>{airline.name}</a></h2>
+        <p class="standfirst">{cleanFleet(airline.fleet || '')}.</p>
+        <div class="meta">Headquarters: {airline.headquarters}</div>
+        <div class="card-actions">
+          <a class="button primary" href={planespottersUrl(airline.name)} target="_blank" rel="noopener noreferrer">Live fleet on Planespotters.net</a>
+          <a class="button" href={withBase(entityPath(airline))}>Airline profile</a>
+        </div>
+      </article>
+    ))}
+  </div>
+  <div class="empty" data-fleet-empty hidden>
+    <strong>No airline found.</strong>
+    Try a different airline name.
+  </div>
+  <p class="fleet-note">Fleet summaries are shown by Aviation Journal. Full aircraft-by-aircraft fleet lists are maintained by <a href="https://www.planespotters.net/" target="_blank" rel="noopener noreferrer">Planespotters.net</a> and open on their website, so you always see their latest update.</p>
+  <script>
+    const form = document.querySelector<HTMLFormElement>('[data-fleet-form]');
+    const input = document.querySelector<HTMLInputElement>('[data-fleet-input]');
+    const cards = [...document.querySelectorAll<HTMLElement>('[data-fleet-card]')];
+    const empty = document.querySelector<HTMLElement>('[data-fleet-empty]');
+    const status = document.querySelector<HTMLElement>('[data-fleet-status]');
+    function runFleetSearch() {
+      const query = (input?.value || '').trim().toLowerCase();
+      const terms = query.split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const card of cards) {
+        const haystack = card.dataset.search || '';
+        const match = terms.every((term) => haystack.includes(term));
+        card.hidden = !match;
+        if (match) shown += 1;
+      }
+      if (empty) empty.hidden = !query || shown !== 0;
+      if (status) status.textContent = query
+        ? `${shown} ${shown === 1 ? 'airline' : 'airlines'} found for “${(input?.value || '').trim()}”.`
+        : `${cards.length} airlines`;
+      const url = new URL(location.href);
+      if (query) url.searchParams.set('q', (input?.value || '').trim()); else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+    }
+    const params = new URLSearchParams(location.search);
+    if (input) input.value = params.get('q') || '';
+    form?.addEventListener('submit', (event) => { event.preventDefault(); runFleetSearch(); });
+    input?.addEventListener('input', runFleetSearch);
+    runFleetSearch();
+  </script>
+</BaseLayout>
