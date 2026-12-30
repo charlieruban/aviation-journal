@@ -1,7 +1,7 @@
 ---
 title: "easyJet Portugal cabin crew strike runs through New Year"
 slug: "easyjet-portugal-cabin-crew-strike-new-year"
-standfirst: "easyJet cabin crew based in Portugal will strike for five days from 30 December, with only 118 flights ordered to operate."
+standfirst: "easyJet has cancelled 280 flights ahead of a five-day cabin crew strike in Portugal from 30 December, with only 118 flights ordered to operate."
 summary: >-
   easyJet cabin crew based in Portugal are due to strike from Wednesday 30 December until
   Sunday 3 January, covering the busy New Year travel period. The SNPVAC union called the
@@ -18,14 +18,15 @@ keyFacts:
   - "The strike runs from 30 December 2026 to 3 January 2027."
   - "Portugal's government has ordered 118 flights to operate from Lisbon and Porto."
   - "No Faro flights and no United Kingdom routes are on the protected list."
-  - "Reports say 175 of 293 scheduled flights have been cancelled, unconfirmed by easyJet."
+  - "easyJet has cancelled 280 flights and expects to operate about 61 per cent of its Portugal schedule."
 whyItMatters: "Passengers flying with easyJet to or from Lisbon, Porto and Faro over New Year face a high risk of cancellation, so checking the airline app and rebooking options early could save a wasted trip to the airport."
 category: "Airlines"
 countries: ["Portugal", "United Kingdom"]
 tags: ["Airlines", "Portugal", "easyJet", "Lisbon", "Porto"]
-sourceName: "AeroCorner"
-sourceUrl: "https://aerocorner.com/news/easyjet-portugal-cabin-crew-strike-december-30-january-3/"
-sourcePublishedAt: 2026-12-28T07:19:05Z
+sourceName: "Travelling for Business"
+sourceUrl: "https://travellingforbusiness.co.uk/news/easyjet-portugal-strike-new-year/"
+sourcePublishedAt: 2026-12-29T00:00:00Z
+updatedAt: 2026-12-30T05:16:00Z
 publishedAt: 2026-12-29T20:41:00Z
 author: "Aviation Journal"
 status: "published"
@@ -37,4 +38,4 @@ image:
   licence: "CC BY-SA 4.0"
 ---
 
-easyJet cabin crew based in Portugal will strike for five days from 30 December, with only 118 flights ordered to operate.
+easyJet has cancelled 280 flights ahead of a five-day cabin crew strike in Portugal from 30 December, with only 118 flights ordered to operate.

@@ -1067,6 +1067,33 @@
     ]
   },
   {
+    "name": "China Eastern Airlines",
+    "slug": "china-eastern-airlines",
+    "type": "airline",
+    "aliases": [
+      "China Eastern Airlines",
+      "China Eastern"
+    ],
+    "founded": "1988",
+    "headquarters": "Shanghai, China",
+    "ceo": "Gao Fei, president and vice chairman, with Wang Zhiqing as chairman",
+    "employees": "89,277 in 2025",
+    "fleet": "826 aircraft at the end of 2025, including Airbus A320 family, A330 and A350 aircraft, Boeing 737, 777 and 787 aircraft, and COMAC C919 aircraft",
+    "locations": "Shanghai Pudong, Shanghai Hongqiao, Beijing Daxing, Kunming and Xi'an hubs",
+    "paragraphs": [
+      "China Eastern Airlines was established in Shanghai on 25 June 1988, when China separated its major airlines from the civil aviation administration, although the airline traces its origins to a Shanghai flight squadron formed in 1957. It is one of China's three large state controlled airline groups, alongside Air China and China Southern Airlines, and its listed company trades in Shanghai and Hong Kong. Wang Zhiqing has chaired the company since 2023, and Gao Fei became president and vice chairman in 2025. The airline joined the SkyTeam alliance in 2011.",
+      "Shanghai is the centre of the network, with long haul and many international services at Pudong and a large domestic operation at Hongqiao, close to the city centre. Beijing Daxing, Kunming and Xi'an act as further hubs, and bases across China feed passengers into domestic, regional and intercontinental routes. Shanghai Airlines, a wholly owned subsidiary, adds services under its own brand, while other group airlines cover regional markets. From its hubs, China Eastern flies across Asia, Europe, North America, Australia and New Zealand, as well as to destinations in the Middle East and Africa.",
+      "At the end of 2025 the group fleet stood at 826 aircraft. Airbus A320 family aircraft and Boeing 737s operate most domestic and short regional services, while Airbus A330s and A350s and Boeing 777s and 787s cover longer routes. China Eastern was the launch customer for the COMAC C919, China's home grown single aisle aircraft, taking the first delivery in December 2022 and starting passenger services in May 2023. It operates the largest C919 fleet, and the type has become a visible part of its domestic network from Shanghai and other bases.",
+      "Cabins vary by aircraft and route, from business and economy layouts on domestic services to first, business, premium economy and economy seating on selected long haul aircraft. Eastern Miles is the frequent flyer programme, with earning and redemption across SkyTeam partners and other airline partners. Codeshare and joint venture agreements extend the network beyond the airline's own routes, including cooperation with Delta Air Lines across the Pacific, Air France-KLM in Europe and Etihad Airways between China, Abu Dhabi and Africa.",
+      "China Eastern reported 89,277 employees in 2025, covering flight crew, cabin crew, engineers, ground staff and headquarters teams in Shanghai and at bases across the country. Operating at that scale means large training programmes for pilots and mechanics, maintenance facilities in several cities and close coordination with airports and local governments. State ownership also brings responsibilities beyond commercial flying, including supporting the introduction of COMAC aircraft, maintaining links to thinner domestic markets and providing capacity when the government needs aircraft for relief or repatriation work.",
+      "The airline's strategy rests on strengthening Shanghai as an international connecting hub, growing premium and cargo revenue, and using partnerships to reach markets it does not serve itself. It faces strong competition from Air China, China Southern, Hainan Airlines and low cost carriers at home, plus foreign airlines on international routes. Aircraft delivery delays, engine maintenance and the pace of C919 production all shape how fast it can grow. Its position in Shanghai, one of Asia's largest aviation markets, remains its clearest advantage."
+    ],
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/China_Eastern_Airlines",
+      "https://www.etihad.com/en/news/etihad-airways-and-china-eastern-expand-joint-venture-to-new-gateways-in-china-and-africa"
+    ]
+  },
+  {
     "name": "Delta Air Lines",
     "slug": "delta-air-lines",
     "type": "airline",
