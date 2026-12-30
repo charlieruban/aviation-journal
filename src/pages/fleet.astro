@@ -40,7 +40,7 @@ const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').re
   </section>
   <div class="feed" data-fleet-list>
     {airlines.map((airline) => (
-      <article class="card" data-fleet-card data-search={`${airline.name} ${airline.headquarters} ${airline.fleet}`.toLowerCase()}>
+      <article class="card" data-fleet-card data-name={airline.name.toLowerCase()} data-search={`${airline.name} ${airline.headquarters} ${airline.fleet}`.toLowerCase()}>
         <div class="meta"><span class="pill category">Airline fleet</span></div>
         <h2><a class="card-title" href={withBase(entityPath(airline))}>{airline.name}</a></h2>
         <p class="standfirst">{cleanFleet(airline.fleet || '')}.</p>
@@ -67,9 +67,10 @@ const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').re
       const query = (input?.value || '').trim().toLowerCase();
       const terms = query.split(/\s+/).filter(Boolean);
       let shown = 0;
+      const nameMatches = query ? cards.filter((card) => (card.dataset.name || '').includes(query)) : [];
       for (const card of cards) {
         const haystack = card.dataset.search || '';
-        const match = terms.every((term) => haystack.includes(term));
+        const match = nameMatches.length > 0 ? nameMatches.includes(card) : terms.every((term) => haystack.includes(term));
         card.hidden = !match;
         if (match) shown += 1;
       }
