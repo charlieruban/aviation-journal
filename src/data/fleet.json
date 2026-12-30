@@ -19,7 +19,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Greece",
+  "countryCode": "GR",
+  "flag": "🇬🇷"
  },
  {
   "name": "Aer Lingus",
@@ -45,7 +48,10 @@
     "count": 14
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Ireland",
+  "countryCode": "IE",
+  "flag": "🇮🇪"
  },
  {
   "name": "Aeroflot",
@@ -83,7 +89,10 @@
     "count": 22
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Russia",
+  "countryCode": "RU",
+  "flag": "🇷🇺"
  },
  {
   "name": "Aeromexico",
@@ -105,7 +114,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Mexico",
+  "countryCode": "MX",
+  "flag": "🇲🇽"
  },
  {
   "name": "Air Algérie",
@@ -131,7 +143,10 @@
     "count": 38
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Algeria",
+  "countryCode": "DZ",
+  "flag": "🇩🇿"
  },
  {
   "name": "Air Arabia",
@@ -153,7 +168,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
  },
  {
   "name": "Air Austral",
@@ -175,7 +193,10 @@
     "type": "Boeing 787 Dreamliner"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Réunion",
+  "countryCode": "RE",
+  "flag": "🇷🇪"
  },
  {
   "name": "Air Canada",
@@ -221,7 +242,10 @@
     "count": 42
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
  },
  {
   "name": "Air Europa",
@@ -243,7 +267,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Spain",
+  "countryCode": "ES",
+  "flag": "🇪🇸"
  },
  {
   "name": "Air France",
@@ -293,7 +320,10 @@
     "count": 10
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "France",
+  "countryCode": "FR",
+  "flag": "🇫🇷"
  },
  {
   "name": "Air India",
@@ -331,7 +361,10 @@
     "count": 37
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "🇮🇳"
  },
  {
   "name": "Air Mauritius",
@@ -357,7 +390,10 @@
     "type": "Airbus A350 XWB"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Mauritius",
+  "countryCode": "MU",
+  "flag": "🇲🇺"
  },
  {
   "name": "Air New Zealand",
@@ -395,7 +431,10 @@
     "count": 23
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "New Zealand",
+  "countryCode": "NZ",
+  "flag": "🇳🇿"
  },
  {
   "name": "Air Peace",
@@ -433,7 +472,10 @@
     "type": "Embraer ERJ-190"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Nigeria",
+  "countryCode": "NG",
+  "flag": "🇳🇬"
  },
  {
   "name": "Air Serbia",
@@ -467,7 +509,10 @@
     "count": 4
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Serbia",
+  "countryCode": "RS",
+  "flag": "🇷🇸"
  },
  {
   "name": "Air Tahiti Nui",
@@ -485,7 +530,10 @@
     "count": 4
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "French Polynesia",
+  "countryCode": "PF",
+  "flag": "🇵🇫"
  },
  {
   "name": "Air Transat",
@@ -507,7 +555,10 @@
     "type": "Airbus A330"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
  },
  {
   "name": "AirAsia",
@@ -529,7 +580,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
  },
  {
   "name": "AirAsia X",
@@ -547,7 +601,10 @@
     "type": "Airbus A330"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
  },
  {
   "name": "Aircalin",
@@ -573,7 +630,10 @@
     "count": 1
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "New Caledonia",
+  "countryCode": "NC",
+  "flag": "🇳🇨"
  },
  {
   "name": "AirSial",
@@ -591,7 +651,10 @@
     "count": 12
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "flag": "🇵🇰"
  },
  {
   "name": "Alaska Airlines",
@@ -617,7 +680,10 @@
     "count": 93
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Allegiant Air",
@@ -643,7 +709,10 @@
     "count": 25
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "American Airlines",
@@ -681,7 +750,10 @@
     "count": 70
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "ANA All Nippon Airways",
@@ -727,7 +799,10 @@
     "type": "De Havilland Canada DHC-8 Dash 8"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Japan",
+  "countryCode": "JP",
+  "flag": "🇯🇵"
  },
  {
   "name": "Asiana Airlines",
@@ -740,7 +815,10 @@
   "future": 0,
   "averageAge": null,
   "breakdown": [],
-  "verified": true
+  "verified": true,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
  },
  {
   "name": "Austrian Airlines",
@@ -774,7 +852,10 @@
     "type": "Embraer ERJ-190"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Austria",
+  "countryCode": "AT",
+  "flag": "🇦🇹"
  },
  {
   "name": "Avelo Airlines",
@@ -792,7 +873,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Avianca",
@@ -818,7 +902,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Colombia",
+  "countryCode": "CO",
+  "flag": "🇨🇴"
  },
  {
   "name": "Azul",
@@ -864,7 +951,10 @@
     "type": "Embraer ERJ-190"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Brazil",
+  "countryCode": "BR",
+  "flag": "🇧🇷"
  },
  {
   "name": "Breeze Airways",
@@ -882,7 +972,10 @@
     "count": 69
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "British Airways",
@@ -928,7 +1021,10 @@
     "count": 20
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
  },
  {
   "name": "Brussels Airlines",
@@ -954,7 +1050,10 @@
     "type": "Airbus A330"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Belgium",
+  "countryCode": "BE",
+  "flag": "🇧🇪"
  },
  {
   "name": "Cathay Pacific",
@@ -1000,7 +1099,10 @@
     "type": "Boeing 777-300ER"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Hong Kong",
+  "countryCode": "HK",
+  "flag": "🇭🇰"
  },
  {
   "name": "Cebu Pacific",
@@ -1030,7 +1132,10 @@
     "type": "Airbus A330"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Philippines",
+  "countryCode": "PH",
+  "flag": "🇵🇭"
  },
  {
   "name": "China Eastern Airlines",
@@ -1084,7 +1189,10 @@
     "count": 20
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  },
  {
   "name": "China Southern Airlines",
@@ -1138,7 +1246,10 @@
     "count": 14
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  },
  {
   "name": "Copa Airlines",
@@ -1156,7 +1267,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Panama",
+  "countryCode": "PA",
+  "flag": "🇵🇦"
  },
  {
   "name": "Corendon Airlines",
@@ -1174,7 +1288,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
  },
  {
   "name": "Delta Air Lines",
@@ -1228,7 +1345,10 @@
     "count": 57
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Discover Airlines",
@@ -1250,7 +1370,10 @@
     "count": 15
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Germany",
+  "countryCode": "DE",
+  "flag": "🇩🇪"
  },
  {
   "name": "Drukair",
@@ -1280,7 +1403,10 @@
     "count": 1
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Bhutan",
+  "countryCode": "BT",
+  "flag": "🇧🇹"
  },
  {
   "name": "easyJet",
@@ -1306,7 +1432,10 @@
     "count": 23
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
  },
  {
   "name": "EgyptAir",
@@ -1348,7 +1477,10 @@
     "count": 8
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Egypt",
+  "countryCode": "EG",
+  "flag": "🇪🇬"
  },
  {
   "name": "El Al",
@@ -1374,7 +1506,10 @@
     "type": "Boeing 787 Dreamliner"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Israel",
+  "countryCode": "IL",
+  "flag": "🇮🇱"
  },
  {
   "name": "Emirates",
@@ -1404,7 +1539,10 @@
     "count": 145
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
  },
  {
   "name": "Endeavor Air",
@@ -1426,7 +1564,10 @@
     "count": 140
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Ethiopian Airlines",
@@ -1472,7 +1613,10 @@
     "type": "De Havilland Canada DHC-8 Dash 8"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Ethiopia",
+  "countryCode": "ET",
+  "flag": "🇪🇹"
  },
  {
   "name": "Etihad Airways",
@@ -1514,7 +1658,10 @@
     "count": 47
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
  },
  {
   "name": "EVA Air",
@@ -1544,7 +1691,10 @@
     "count": 23
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Taiwan",
+  "countryCode": "TW",
+  "flag": "🇹🇼"
  },
  {
   "name": "Fiji Airways",
@@ -1570,7 +1720,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Fiji",
+  "countryCode": "FJ",
+  "flag": "🇫🇯"
  },
  {
   "name": "Finnair",
@@ -1612,7 +1765,10 @@
     "count": 12
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Finland",
+  "countryCode": "FI",
+  "flag": "🇫🇮"
  },
  {
   "name": "Flair Airlines",
@@ -1630,7 +1786,10 @@
     "count": 21
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
  },
  {
   "name": "flydubai",
@@ -1648,7 +1807,10 @@
     "count": 102
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
  },
  {
   "name": "Frontier Airlines",
@@ -1670,7 +1832,10 @@
     "count": 93
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Garuda Indonesia",
@@ -1700,7 +1865,10 @@
     "type": "Boeing 777"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Indonesia",
+  "countryCode": "ID",
+  "flag": "🇮🇩"
  },
  {
   "name": "GOL Linhas Aereas",
@@ -1722,7 +1890,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Brazil",
+  "countryCode": "BR",
+  "flag": "🇧🇷"
  },
  {
   "name": "Gulf Air",
@@ -1748,7 +1919,10 @@
     "type": "Boeing 787 Dreamliner"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Bahrain",
+  "countryCode": "BH",
+  "flag": "🇧🇭"
  },
  {
   "name": "Hainan Airlines",
@@ -1782,7 +1956,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  },
  {
   "name": "Hawaiian Airlines",
@@ -1812,7 +1989,10 @@
     "count": 1
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Iberia",
@@ -1846,7 +2026,10 @@
     "type": "Airbus A350 XWB"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Spain",
+  "countryCode": "ES",
+  "flag": "🇪🇸"
  },
  {
   "name": "Icelandair",
@@ -1884,7 +2067,10 @@
     "type": "De Havilland Canada DHC-8"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Iceland",
+  "countryCode": "IS",
+  "flag": "🇮🇸"
  },
  {
   "name": "IndiGo",
@@ -1910,7 +2096,10 @@
     "count": 192
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "🇮🇳"
  },
  {
   "name": "Japan Airlines",
@@ -1944,7 +2133,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Japan",
+  "countryCode": "JP",
+  "flag": "🇯🇵"
  },
  {
   "name": "Jazeera Airways",
@@ -1962,7 +2154,10 @@
     "type": "Airbus A320"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Kuwait",
+  "countryCode": "KW",
+  "flag": "🇰🇼"
  },
  {
   "name": "Jeju Air",
@@ -1980,7 +2175,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
  },
  {
   "name": "Jet2",
@@ -2002,7 +2200,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
  },
  {
   "name": "JetBlue",
@@ -2028,7 +2229,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Kenya Airways",
@@ -2058,7 +2262,10 @@
     "count": 11
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Kenya",
+  "countryCode": "KE",
+  "flag": "🇰🇪"
  },
  {
   "name": "KLM",
@@ -2096,7 +2303,10 @@
     "count": 28
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "flag": "🇳🇱"
  },
  {
   "name": "Korean Air",
@@ -2158,7 +2368,10 @@
     "count": 1
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
  },
  {
   "name": "Kuwait Airways",
@@ -2188,7 +2401,10 @@
     "type": "Boeing 777"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Kuwait",
+  "countryCode": "KW",
+  "flag": "🇰🇼"
  },
  {
   "name": "LATAM Airlines",
@@ -2230,7 +2446,10 @@
     "type": "Embraer E-Jet E2"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Chile",
+  "countryCode": "CL",
+  "flag": "🇨🇱"
  },
  {
   "name": "Loganair",
@@ -2260,7 +2479,10 @@
     "count": 10
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
  },
  {
   "name": "LOT Polish Airlines",
@@ -2294,7 +2516,10 @@
     "count": 22
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Poland",
+  "countryCode": "PL",
+  "flag": "🇵🇱"
  },
  {
   "name": "Lufthansa",
@@ -2344,7 +2569,10 @@
     "count": 23
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Germany",
+  "countryCode": "DE",
+  "flag": "🇩🇪"
  },
  {
   "name": "Malaysia Airlines",
@@ -2370,7 +2598,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
  },
  {
   "name": "Mesa Airlines",
@@ -2388,7 +2619,10 @@
     "type": "Embraer ERJ-170"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Middle East Airlines",
@@ -2418,7 +2652,10 @@
     "type": "Embraer EMB-545/550"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Lebanon",
+  "countryCode": "LB",
+  "flag": "🇱🇧"
  },
  {
   "name": "Norwegian",
@@ -2444,7 +2681,10 @@
     "type": "Embraer E-Jet E2"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Norway",
+  "countryCode": "NO",
+  "flag": "🇳🇴"
  },
  {
   "name": "Oman Air",
@@ -2466,7 +2706,10 @@
     "type": "Boeing 787 Dreamliner"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Oman",
+  "countryCode": "OM",
+  "flag": "🇴🇲"
  },
  {
   "name": "Pakistan International Airlines",
@@ -2492,7 +2735,10 @@
     "count": 12
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "flag": "🇵🇰"
  },
  {
   "name": "Pegasus Airlines",
@@ -2518,7 +2764,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
  },
  {
   "name": "Philippine Airlines",
@@ -2556,7 +2805,10 @@
     "type": "De Havilland Canada DHC-8 Dash 8"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Philippines",
+  "countryCode": "PH",
+  "flag": "🇵🇭"
  },
  {
   "name": "Polaris Airlines",
@@ -2569,7 +2821,10 @@
   "future": null,
   "averageAge": null,
   "breakdown": [],
-  "verified": false
+  "verified": false,
+  "country": "Moldova",
+  "countryCode": "MD",
+  "flag": "🇲🇩"
  },
  {
   "name": "Porter Airlines",
@@ -2591,7 +2846,10 @@
     "count": 56
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
  },
  {
   "name": "Qantas",
@@ -2625,7 +2883,10 @@
     "count": 14
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Australia",
+  "countryCode": "AU",
+  "flag": "🇦🇺"
  },
  {
   "name": "QantasLink",
@@ -2663,7 +2924,10 @@
     "count": 9
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Australia",
+  "countryCode": "AU",
+  "flag": "🇦🇺"
  },
  {
   "name": "Qatar Airways",
@@ -2701,7 +2965,10 @@
     "count": 61
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Qatar",
+  "countryCode": "QA",
+  "flag": "🇶🇦"
  },
  {
   "name": "Republic Airways",
@@ -2719,7 +2986,10 @@
     "type": "Embraer ERJ-170"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Riyadh Air",
@@ -2741,7 +3011,10 @@
     "count": 11
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Saudi Arabia",
+  "countryCode": "SA",
+  "flag": "🇸🇦"
  },
  {
   "name": "Royal Air Maroc",
@@ -2775,7 +3048,10 @@
     "type": "Embraer ERJ-190"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Morocco",
+  "countryCode": "MA",
+  "flag": "🇲🇦"
  },
  {
   "name": "Royal Jordanian",
@@ -2809,7 +3085,10 @@
     "count": 9
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Jordan",
+  "countryCode": "JO",
+  "flag": "🇯🇴"
  },
  {
   "name": "RwandAir",
@@ -2835,7 +3114,10 @@
     "type": "De Havilland Canada DHC-8 Dash 8"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Rwanda",
+  "countryCode": "RW",
+  "flag": "🇷🇼"
  },
  {
   "name": "Ryanair",
@@ -2857,7 +3139,10 @@
     "count": 4
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Ireland",
+  "countryCode": "IE",
+  "flag": "🇮🇪"
  },
  {
   "name": "SAS Scandinavian Airlines",
@@ -2907,7 +3192,10 @@
     "type": "Embraer ERJ-190"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Sweden",
+  "countryCode": "SE",
+  "flag": "🇸🇪"
  },
  {
   "name": "Saudia",
@@ -2941,7 +3229,10 @@
     "count": 21
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Saudi Arabia",
+  "countryCode": "SA",
+  "flag": "🇸🇦"
  },
  {
   "name": "Scoot",
@@ -2971,7 +3262,10 @@
     "count": 9
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Singapore",
+  "countryCode": "SG",
+  "flag": "🇸🇬"
  },
  {
   "name": "Shenzhen Airlines",
@@ -3005,7 +3299,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  },
  {
   "name": "Sichuan Airlines",
@@ -3039,7 +3336,10 @@
     "type": "Airbus A350 XWB"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  },
  {
   "name": "Singapore Airlines",
@@ -3077,7 +3377,10 @@
     "count": 28
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Singapore",
+  "countryCode": "SG",
+  "flag": "🇸🇬"
  },
  {
   "name": "SkyWest Airlines",
@@ -3107,7 +3410,10 @@
     "type": "Embraer ERJ-170"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Smartwings",
@@ -3129,7 +3435,10 @@
     "count": 35
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Czech Republic",
+  "countryCode": "CZ",
+  "flag": "🇨🇿"
  },
  {
   "name": "South African Airways",
@@ -3155,7 +3464,10 @@
     "type": "Airbus A340"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "South Africa",
+  "countryCode": "ZA",
+  "flag": "🇿🇦"
  },
  {
   "name": "Southwest Airlines",
@@ -3173,7 +3485,10 @@
     "count": 813
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Spirit Airlines",
@@ -3186,7 +3501,10 @@
   "future": 0,
   "averageAge": null,
   "breakdown": [],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "Spring Airlines",
@@ -3208,7 +3526,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  },
  {
   "name": "Sun Country Airlines",
@@ -3226,7 +3547,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "SunExpress",
@@ -3244,7 +3568,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
  },
  {
   "name": "SWISS",
@@ -3286,7 +3613,10 @@
     "count": 12
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "flag": "🇨🇭"
  },
  {
   "name": "TAP Air Portugal",
@@ -3320,7 +3650,10 @@
     "count": 19
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Portugal",
+  "countryCode": "PT",
+  "flag": "🇵🇹"
  },
  {
   "name": "Thai Airways",
@@ -3358,7 +3691,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Thailand",
+  "countryCode": "TH",
+  "flag": "🇹🇭"
  },
  {
   "name": "Transavia",
@@ -3380,7 +3716,10 @@
     "type": "Boeing 737"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "flag": "🇳🇱"
  },
  {
   "name": "TUI Airways",
@@ -3402,7 +3741,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
  },
  {
   "name": "Tunisair",
@@ -3428,7 +3770,10 @@
     "type": "Airbus A330"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Tunisia",
+  "countryCode": "TN",
+  "flag": "🇹🇳"
  },
  {
   "name": "Turkish Airlines",
@@ -3474,7 +3819,10 @@
     "count": 28
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
  },
  {
   "name": "UNI Air",
@@ -3492,7 +3840,10 @@
     "count": 14
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Taiwan",
+  "countryCode": "TW",
+  "flag": "🇹🇼"
  },
  {
   "name": "United Airlines",
@@ -3538,7 +3889,10 @@
     "count": 99
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
  },
  {
   "name": "VietJet Air",
@@ -3564,7 +3918,10 @@
     "count": 9
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Vietnam",
+  "countryCode": "VN",
+  "flag": "🇻🇳"
  },
  {
   "name": "Vietnam Airlines",
@@ -3594,7 +3951,10 @@
     "type": "Boeing 787"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Vietnam",
+  "countryCode": "VN",
+  "flag": "🇻🇳"
  },
  {
   "name": "Virgin Atlantic",
@@ -3620,7 +3980,10 @@
     "count": 17
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
  },
  {
   "name": "Virgin Australia",
@@ -3642,7 +4005,10 @@
     "count": 6
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Australia",
+  "countryCode": "AU",
+  "flag": "🇦🇺"
  },
  {
   "name": "Volaris",
@@ -3664,7 +4030,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Mexico",
+  "countryCode": "MX",
+  "flag": "🇲🇽"
  },
  {
   "name": "Vueling",
@@ -3690,7 +4059,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Spain",
+  "countryCode": "ES",
+  "flag": "🇪🇸"
  },
  {
   "name": "WestJet",
@@ -3716,7 +4088,10 @@
     "count": 35
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
  },
  {
   "name": "Wizz Air",
@@ -3738,7 +4113,10 @@
     "type": "Airbus A321"
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "Hungary",
+  "countryCode": "HU",
+  "flag": "🇭🇺"
  },
  {
   "name": "Xiamen Airlines",
@@ -3768,6 +4146,9 @@
     "count": 10
    }
   ],
-  "verified": true
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
  }
 ]

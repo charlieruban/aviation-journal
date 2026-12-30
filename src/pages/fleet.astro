@@ -6,7 +6,7 @@ import { withBase } from '../lib/site';
 import fleetData from '../data/fleet.json';
 
 
-type FleetRecord = { name: string; slug: string; sourceUrl: string; lastUpdated: string | null; totalCurrent: number | null; inService: number | null; parked: number | null; future: number | null; averageAge: number | null; breakdown: { type: string; count: number }[]; verified: boolean };
+type FleetRecord = { name: string; slug: string; country?: string; flag?: string; sourceUrl: string; lastUpdated: string | null; totalCurrent: number | null; inService: number | null; parked: number | null; future: number | null; averageAge: number | null; breakdown: { type: string; count: number }[]; verified: boolean };
 const entityAirlines = ENTITIES.filter((e) => e.type === 'airline');
 const entityBySlug = new Map(entityAirlines.map((e) => [e.slug, e]));
 const fleetRecords = (fleetData as FleetRecord[]).slice();
@@ -37,8 +37,8 @@ const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00
     {cards.map(({ name, slug, fleet, entity }) => {
       const profilePath = entity ? entityPath(entity) : `/fleet/${slug}/`;
       return (
-      <article class="card fleet-card" data-fleet-card data-name={name.toLowerCase()} data-search={`${name} ${entity?.headquarters || ''}`.toLowerCase()}>
-        <h2><a class="card-title" href={withBase(profilePath)}>{name}</a></h2>
+      <article class="card fleet-card" data-fleet-card data-name={name.toLowerCase()} data-search={`${name} ${fleet?.country || ''}`.toLowerCase()}>
+        <h2><a class="card-title" href={withBase(profilePath)}>{name}{fleet?.flag && <span class="fleet-flag" role="img" aria-label={fleet.country} title={fleet.country}> {fleet.flag}</span>}</a></h2>
         <div class="card-actions">
           <a class="button" href={withBase(profilePath)}>Airline profile</a>
         </div>

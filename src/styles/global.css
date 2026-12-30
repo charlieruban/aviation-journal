@@ -610,3 +610,5 @@ html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
   :root:not([data-theme="light"]) .fleet-table tbody tr:nth-child(even) td{background:#1d2b3d;color:#eef6ff}
   :root:not([data-theme="light"]) .fleet-table-total td{background:#274a7c!important;color:#ffffff}
 }
+
+.fleet-flag{font-size:1.05em;margin-left:4px}
