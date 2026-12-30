@@ -2727,5 +2727,62 @@
       "https://en.wikipedia.org/wiki/IndiGo",
       "https://the9thestate.com/business/indigo-to-commence-international-operations-from-navi-mumbai-on-15-february-2027"
     ]
+  },
+  {
+    "name": "LOT Polish Airlines",
+    "slug": "lot-polish-airlines",
+    "type": "airline",
+    "aliases": [
+      "LOT Polish Airlines",
+      "Polskie Linie Lotnicze LOT"
+    ],
+    "founded": "29 December 1928; operations began 1 January 1929",
+    "headquarters": "Warsaw, Poland",
+    "ceo": "Michał Fijoł, president of the management board",
+    "employees": "10,700 in 2024",
+    "fleet": "About 96 aircraft in July 2026, including Boeing 737 MAX 8, Boeing 787-8 and Boeing 787-9 aircraft and Embraer regional aircraft, with Airbus A220 aircraft on order",
+    "locations": "Main hub at Warsaw Chopin Airport, with a secondary base at Kraków and services across Europe, Asia, Africa and North America",
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/LOT_Polish_Airlines",
+      "https://www.aeroroutes.com/eng/261229-lons27787"
+    ],
+    "paragraphs": [
+      "LOT Polish Airlines is the flag carrier of Poland and one of the oldest airlines still operating under its original name. It was founded on 29 December 1928 by the Polish government, bringing together the earlier domestic carriers Aerolot and Aero, and it began scheduled operations on 1 January 1929. Its legal name is Polskie Linie Lotnicze LOT, and the three letters come from the Polish words for Polish Airlines. The company remains state controlled, with the Polish State Treasury and the Polish Aviation Group as its owners.",
+      "Warsaw Chopin Airport is the centre of the network and the airline headquarters are in the Polish capital. From Warsaw, LOT Polish Airlines links Polish cities such as Kraków, Gdańsk, Poznań and Wrocław with capitals and business centres across Europe, then feeds passengers onto long-haul flights. Kraków acts as a smaller secondary base. The airline joined Star Alliance in 2003, which lets its passengers connect with partners such as Lufthansa, United Airlines, Air Canada and Singapore Airlines on through tickets. Warsaw also gives the airline a geographic advantage for traffic between western Europe and Asia, because many journeys through the Polish capital are shorter than routings through larger hubs further west, although competition for those connecting passengers remains intense.",
+      "Long-haul flying changed in 2012 when LOT Polish Airlines became the first European airline to operate the Boeing 787 Dreamliner. The Boeing 787-8 and larger Boeing 787-9 now serve North American cities including New York, Chicago, Los Angeles, San Francisco, Miami and Toronto, as well as Asian destinations such as Tokyo, Seoul, Delhi and Bangkok. Schedule filings for 2027 showed additional Dreamliners arriving from Thai Airways and Virgin Atlantic fleets to support summer flying from Warsaw.",
+      "The short-haul and regional fleet is in transition. Boeing 737 MAX 8 aircraft handle many European routes, while Embraer 170, 175, 190 and 195 aircraft serve thinner domestic and regional services where a larger plane would be hard to fill. In June 2025 the airline ordered 40 Airbus A220 aircraft, split between the smaller A220-100 and larger A220-300, its first Airbus order. Deliveries from 2027 are meant to replace older regional aircraft and cut fuel use on short routes.",
+      "LOT Polish Airlines reported about 10,700 employees in 2024 and a fleet of about 96 aircraft by July 2026, serving roughly 102 destinations. Michał Fijoł became president of the management board and chief executive after a period as acting head, leading a company that has moved between profit and state support several times. Its fortunes depend heavily on connecting traffic through Warsaw, because Poland alone does not generate enough long-haul demand to fill every Dreamliner seat. Seasonal demand matters as well, with summer travel to Poland and winter sun routes helping balance weaker periods in the European short-haul market.",
+      "Plans for a new central airport between Warsaw and Łódź could reshape the airline over the next decade, giving it a larger hub than Warsaw Chopin Airport can offer. Until then, growth comes from extra aircraft, new Asian routes such as Shanghai, and careful use of its Star Alliance partnerships. For passengers, LOT Polish Airlines offers business, premium economy and economy cabins on long-haul flights, with Polish food and a relatively calm Warsaw transfer as part of its appeal against larger western European hubs."
+    ]
+  },
+  {
+    "name": "Boeing 757",
+    "slug": "boeing-757",
+    "type": "aircraft",
+    "aliases": [
+      "Boeing 757",
+      "Boeing 757-200",
+      "Boeing 757-300",
+      "757-200",
+      "757-300"
+    ],
+    "founded": "First flight 19 February 1982; entered service 1 January 1983",
+    "headquarters": "Arlington, Virginia, United States (Boeing)",
+    "ceo": "Kelly Ortberg (Boeing chief executive)",
+    "employees": "Part of Boeing, which reported about 182,000 employees at the end of 2025; no separate programme total is published",
+    "fleet": "Single-aisle twin-engine aircraft, typically about 200 seats in the 757-200 and about 243 seats in the stretched 757-300, powered by Rolls-Royce RB211 or Pratt and Whitney PW2000 engines",
+    "locations": "Built at Renton, Washington, United States; still flown mainly by Delta Air Lines, United Airlines, Icelandair and cargo operators including FedEx Express and UPS Airlines",
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/Boeing_757-200",
+      "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/"
+    ],
+    "paragraphs": [
+      "The Boeing 757 is a single-aisle twin-engine airliner built by Boeing as a successor to the three-engine Boeing 727. It began as the 7N7 project in the late 1970s, when fuel prices made airlines want a more efficient aircraft with similar capacity. Eastern Air Lines and British Airways were the launch customers. The prototype first flew on 19 February 1982, certification followed in December that year, and Eastern Air Lines put the Boeing 757-200 into service on 1 January 1983.",
+      "Boeing designed the 757 alongside the wide-body Boeing 767, and the two aircraft share a similar flight deck and a common pilot type rating. That pairing let airlines train crews for both types and move pilots between domestic and long-haul fleets more easily. The 757 has a tall landing gear, a long narrow fuselage and powerful engines, either Rolls-Royce RB211 or Pratt and Whitney PW2000 units. Its strong climb performance made it popular at airports with short runways or high temperatures.",
+      "Most aircraft built were the 757-200, seating roughly 200 passengers depending on layout. A package freighter version entered service with UPS Airlines in 1987, and a combi version carried passengers and cargo for Nepal Airlines. The stretched 757-300, launched in 1996 and in service from 1999, added about seven metres of fuselage and around 243 seats, but only 55 were built. In total Boeing built 1,050 aircraft of the family before production ended in 2004. The final aircraft built was delivered to Shanghai Airlines, closing a production run that had begun at Renton in Washington more than two decades earlier and supplied 54 customers around the world.",
+      "Approval for long overwater flying turned the 757 into a transatlantic workhorse. United States airlines used it from Newark, Boston and Washington to Ireland, Scotland and smaller European cities that could not support a wide-body aircraft, while Icelandair built much of its network around the type through Keflavik. Domestically it flew transcontinental routes, Hawaii services and busy shuttle markets. American Airlines, Delta Air Lines, United Airlines, Continental Airlines and Northwest Airlines all operated large fleets at their peak.",
+      "As passenger airlines retired older aircraft, many 757-200s were converted into freighters with a large side cargo door and reinforced floor. FedEx Express, UPS Airlines and DHL became major cargo operators, valuing the type for its range and payload on overnight parcel networks. A small number serve governments, including the United States Air Force C-32 aircraft used to carry senior officials. Delta Air Lines remains the largest passenger operator, with United Airlines and Icelandair also keeping fleets into the late 2020s.",
+      "No direct replacement was built, so airlines have stretched the life of their remaining aircraft with new interiors, winglets and careful maintenance. That ageing fleet also brings inspection programmes, such as the 2026 United States order covering wing fastener holes on aircraft modified for scimitar blended winglets. Airbus A321LR and A321XLR aircraft now cover many former 757 routes, but pilots and passengers still praise the older Boeing for its performance, quiet cabin and ability to open thin long routes. For airports, its arrival still signals a route with more range or demand than a standard narrow-body service can comfortably handle."
+    ]
   }
 ]
