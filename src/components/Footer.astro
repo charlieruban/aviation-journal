@@ -2,9 +2,10 @@
 import { withBase } from '../lib/site';
 import AdSlot from './AdSlot.astro';
 const groups = [
-  { heading: 'Company', links: [['About', '/about/'], ['Contact', '/contact/'], ['Advertise', '/advertise/']] },
-  { heading: 'Legal', links: [['Privacy', '/privacy/'], ['Terms', '/terms/'], ['Corrections', '/corrections/']] },
-  { heading: 'Reader', links: [['Premium', '/premium/'], ['Newsletter', '/newsletter/'], ['Saved', '/saved/'], ['RSS', '/rss.xml']] }
+  { heading: 'Company', links: [['About', '/about/'], ['Contact', '/contact/']] },
+  { heading: 'Business', links: [['Advertise', '/advertise/'], ['Premium', '/premium/']] },
+  { heading: 'Reader', links: [['Newsletter', '/newsletter/'], ['Saved', '/saved/']] },
+  { heading: 'Legal', links: [['Privacy', '/privacy/'], ['Terms', '/terms/'], ['Corrections', '/corrections/']] }
 ];
 ---
 <footer class="site-footer">
