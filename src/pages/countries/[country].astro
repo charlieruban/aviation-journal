@@ -16,7 +16,7 @@ const { country } = Astro.props;
 const articles = (await getVisibleArticles()).filter((a) => a.data.countries.includes(country.name));
 const publishedCount = (await getPublishedArticles()).filter((a) => a.data.countries.includes(country.name)).length;
 const path = `/countries/${country.slug}/`;
-const description = `Aviation news briefings linked to ${country.name}, written in simple UK English with source credits.`;
+const description = `Aviation news linked to ${country.name}.`;
 const structuredData = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [

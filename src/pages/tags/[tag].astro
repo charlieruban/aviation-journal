@@ -24,7 +24,7 @@ const articles = (await getVisibleArticles()).filter((a) =>
 const publishedCount = (await getPublishedArticles()).filter((a) =>
   a.data.tags.some((t) => slugify(t) === slugify(tag))).length;
 const path = `/tags/${slugify(tag)}/`;
-const description = `Aviation Journal briefings tagged ${tag}, written in simple UK English with source credits.`;
+const description = `Aviation Journal stories tagged ${tag}.`;
 const structuredData = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
@@ -40,5 +40,5 @@ const structuredData = {
     <h1>{tag}</h1>
     <p class="lede">{description}</p>
   </section>
-  <StoryFeed articles={articles} emptyTitle="No stories yet." emptyText={`There are no Aviation Journal briefings tagged ${tag} yet.`} />
+  <StoryFeed articles={articles} emptyTitle="No stories yet." emptyText={`There are no Aviation Journal stories tagged ${tag} yet.`} />
 </BaseLayout>
