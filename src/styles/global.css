@@ -530,3 +530,18 @@ body::before,body::after{display:none!important}
 /* Headings use the same font and feel as article text */
 h1,h2,h3,.brand,.card h2,.card h3,.article-shell h1{
   font-family:var(--sans)!important;font-weight:650;letter-spacing:-.015em}
+
+/* Compact header controls */
+.header-inner{padding-top:10px;padding-bottom:10px}
+.brand{font-size:1.08rem}
+.brand-logo{width:34px;height:34px}
+.icon-button{min-height:34px;padding:6px 12px;font-size:.86rem;border-radius:999px}
+.menu-button{width:38px;padding:6px 0}
+.category-bar{padding-top:6px;padding-bottom:8px;gap:7px}
+.chip{min-height:32px;padding:5px 13px;font-size:.88rem}
+@media (max-width:700px){
+  .icon-button{min-height:32px;padding:5px 10px;font-size:.82rem}
+  .chip{min-height:30px;padding:4px 11px;font-size:.84rem}
+  .brand{font-size:1rem}
+  .brand-logo{width:30px;height:30px}
+}
