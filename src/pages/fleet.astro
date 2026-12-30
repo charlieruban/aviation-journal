@@ -34,7 +34,6 @@ const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00
       const verified = fleet?.verified && fleet.totalCurrent !== null;
       return (
       <article class="card" data-fleet-card data-name={airline.name.toLowerCase()} data-search={`${airline.name} ${airline.headquarters} ${airline.fleet} ${(fleet?.breakdown || []).map((b) => b.type).join(' ')}`.toLowerCase()}>
-        <div class="meta"><span class="pill category">Airline fleet</span></div>
         <h2><a class="card-title" href={withBase(entityPath(airline))}>{airline.name}</a></h2>
         {verified ? (
           <>
