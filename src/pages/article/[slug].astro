@@ -57,6 +57,7 @@ const articleData = d.status === 'published' ? {
 } : null;
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
 const isPaid = d.access === 'premium' || d.access === 'corporate';
+const isReview = d.format === 'review';
 const linkedEntities = new Set<string>();
 const linkedStandfirst = linkify(d.standfirst, linkedEntities);
 const linkedParagraphs = summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
@@ -101,6 +102,21 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
 
     {isPaid ? (
       <PremiumPaywall access={d.access} />
+    ) : isReview ? (
+      <>
+    <aside class="key-facts glass review-glance" aria-labelledby="key-facts-heading">
+      <h2 id="key-facts-heading">Review at a glance</h2>
+      <ul>{linkedKeyFacts.map((fact) => <li set:html={fact}></li>)}</ul>
+    </aside>
+
+    <div class="article-body review-body">
+      <Content />
+    </div>
+
+    <AdSlot placement="article-mid" />
+
+    </>
+
     ) : (
       <>
     <div class="article-body">
@@ -118,7 +134,6 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
       <h2 id="why-heading">Why it matters</h2>
       <p set:html={linkedWhy}></p>
     </section>
-
     {d.correctionNote && (
       <section class="correction" aria-labelledby="correction-heading">
         <h2 id="correction-heading">Correction</h2>

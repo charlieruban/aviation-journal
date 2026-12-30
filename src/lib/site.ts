@@ -13,9 +13,10 @@ export const NAV = [
   { name: 'Technology', path: '/technology/' },
   { name: 'Cargo', path: '/cargo/' },
   { name: 'Military', path: '/military/' },
-  { name: 'Analysis', path: '/analysis/' }
+  { name: 'Analysis', path: '/analysis/' },
+  { name: 'Reviews', path: '/reviews/' }
 ] as const;
-export const CATEGORIES = ['Airlines', 'Aircraft', 'Airports', 'Routes', 'Business', 'Safety', 'Technology', 'Cargo', 'Military', 'Analysis'] as const;
+export const CATEGORIES = ['Airlines', 'Aircraft', 'Airports', 'Routes', 'Business', 'Safety', 'Technology', 'Cargo', 'Military', 'Analysis', 'Reviews'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export function withBase(path: string): string {

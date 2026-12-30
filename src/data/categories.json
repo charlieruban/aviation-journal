@@ -58,5 +58,10 @@
     "name": "Analysis",
     "slug": "analysis",
     "path": "/analysis/"
+  },
+  {
+    "name": "Reviews",
+    "slug": "reviews",
+    "path": "/reviews/"
   }
 ]

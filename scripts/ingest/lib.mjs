@@ -1,6 +1,6 @@
 import countriesData from '../../src/data/countries.json' with { type: 'json' };
 
-export const CATEGORIES = ['Airlines', 'Aircraft', 'Airports', 'Routes', 'Business', 'Safety', 'Technology', 'Cargo', 'Military', 'Analysis'];
+export const CATEGORIES = ['Airlines', 'Aircraft', 'Airports', 'Routes', 'Business', 'Safety', 'Technology', 'Cargo', 'Military', 'Analysis', 'Reviews'];
 export const PRIORITY_COUNTRIES = countriesData.popular;
 const COUNTRY_NAMES = countriesData.countries;
 
