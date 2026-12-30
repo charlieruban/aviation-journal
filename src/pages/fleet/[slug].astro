@@ -12,7 +12,7 @@ const { fleet } = Astro.props as { fleet: FleetRecord };
 const updated = fleet.lastUpdated ? new Date(`${fleet.lastUpdated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
 ---
 <BaseLayout title={`${fleet.name} fleet`} description={`${fleet.name} fleet information: aircraft types, totals, parked aircraft and orders.`} path={`/fleet/${fleet.slug}/`}>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Fleet', path: '/fleet/' }, { label: fleet.name }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Fleet', path: '/fleet/' }, { label: fleet.name }]} />
   <article class="article-shell">
     <h1>{fleet.name}</h1>
     {fleet.verified && fleet.totalCurrent !== null ? (

@@ -20,7 +20,7 @@ const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').re
 const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
 ---
 <BaseLayout title="Airline fleets" description="Search up-to-date airline fleet information: aircraft totals, types in service, parked aircraft and orders." path="/fleet/">
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Fleet' }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Fleet' }]} />
   <section class="hero">
     <p class="eyebrow">Fleet</p>
     <h1>Airline fleets</h1>

@@ -1,6 +1,6 @@
 [
   {
-    "name": "Latest",
+    "name": "Latest News",
     "slug": "",
     "path": "/"
   },
@@ -10,14 +10,19 @@
     "path": "/airlines/"
   },
   {
+    "name": "Aircraft",
+    "slug": "aircraft",
+    "path": "/aircraft/"
+  },
+  {
     "name": "Airports",
     "slug": "airports",
     "path": "/airports/"
   },
   {
-    "name": "Aircraft",
-    "slug": "aircraft",
-    "path": "/aircraft/"
+    "name": "Fleet",
+    "slug": "fleet",
+    "path": "/fleet/"
   },
   {
     "name": "Routes",
@@ -25,8 +30,33 @@
     "path": "/routes/"
   },
   {
-    "name": "Countries",
-    "slug": "countries",
-    "path": "/countries/"
+    "name": "Business",
+    "slug": "business",
+    "path": "/business/"
+  },
+  {
+    "name": "Safety",
+    "slug": "safety",
+    "path": "/safety/"
+  },
+  {
+    "name": "Technology",
+    "slug": "technology",
+    "path": "/technology/"
+  },
+  {
+    "name": "Cargo",
+    "slug": "cargo",
+    "path": "/cargo/"
+  },
+  {
+    "name": "Military",
+    "slug": "military",
+    "path": "/military/"
+  },
+  {
+    "name": "Analysis",
+    "slug": "analysis",
+    "path": "/analysis/"
   }
 ]

@@ -47,7 +47,7 @@ test('deduplicates similar titles from several sources into one draft lead', () 
 
 test('validates category, country and tag limits', () => {
   assert.deepEqual(validateSuggestion({ category: 'Airlines', countries: ['United States'], tags: ['Airlines', 'United States'] }), []);
-  assert.ok(validateSuggestion({ category: 'Safety', countries: ['United States'], tags: [] }).length > 0);
+  assert.ok(validateSuggestion({ category: 'Weather', countries: ['United States'], tags: [] }).length > 0);
   assert.ok(validateSuggestion({ category: 'Airlines', countries: ['Atlantis'], tags: [] }).length > 0);
   assert.ok(validateSuggestion({ category: 'Airlines', countries: [], tags: ['1','2','3','4','5','6'] }).length > 0);
 });

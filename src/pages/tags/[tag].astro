@@ -28,13 +28,13 @@ const description = `Airways Record stories tagged ${tag}.`;
 const structuredData = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Latest', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 1, name: 'Latest News', item: absoluteUrl('/', Astro.site) },
     { '@type': 'ListItem', position: 2, name: tag, item: absoluteUrl(path, Astro.site) }
   ]
 };
 ---
 <BaseLayout title={tag} description={description} path={path} noindex={publishedCount === 0} structuredData={structuredData}>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: tag }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: tag }]} />
   <section class="hero">
     <p class="eyebrow">Tag</p>
     <h1>{tag}</h1>

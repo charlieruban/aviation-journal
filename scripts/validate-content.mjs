@@ -7,7 +7,7 @@ import sourcesData from '../src/data/sources.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlesDir = path.join(root, 'src/content/articles');
-const categories = ['Airlines', 'Airports', 'Aircraft', 'Routes'];
+const categories = ['Airlines', 'Aircraft', 'Airports', 'Routes', 'Business', 'Safety', 'Technology', 'Cargo', 'Military', 'Analysis'];
 const countries = new Set(countriesData.countries);
 const errors = [];
 const fail = (file, message) => errors.push(`${file}: ${message}`);

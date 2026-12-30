@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { withBase } from '../lib/site';
 ---
 <BaseLayout title="Saved stories" description="Stories you saved on this device in Airways Record." path="/saved/" noindex>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Saved stories' }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Saved stories' }]} />
   <section class="hero">
     <p class="eyebrow">On this device</p>
     <h1>Saved stories</h1>
@@ -44,7 +44,7 @@ import { withBase } from '../lib/site';
         heading.append(link);
         const details = document.createElement('div');
         details.className = 'meta';
-        details.textContent = item.sourceName ? `Source: ${item.sourceName}` : '';
+        details.textContent = item.publishedAt ? new Date(item.publishedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
         const actions = document.createElement('div');
         actions.className = 'card-actions';
         const remove = document.createElement('button');

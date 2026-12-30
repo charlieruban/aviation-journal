@@ -30,7 +30,7 @@ for (let i = 0; i < summarySentences.length; i += 2) summaryParagraphs.push(summ
 const breadcrumbData = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Latest', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 1, name: 'Latest News', item: absoluteUrl('/', Astro.site) },
     { '@type': 'ListItem', position: 2, name: d.category, item: absoluteUrl(`/${slugify(d.category)}/`, Astro.site) },
     { '@type': 'ListItem', position: 3, name: d.title, item: absoluteUrl(path, Astro.site) }
   ]
@@ -60,7 +60,7 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
   ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: d.category, path: `/${slugify(d.category)}/` }, { label: d.title }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: d.category, path: `/${slugify(d.category)}/` }, { label: d.title }]} />
   <article class="article-shell">
     <div class="meta" style="margin:0;padding:0">
       <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
@@ -75,8 +75,6 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
         {' · '}{formatDateTime(d.publishedAt)}
       </span>
       {d.updatedAt && <span>Updated {formatDateTime(d.updatedAt)}</span>}
-      <span>Source: {d.sourceName}</span>
-      {d.sourcePublishedAt && <span>Source published {formatDateTime(d.sourcePublishedAt)}</span>}
     </div>
 
     {d.image && (
@@ -112,15 +110,12 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     </nav>
 
     <div class="card-actions">
-      {d.sourceUrl && <a class="button primary" href={d.sourceUrl} rel="noopener noreferrer">Read original</a>}
       <button class="button" type="button" data-save-story data-slug={d.slug} data-title={d.title}
         data-url={href} data-category={d.category} data-published-at={d.publishedAt.toISOString()}
         data-source-name={d.sourceName} aria-pressed="false">Save</button>
       <button class="button" type="button" data-share-story data-title={d.title} data-url={href}>Share</button>
     </div>
 
-    <footer class="source-box">
-    </footer>
   </article>
 
   {related.length > 0 && (

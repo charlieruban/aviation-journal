@@ -18,19 +18,25 @@ const descriptions: Record<string, string> = {
   Airlines: 'Latest airline news: flights, fares, disruption and airline plans.',
   Airports: 'Latest airport news: delays, terminals, security and airport plans.',
   Aircraft: 'Latest aircraft news: new planes, fleets and deliveries.',
-  Routes: 'Latest airline route news: new flights, route changes and seasonal services.'
+  Routes: 'Latest airline route news: new flights, route changes and seasonal services.',
+  Business: 'Latest aviation business news: deals, results, partnerships and industry finances.',
+  Safety: 'Latest aviation safety news: investigations, regulations and operational safety.',
+  Technology: 'Latest aviation technology news: new systems, cabins, connectivity and innovation.',
+  Cargo: 'Latest air cargo news: freighters, cargo airlines and logistics.',
+  Military: 'Latest military aviation news: air forces, defence aircraft and programmes.',
+  Analysis: 'Aviation analysis: what the latest airline and industry developments mean.'
 };
 const path = `/${slugify(category)}/`;
 const structuredData = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Latest', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 1, name: 'Latest News', item: absoluteUrl('/', Astro.site) },
     { '@type': 'ListItem', position: 2, name: category, item: absoluteUrl(path, Astro.site) }
   ]
 };
 ---
 <BaseLayout title={`${category} news`} description={descriptions[category]} path={path} noindex={publishedCount === 0} structuredData={structuredData}>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: category }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: category }]} />
   <section class="hero">
     <p class="eyebrow">Category</p>
     <h1>{category}</h1>

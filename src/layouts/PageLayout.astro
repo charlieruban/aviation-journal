@@ -1,11 +1,11 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-interface Props { title: string; description: string; path: string; draftNote?: boolean }
-const { title, description, path, draftNote = false } = Astro.props;
+interface Props { title: string; description: string; path: string; draftNote?: boolean; noindex?: boolean }
+const { title, description, path, draftNote = false, noindex = false } = Astro.props;
 ---
-<BaseLayout title={title} description={description} path={path}>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: title }]} />
+<BaseLayout title={title} description={description} path={path} noindex={noindex}>
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: title }]} />
   <article class="page-shell">
     <p class="eyebrow">Airways Record</p>
     <h1>{title}</h1>

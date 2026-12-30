@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { withBase } from '../lib/site';
 ---
 <BaseLayout title="Search" description="Search Airways Record briefings by title, category, country and tag." path="/search/" noindex>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Search' }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Search' }]} />
   <section class="hero">
     <p class="eyebrow">Search</p>
     <h1>Search stories</h1>
@@ -21,7 +21,7 @@ import { withBase } from '../lib/site';
   <div class="feed" data-search-results data-index-url={withBase('/search-index.json')}></div>
   <div class="empty glass" data-search-empty hidden>
     <strong>No stories found.</strong>
-    Try a different word, or browse Latest, Airlines, Airports, Aircraft, Routes or Countries.
+    Try a different word, or browse Latest News, Airlines, Aircraft, Airports, Fleet or Routes.
   </div>
   <script>
     const form = document.querySelector<HTMLFormElement>('[data-search-form]');
@@ -71,7 +71,7 @@ import { withBase } from '../lib/site';
         standfirst.textContent = item.standfirst;
         const details = document.createElement('div');
         details.className = 'meta';
-        details.textContent = `${relative(item.publishedAt)} · ${item.countries.join(', ')} · Source: ${item.sourceName}`;
+        details.textContent = `${relative(item.publishedAt)} · ${item.countries.join(', ')}`;
         card.append(meta, heading, standfirst, details);
         results?.append(card);
       }

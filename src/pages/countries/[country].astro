@@ -20,14 +20,14 @@ const description = `Aviation news linked to ${country.name}.`;
 const structuredData = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Latest', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 1, name: 'Latest News', item: absoluteUrl('/', Astro.site) },
     { '@type': 'ListItem', position: 2, name: 'Countries', item: absoluteUrl('/countries/', Astro.site) },
     { '@type': 'ListItem', position: 3, name: country.name, item: absoluteUrl(path, Astro.site) }
   ]
 };
 ---
 <BaseLayout title={country.name} description={description} path={path} noindex={publishedCount === 0} structuredData={structuredData}>
-  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Countries', path: '/countries/' }, { label: country.name }]} />
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Countries', path: '/countries/' }, { label: country.name }]} />
   <section class="hero">
     <p class="eyebrow">Country</p>
     <h1>{country.name}</h1>

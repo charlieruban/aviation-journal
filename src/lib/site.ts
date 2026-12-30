@@ -2,15 +2,20 @@ import config from '../../site.config.json';
 
 export const SITE = config;
 export const NAV = [
-  { name: 'Latest', path: '/' },
+  { name: 'Latest News', path: '/' },
   { name: 'Airlines', path: '/airlines/' },
-  { name: 'Airports', path: '/airports/' },
   { name: 'Aircraft', path: '/aircraft/' },
+  { name: 'Airports', path: '/airports/' },
+  { name: 'Fleet', path: '/fleet/' },
   { name: 'Routes', path: '/routes/' },
-  { name: 'Countries', path: '/countries/' },
-  { name: 'Fleet', path: '/fleet/' }
+  { name: 'Business', path: '/business/' },
+  { name: 'Safety', path: '/safety/' },
+  { name: 'Technology', path: '/technology/' },
+  { name: 'Cargo', path: '/cargo/' },
+  { name: 'Military', path: '/military/' },
+  { name: 'Analysis', path: '/analysis/' }
 ] as const;
-export const CATEGORIES = ['Airlines', 'Airports', 'Aircraft', 'Routes'] as const;
+export const CATEGORIES = ['Airlines', 'Aircraft', 'Airports', 'Routes', 'Business', 'Safety', 'Technology', 'Cargo', 'Military', 'Analysis'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export function withBase(path: string): string {
