@@ -9,7 +9,6 @@ const links = [
   <div class="footer-inner">
     <nav class="footer-links" aria-label="Footer">
       {links.map(([label, path]) => <a href={withBase(path)}>{label}</a>)}
-      {SITE.facebookUrl && <a href={SITE.facebookUrl} rel="noopener noreferrer">Facebook Page</a>}
       <a href={withBase('/rss.xml')}>RSS</a>
     </nav>
     <p class="footer-note">© {new Date().getFullYear()} Aviation Journal.</p>

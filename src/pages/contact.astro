@@ -7,9 +7,6 @@ import { SITE, withBase } from '../lib/site';
   {SITE.contactEmail
     ? <p>Email: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
     : <p><strong>Before launch:</strong> add a real contact email in <code>site.config.json</code>. No contact email has been invented for this draft site.</p>}
-  {SITE.facebookUrl
-    ? <p>You can also reach us through the <a href={SITE.facebookUrl} rel="noopener noreferrer">Aviation Journal Facebook Page</a>.</p>
-    : null}
   <h2>Corrections</h2>
   <p>If you spot an error, please include the story title, the page link, what is wrong and a reliable source for the correct information. See our <a href={withBase('/corrections/')}>Corrections</a> page.</p>
   <h2>Copyright and removal requests</h2>

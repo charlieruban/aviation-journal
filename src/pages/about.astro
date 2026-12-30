@@ -8,7 +8,7 @@ import { SITE, withBase } from '../lib/site';
   <p>In 2023, the brand was relaunched as <strong>Aviation Journal</strong> with a sharper focus: clear, up-to-date reporting on the airlines, airports, aircraft and routes shaping travel around the world.</p>
 
   <h2>What we do</h2>
-  <p>On our Facebook Page, we cover the latest aviation and travel news as it happens. On this website, we bring together important aviation stories from trusted sources around the world and present them as short, clear briefings.</p>
+  <p>On this website, we bring together important aviation stories from trusted sources around the world and present them as short, clear briefings.</p>
   <p>Every story links to its original report, so readers can always go deeper.</p>
 
   <h2>Our people</h2>
@@ -16,5 +16,5 @@ import { SITE, withBase } from '../lib/site';
   <p>Our team is based mainly in the United Kingdom, the United States, Hong Kong, the United Arab Emirates, India and Australia, giving the brand eyes on aviation news in almost every time zone.</p>
 
   <p>Whether you fly every week or simply love watching aircraft cross the sky, Aviation Journal is here to keep you informed, clearly and quickly.</p>
-  {SITE.facebookUrl ? <p><a href={SITE.facebookUrl} rel="noopener noreferrer">Follow Aviation Journal on Facebook</a> · <a href={withBase('/sources/')}>Sources and Copyright</a></p> : null}
+  <p><a href={withBase('/sources/')}>Sources and Copyright</a></p>
 </PageLayout>

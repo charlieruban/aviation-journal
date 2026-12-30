@@ -3,8 +3,8 @@ import type { Article } from '../lib/articles';
 import { articlePath, tagHref } from '../lib/articles';
 import { relativeTime, formatDateTime } from '../lib/format';
 import { slugify, withBase } from '../lib/site';
-interface Props { article: Article; featured?: boolean }
-const { article, featured = false } = Astro.props;
+interface Props { article: Article; featured?: boolean; hideStandfirst?: boolean }
+const { article, featured = false, hideStandfirst = false } = Astro.props;
 const d = article.data;
 const href = withBase(articlePath(article));
 const country = d.countries[0];
@@ -21,7 +21,7 @@ const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withB
   ) : (
     <h3><a class="card-title" href={href}>{d.title}</a></h3>
   )}
-  <p class="standfirst">{d.standfirst}</p>
+  {!hideStandfirst && <p class="standfirst">{d.standfirst}</p>}
   <div class="meta">
     <time datetime={d.publishedAt.toISOString()} data-relative-time={d.publishedAt.toISOString()} title={formatDateTime(d.publishedAt)}>
       {relativeTime(d.publishedAt)}

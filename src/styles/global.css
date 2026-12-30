@@ -651,3 +651,7 @@ html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
 .stock-up{color:#3ddc84}.stock-down{color:#ff6b6b}
 @keyframes stockRoll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.stock-track{animation:none;flex-wrap:wrap;width:auto}}
+
+input[type="search"],.search-input{border:2px solid #9db8d2!important;border-radius:12px;background:var(--surface-solid);color:var(--text);padding:12px 14px}
+:root[data-theme="dark"] input[type="search"],:root[data-theme="dark"] .search-input{border-color:#4a6a8a!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) input[type="search"],:root:not([data-theme="light"]) .search-input{border-color:#4a6a8a!important}}

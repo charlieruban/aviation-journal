@@ -1,15 +1,15 @@
 ---
 import type { Article } from '../lib/articles';
 import StoryCard from './StoryCard.astro';
-interface Props { articles: Article[]; featuredFirst?: boolean; emptyTitle?: string; emptyText?: string; pageSize?: number; manualOnly?: boolean; buttonText?: string }
-const { articles, featuredFirst = false, emptyTitle = 'No stories yet.', emptyText = 'New briefings will appear here after human review.', pageSize = 9, manualOnly = false, buttonText = 'Load more stories' } = Astro.props;
+interface Props { articles: Article[]; featuredFirst?: boolean; emptyTitle?: string; emptyText?: string; pageSize?: number; manualOnly?: boolean; buttonText?: string; hideStandfirst?: boolean }
+const { articles, featuredFirst = false, emptyTitle = 'No stories yet.', emptyText = 'New briefings will appear here after human review.', pageSize = 9, manualOnly = false, buttonText = 'Load more stories', hideStandfirst = false } = Astro.props;
 ---
 {articles.length === 0 ? (
   <div class="empty glass"><strong>{emptyTitle}</strong>{emptyText}</div>
 ) : (
   <section aria-label="Stories">
     <div class="feed" data-load-more-list data-page-size={pageSize} data-manual-only={manualOnly ? "true" : undefined}>
-      {articles.map((article, index) => <StoryCard article={article} featured={featuredFirst && index === 0} />)}
+      {articles.map((article, index) => <StoryCard article={article} featured={featuredFirst && index === 0} hideStandfirst={hideStandfirst} />)}
     </div>
     <div class="load-more-wrap" data-load-more-wrap hidden>
       <p class="feed-status" data-feed-status aria-live="polite">Keep scrolling for more stories</p>

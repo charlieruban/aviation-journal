@@ -69,7 +69,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
             <h3><a class="card-title" href={withBase(articlePath(a))}>{a.data.title}</a></h3>
-            {i === 0 && <p class="standfirst">{a.data.standfirst}</p>}
+            
             <div class="meta"><time datetime={a.data.publishedAt.toISOString()} data-relative-time={a.data.publishedAt.toISOString()}>{relativeTime(a.data.publishedAt)}</time></div>
           </div>
         </article>
@@ -79,7 +79,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
 
   <section aria-label="Latest news">
     <h2 class="section-heading">Latest news</h2>
-    <StoryFeed articles={latest} pageSize={9} manualOnly buttonText="See more" emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
+    <StoryFeed articles={latest} pageSize={6} manualOnly hideStandfirst buttonText="See more" emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
   </section>
 
   <section class="popular" aria-label="Popular this week">
