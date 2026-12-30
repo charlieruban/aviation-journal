@@ -4,7 +4,8 @@ import StoryFeed from '../../components/StoryFeed.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { ENTITIES, entityPath, entityMentionedIn, linkify } from '../../lib/entities';
 import { getVisibleArticles } from '../../lib/articles';
-import { absoluteUrl } from '../../lib/site';
+import { absoluteUrl, withBase } from '../../lib/site';
+import fleetData from '../../data/fleet.json';
 
 export function getStaticPaths() {
   return ENTITIES.map((entity) => ({ params: { slug: entity.slug }, props: { entity } }));
@@ -33,6 +34,9 @@ const facts = [
   [entity.type === 'airport' ? 'Runways, terminals and passengers' : entity.type === 'aircraft' ? 'Seats, range and engines' : 'Fleet and products', entity.fleet],
   [entity.type === 'airport' ? 'Terminals and catchment' : 'Main locations', entity.locations]
 ].filter(([, value]) => value);
+type FleetRecord = { slug: string; sourceUrl: string; lastUpdated: string | null; totalCurrent: number | null; inService: number | null; parked: number | null; future: number | null; averageAge: number | null; breakdown: { type: string; count: number }[]; verified: boolean };
+const fleet = (fleetData as FleetRecord[]).find((f) => f.slug === entity.slug);
+const fleetUpdated = fleet?.lastUpdated ? new Date(`${fleet.lastUpdated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
 const structuredData = {
   '@context': 'https://schema.org', '@type': schemaType,
   name: entity.name,
@@ -49,6 +53,28 @@ const structuredData = {
     <dl class="entity-facts">
       {facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
     </dl>
+    {entity.type === 'airline' && fleet?.verified && fleet.totalCurrent !== null && (
+      <section class="fleet-profile" aria-labelledby="fleet-heading">
+        <h2 id="fleet-heading">{entity.name} fleet</h2>
+        <p class="fleet-total"><strong>{fleet.totalCurrent}</strong> aircraft in the current fleet</p>
+        <dl class="fleet-stats">
+          {fleet.inService !== null && <div><dt>In service</dt><dd>{fleet.inService}</dd></div>}
+          {fleet.parked !== null && <div><dt>Parked</dt><dd>{fleet.parked}</dd></div>}
+          {fleet.future !== null && <div><dt>On order</dt><dd>{fleet.future}</dd></div>}
+          {fleet.averageAge !== null && <div><dt>Average age</dt><dd>{fleet.averageAge} years</dd></div>}
+        </dl>
+        {fleet.breakdown.length > 0 && (
+          <table class="fleet-table">
+            <thead><tr><th scope="col">Aircraft type</th><th scope="col">Aircraft</th></tr></thead>
+            <tbody>
+              {fleet.breakdown.map((item) => <tr><td>{item.type}</td><td>{item.count}</td></tr>)}
+              <tr class="fleet-table-total"><td>Total</td><td>{fleet.totalCurrent}</td></tr>
+            </tbody>
+          </table>
+        )}
+        <p class="fleet-source">Source: <a href={fleet.sourceUrl} target="_blank" rel="noopener noreferrer">Planespotters.net</a>{fleetUpdated ? ` · Updated ${fleetUpdated}` : ''} · <a href={withBase('/fleet/')}>Search all airline fleets</a></p>
+      </section>
+    )}
     <div class="article-body">
       {paragraphs.map((paragraph) => <p set:html={paragraph}></p>)}
     </div>
