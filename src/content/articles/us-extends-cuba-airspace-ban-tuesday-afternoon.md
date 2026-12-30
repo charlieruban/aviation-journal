@@ -1,31 +1,22 @@
 ---
-title: "United States lifts most of Cuba airspace ban, east stays closed"
+title: "United States extends eastern Cuba airspace ban to 1 January"
 slug: "us-extends-cuba-airspace-ban-tuesday-afternoon"
-standfirst: "United States airlines can use most Cuban airspace again, but a narrower ban over eastern Cuba runs into Wednesday afternoon."
+standfirst: "The ban on United States airlines flying over eastern Cuba now runs until Friday afternoon, and Havana flights stay cancelled into the New Year."
 summary: >-
-  The Federal Aviation Administration has lifted its ban on United States airlines flying
-  through most of Cuba's airspace, replacing it with a narrower restriction over the east of
-  the island. The remaining restricted area includes Santiago de Cuba and Guantanamo Bay and
-  runs until 19:00 UTC on Wednesday 30 December, while Havana is no longer inside the zone.
-  The original ban began early on Monday after United States military strikes on Havana and
-  halted all United States airline flights to Cuba for about 36 hours, forcing Caribbean
-  services onto longer routes. American Airlines has still suspended its Cuba flights through
-  1 January and hopes to resume on 2 January, subject to the airspace staying open. European,
-  British and French authorities continue to advise their airlines to avoid Cuban airspace
-  until 4 January, so some international services may return more slowly.
+  The Federal Aviation Administration has extended its ban on United States airlines flying through eastern Cuban airspace until 19:00 UTC on Friday 1 January. The restricted area, which includes Santiago de Cuba and Guantanamo Bay, was due to reopen on Wednesday afternoon, but the new notice keeps it closed at all altitudes because of safety risks linked to ongoing military activity. Havana remains outside the closed area, yet the main United States services to the Cuban capital are still off. American Airlines has suspended its Cuba flights through 1 January and hopes to resume on 2 January, subject to a safety check. Southwest Airlines has cancelled its Tampa to Havana flights through 1 January, and Delta Air Lines has extended its Miami to Havana cancellations through the same date. European authorities still advise airlines to avoid all Cuban airspace until 4 January, and Air Europa has cancelled its Madrid to Havana flights until then.
 keyFacts:
-  - "The ban on most Cuban airspace has been lifted for United States airlines."
-  - "Eastern Cuba, including Santiago de Cuba, stays restricted until 19:00 UTC on 30 December."
-  - "American Airlines has suspended Cuba flights through 1 January."
-  - "European, British and French advice to avoid the airspace runs until 4 January."
-whyItMatters: "Reopening most of the airspace should shorten Caribbean reroutes, but Cuba flights themselves will not return to normal straight away."
+  - "Eastern Cuba stays closed to United States airlines until 19:00 UTC on 1 January."
+  - "Havana is outside the closed area, but United States flights there remain cancelled."
+  - "American Airlines, Delta Air Lines and Southwest Airlines have suspended Havana services through 1 January."
+  - "European advice to avoid all Cuban airspace runs until 4 January."
+whyItMatters: "Passengers booked to Havana over New Year face at least two more days without United States flights, while Caribbean services keep taking longer routes around the closed area."
 category: "Airlines"
 countries: ["United States", "Cuba"]
 tags: ["Airlines", "United States", "Cuba", "American Airlines", "Havana"]
-sourceName: "Simple Flying"
-sourceUrl: "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/"
-sourcePublishedAt: 2026-12-29T22:26:00Z
-publishedAt: 2026-12-30T00:26:00Z
+sourceName: "Airways Magazine"
+sourceUrl: "https://www.airwaysmag.com/new-post/faa-cuba-airspace-ban-military-strikes"
+sourcePublishedAt: 2026-12-30T17:16:20Z
+publishedAt: 2026-12-30T22:41:00Z
 author: "Aviation Journal"
 status: "published"
 featured: false
@@ -36,4 +27,4 @@ image:
   licence: "CC BY 2.0"
 ---
 
-United States airlines can use most Cuban airspace again, but a narrower ban over eastern Cuba runs into Wednesday afternoon.
+The ban on United States airlines flying over eastern Cuba now runs until Friday afternoon, and Havana flights stay cancelled into the New Year.
