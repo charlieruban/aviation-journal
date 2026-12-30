@@ -34,38 +34,15 @@ const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00
     <p role="status" aria-live="polite" data-fleet-status>{cards.length} airlines</p>
   </section>
   <div class="feed" data-fleet-list>
-    {cards.map(({ name, fleet, entity }) => {
-      const verified = fleet?.verified && fleet.totalCurrent !== null;
+    {cards.map(({ name, slug, fleet, entity }) => {
+      const profilePath = entity ? entityPath(entity) : `/fleet/${slug}/`;
       return (
-      <article class="card" data-fleet-card data-name={name.toLowerCase()} data-search={`${name} ${entity?.headquarters || ''} ${entity?.fleet || ''} ${(fleet?.breakdown || []).map((b) => b.type).join(' ')}`.toLowerCase()}>
-        <h2>{entity ? <a class="card-title" href={withBase(entityPath(entity))}>{name}</a> : <span class="card-title">{name}</span>}</h2>
-        {verified ? (
-          <>
-            <p class="fleet-total"><strong>{fleet.totalCurrent}</strong> aircraft in the current fleet</p>
-            <dl class="fleet-stats">
-              {fleet.inService !== null && <div><dt>In service</dt><dd>{fleet.inService}</dd></div>}
-              {fleet.parked !== null && <div><dt>Parked</dt><dd>{fleet.parked}</dd></div>}
-              {fleet.future !== null && <div><dt>On order</dt><dd>{fleet.future}</dd></div>}
-              {fleet.averageAge !== null && <div><dt>Average age</dt><dd>{fleet.averageAge} years</dd></div>}
-            </dl>
-            {fleet.breakdown.length > 0 && (
-              <ul class="fleet-breakdown">
-                {fleet.breakdown.map((item) => <li><span>{item.type}</span><strong>{item.count}</strong></li>)}
-              </ul>
-            )}
-          </>
-        ) : entity?.fleet ? (
-          <p class="standfirst">{cleanFleet(entity.fleet)}.</p>
-        ) : (
-          <p class="standfirst">Fleet details are being added.</p>
-        )}
+      <article class="card fleet-card" data-fleet-card data-name={name.toLowerCase()} data-search={`${name} ${entity?.headquarters || ''}`.toLowerCase()}>
+        <h2><a class="card-title" href={withBase(profilePath)}>{name}</a></h2>
         {entity?.headquarters && <div class="meta">Headquarters: {entity.headquarters}</div>}
-        {entity && (
-          <div class="card-actions">
-            <a class="button" href={withBase(entityPath(entity))}>Airline profile</a>
-          </div>
-        )}
-        {fleet && <p class="fleet-source">Source: <a href={fleet.sourceUrl} target="_blank" rel="noopener noreferrer">Planespotters.net</a>{formatDate(fleet.lastUpdated) ? ` · Updated ${formatDate(fleet.lastUpdated)}` : ''}</p>}
+        <div class="card-actions">
+          <a class="button" href={withBase(profilePath)}>Airline profile</a>
+        </div>
       </article>
       );
     })}

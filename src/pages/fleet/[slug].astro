@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { withBase } from '../../lib/site';
+import fleetData from '../../data/fleet.json';
+
+type FleetRecord = { name: string; slug: string; sourceUrl: string; lastUpdated: string | null; totalCurrent: number | null; inService: number | null; parked: number | null; future: number | null; averageAge: number | null; breakdown: { type: string; count: number }[]; verified: boolean };
+export function getStaticPaths() {
+  return (fleetData as FleetRecord[]).map((fleet) => ({ params: { slug: fleet.slug }, props: { fleet } }));
+}
+const { fleet } = Astro.props as { fleet: FleetRecord };
+const updated = fleet.lastUpdated ? new Date(`${fleet.lastUpdated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
+---
+<BaseLayout title={`${fleet.name} fleet`} description={`${fleet.name} fleet information: aircraft types, totals, parked aircraft and orders.`} path={`/fleet/${fleet.slug}/`}>
+  <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Fleet', path: '/fleet/' }, { label: fleet.name }]} />
+  <article class="article-shell">
+    <h1>{fleet.name}</h1>
+    {fleet.verified && fleet.totalCurrent !== null ? (
+      <section class="fleet-profile" aria-labelledby="fleet-heading">
+        <h2 id="fleet-heading">{fleet.name} fleet</h2>
+        <p class="fleet-total"><strong>{fleet.totalCurrent}</strong> aircraft in the current fleet</p>
+        <dl class="fleet-stats">
+          {fleet.inService !== null && <div><dt>In service</dt><dd>{fleet.inService}</dd></div>}
+          {fleet.parked !== null && <div><dt>Parked</dt><dd>{fleet.parked}</dd></div>}
+          {fleet.future !== null && <div><dt>On order</dt><dd>{fleet.future}</dd></div>}
+          {fleet.averageAge !== null && <div><dt>Average age</dt><dd>{fleet.averageAge} years</dd></div>}
+        </dl>
+        {fleet.breakdown.length > 0 && (
+          <table class="fleet-table">
+            <thead><tr><th scope="col">Aircraft type</th><th scope="col">Aircraft</th></tr></thead>
+            <tbody>
+              {fleet.breakdown.map((item) => <tr><td>{item.type}</td><td>{item.count}</td></tr>)}
+              <tr class="fleet-table-total"><td>Total</td><td>{fleet.totalCurrent}</td></tr>
+            </tbody>
+          </table>
+        )}
+        <p class="fleet-source">Source: <a href={fleet.sourceUrl} target="_blank" rel="noopener noreferrer">Planespotters.net</a>{updated ? ` · Updated ${updated}` : ''} · <a href={withBase('/fleet/')}>Search all airline fleets</a></p>
+      </section>
+    ) : (
+      <p>Fleet details for {fleet.name} are being added.</p>
+    )}
+  </article>
+</BaseLayout>
