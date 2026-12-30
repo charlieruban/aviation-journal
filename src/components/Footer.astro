@@ -11,7 +11,11 @@ const links = [
     <AdSlot placement="footer" />
     <nav class="footer-links" aria-label="Footer">
       {links.map(([label, path]) => <a href={withBase(path)}>{label}</a>)}
+      <a href={withBase('/saved/')}>Saved</a>
       <a href={withBase('/rss.xml')}>RSS</a>
+      <button class="icon-button footer-theme-button" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch colour theme">
+        <span data-theme-label>Dark</span>
+      </button>
     </nav>
     <p class="footer-note">© {new Date().getFullYear()} Airways Record. Every airline story matters.</p>
   </div>
