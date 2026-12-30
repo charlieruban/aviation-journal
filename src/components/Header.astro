@@ -21,7 +21,7 @@ const isCurrent = (path: string) => path === '/' ? current === '/' : current.sta
       <small>{SITE.tagline}</small>
     </a>
     <div class="header-actions">
-      <a class="icon-button premium-button" href={withBase('/premium/')} aria-label="Airways Record Premium">Premium</a>
+      <a class="icon-button premium-button" href={withBase('/premium/')} aria-label="Airways Record Premium" title="Premium"><span class="premium-text">Premium</span><svg class="premium-crown" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 18.5h18l-1.2-9.1-4.8 3.8L12 5l-3 8.2-4.8-3.8L3 18.5Zm0 2h18v1.6H3v-1.6Z"/></svg></a>
       <div class="menu-wrap">
         <button class="icon-button menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
           <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
