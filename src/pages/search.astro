@@ -29,7 +29,7 @@ import { withBase } from '../lib/site';
     const results = document.querySelector<HTMLElement>('[data-search-results]');
     const empty = document.querySelector<HTMLElement>('[data-search-empty]');
     const status = document.querySelector<HTMLElement>('[data-search-status]');
-    type SearchItem = { title: string; standfirst: string; category: string; countries: string[]; tags: string[]; sourceName: string; publishedAt: string; status: string; sponsored?: boolean; sponsorName?: string; url: string };
+    type SearchItem = { title: string; standfirst: string; category: string; countries: string[]; tags: string[]; sourceName: string; publishedAt: string; status: string; access?: string; sponsored?: boolean; sponsorName?: string; url: string };
     let index: SearchItem[] = [];
 
     function relative(value: string) {
@@ -59,6 +59,12 @@ import { withBase } from '../lib/site';
           sample.className = 'pill sample-label';
           sample.textContent = 'Sample story';
           meta.append(sample);
+        }
+        if (item.access === 'premium' || item.access === 'corporate') {
+          const premium = document.createElement('span');
+          premium.className = 'pill premium-label';
+          premium.textContent = 'Premium';
+          meta.append(premium);
         }
         if (item.sponsored) {
           const sponsored = document.createElement('span');

@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import StoryFeed from '../components/StoryFeed.astro';
+import { getVisibleArticles } from '../lib/articles';
+import { PREMIUM, tierCtaHref, isExternalCta, isPaidAccess } from '../lib/premium';
+import { SITE, withBase } from '../lib/site';
+
+const articles = await getVisibleArticles();
+const premiumStories = articles.filter((a) => isPaidAccess(a.data.access)).slice(0, 9);
+const analysisStories = articles.filter((a) => a.data.category === 'Analysis' && !isPaidAccess(a.data.access)).slice(0, 6);
+const checkoutLive = Object.values(PREMIUM.stripePaymentLinks).some(Boolean);
+---
+<BaseLayout title="Airways Record Premium" description="Airways Record Premium: exclusive investigations, analysis, premium reports and fleet intelligence. Every airline story matters." path="/premium/">
+  <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Premium' }]} />
+
+  <section class="premium-hero">
+    <p class="eyebrow">Membership</p>
+    <h1>Airways Record Premium</h1>
+    <p class="premium-tagline">{SITE.tagline}</p>
+    <p class="lede">Free news keeps everyone informed. Premium goes deeper: exclusive investigations, clear analysis, premium reports and fleet intelligence for readers and professionals who need the full story.</p>
+  </section>
+
+  <section aria-labelledby="premium-benefits-heading">
+    <h2 id="premium-benefits-heading" class="section-heading">What Premium includes</h2>
+    <ul class="premium-benefits">
+      <li><strong>Exclusive investigations</strong><span>Deeper reporting on the decisions shaping airlines and airports.</span></li>
+      <li><strong>Analysis that explains</strong><span>What happened, why it happened and what it means next, in clear English.</span></li>
+      <li><strong>Premium reports</strong><span>Focused research on fleets, orders, routes and airline strategy.</span></li>
+      <li><strong>Fleet intelligence</strong><span>Deeper fleet data behind our Fleet section.</span></li>
+      <li><strong>Ad-free reading</strong><span>No advertising for Premium readers when advertising is live.</span></li>
+      <li><strong>Exclusive newsletter</strong><span>A Premium briefing for members, plus saved reading lists.</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="premium-tiers-heading">
+    <h2 id="premium-tiers-heading" class="section-heading">Choose your membership</h2>
+    <div class="premium-tiers">
+      {PREMIUM.tiers.map((tier) => {
+        const href = tierCtaHref(tier);
+        const external = isExternalCta(href);
+        const finalHref = href.startsWith('/') ? withBase(href) : href;
+        return (
+          <article class:list={['premium-tier', { featured: 'featured' in tier && tier.featured }]}>
+            {'featured' in tier && tier.featured && <p class="premium-tier-badge">Most popular</p>}
+            <h3>{tier.name}</h3>
+            <p class="premium-price">{tier.priceLabel}{tier.priceNote && <span> {tier.priceNote}</span>}</p>
+            <p class="premium-tier-summary">{tier.summary}</p>
+            <ul>{tier.benefits.map((benefit) => <li>{benefit}</li>)}</ul>
+            <a class:list={['button', { primary: 'featured' in tier && tier.featured }]} href={finalHref} {...(external ? { rel: 'noopener' } : {})}>{tier.ctaLabel}</a>
+          </article>
+        );
+      })}
+    </div>
+    {!checkoutLive && (
+      <p class="premium-note">Premium membership is opening soon. Join the list by email today and we will contact you first when secure checkout opens. No payment is taken on this page.</p>
+    )}
+    <p class="premium-note">Payments, when live, are handled securely by Stripe. Airways Record never sees or stores your card details. See our <a href={withBase('/terms/')}>Terms</a> and <a href={withBase('/privacy/')}>Privacy</a> pages.</p>
+  </section>
+
+  <section aria-labelledby="premium-stories-heading">
+    <h2 id="premium-stories-heading" class="section-heading">Premium stories</h2>
+    {premiumStories.length > 0 ? (
+      <StoryFeed articles={premiumStories} pageSize={9} manualOnly buttonText="See more Premium stories" emptyTitle="Premium stories are coming soon." emptyText="Exclusive investigations and analysis will appear here." />
+    ) : (
+      <div class="empty glass"><strong>Premium stories are coming soon.</strong> Exclusive investigations and analysis will appear here. In the meantime, read our <a href={withBase('/analysis/')}>Analysis</a> coverage.</div>
+    )}
+  </section>
+
+  {analysisStories.length > 0 && (
+    <section aria-labelledby="premium-analysis-heading">
+      <h2 id="premium-analysis-heading" class="section-heading">Latest analysis</h2>
+      <StoryFeed articles={analysisStories} pageSize={6} manualOnly buttonText="See more analysis" emptyTitle="No analysis yet." emptyText="New analysis will appear here soon." />
+      <p><a href={withBase('/analysis/')}>All Analysis stories</a></p>
+    </section>
+  )}
+</BaseLayout>

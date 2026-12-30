@@ -102,6 +102,7 @@ for (const file of files) {
   if (data.status === 'sample' && !/sample story/i.test(data.title || '')) {
     fail(file, 'sample article title must include Sample story');
   }
+  if (data.access !== undefined && !['free','registered','premium','corporate'].includes(data.access)) fail(file, `unknown access level ${data.access}`);
   if (data.sponsored && !String(data.sponsorName || '').trim()) fail(file, 'sponsored article is missing sponsorName');
   for (const product of data.affiliateProducts || []) {
     if (!String(product.name || '').trim() || !String(product.description || '').trim()) fail(file, 'affiliate product needs name and description');

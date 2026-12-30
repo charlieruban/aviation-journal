@@ -35,6 +35,7 @@ const articles = defineCollection({
       licence: z.string().min(2)
     }).optional(),
     correctionNote: z.string().optional(),
+    access: z.enum(['free', 'registered', 'premium', 'corporate']).default('free'),
     sponsored: z.boolean().default(false),
     sponsorName: z.string().optional(),
     sponsorLogo: z.string().optional(),

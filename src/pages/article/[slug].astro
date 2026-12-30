@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import StoryFeed from '../../components/StoryFeed.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateBox from '../../components/AffiliateBox.astro';
+import PremiumPaywall from '../../components/PremiumPaywall.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
 import { formatDateTime, relativeTime } from '../../lib/format';
@@ -46,7 +47,7 @@ const articleData = d.status === 'published' ? {
   author: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
   publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.svg', Astro.site) } },
   inLanguage: 'en-GB',
-  isAccessibleForFree: true,
+  isAccessibleForFree: !(d.access === 'premium' || d.access === 'corporate'),
   wordCount: d.summary.split(/\s+/).length,
   mainEntityOfPage: absoluteUrl(path, Astro.site),
   articleSection: d.category,
@@ -54,6 +55,7 @@ const articleData = d.status === 'published' ? {
   ...(d.image ? { image: [absoluteUrl(d.image.src, Astro.site)] } : {})
 } : null;
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
+const isPaid = d.access === 'premium' || d.access === 'corporate';
 const linkedEntities = new Set<string>();
 const linkedStandfirst = linkify(d.standfirst, linkedEntities);
 const linkedParagraphs = summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
@@ -67,6 +69,7 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     <div class="meta" style="margin:0;padding:0">
       <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
       {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}
+      {isPaid && <span class="pill premium-label">Premium</span>}
       {d.sponsored && <span class="pill sponsored-label">Sponsored Content</span>}
     </div>
     {d.sponsored && (
@@ -95,6 +98,10 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
       </figure>
     )}
 
+    {isPaid ? (
+      <PremiumPaywall access={d.access} />
+    ) : (
+      <>
     <div class="article-body">
       {linkedParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
     </div>
@@ -119,6 +126,8 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     )}
 
     <AffiliateBox products={d.affiliateProducts} />
+      </>
+    )}
 
     <AdSlot placement="article-end" />
 

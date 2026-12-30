@@ -1,0 +1,13 @@
+---
+import { withBase } from '../lib/site';
+interface Props { access: string }
+const { access } = Astro.props;
+const label = access === 'corporate' ? 'Corporate' : 'Premium';
+---
+<aside class="premium-paywall" aria-labelledby="premium-paywall-heading">
+  <p class="premium-paywall-badge">{label}</p>
+  <h2 id="premium-paywall-heading">This story is for {label} members</h2>
+  <p>Airways Record Premium brings exclusive investigations, analysis, premium reports and fleet intelligence. Every airline story matters, and members help us tell the deeper ones.</p>
+  <p><a class="button primary" href={withBase('/premium/')}>See Premium membership</a></p>
+  <p class="premium-paywall-note">Already a member? Member sign-in opens with our secure accounts launch. <a href={withBase('/contact/')}>Contact us</a> if you need help.</p>
+</aside>

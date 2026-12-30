@@ -420,3 +420,36 @@ jobs board, advertiser portal, newsletter system and report/photo marketplaces
 all require a backend with authentication and a database (Phase 2 onwards) and
 must not be faked on the static site. Record only real transactions from
 verified payment/advertising/affiliate reports once that backend exists.
+
+## Premium membership (front-end foundation)
+
+`/premium/` presents Free, Premium (£4.99/month or £49/year) and Corporate
+(£299/year) tiers. Prices, benefits and checkout links live in
+`src/data/premium.json` and are editable there.
+
+### Connecting Stripe
+
+1. Create products/prices and Payment Links in the Stripe dashboard.
+2. Paste the public Payment Link URLs into `stripePaymentLinks` in
+   `src/data/premium.json` (`premiumMonthly`, `premiumYearly`,
+   `corporateYearly`). While a link is empty, that tier's button is a
+   prefilled email enquiry instead of a checkout. There is no fake checkout
+   and no card collection on the site.
+3. Never put Stripe secret keys (`sk_...`) in this repository. Payment Links
+   are public URLs; secret keys belong only in a backend.
+
+### Premium articles
+
+Add `access: premium` (or `corporate`, `registered`, `free`) to article
+frontmatter. Premium/corporate articles show a Premium pill on cards,
+homepage, search and the article page. The article page renders only the
+headline, standfirst and an unlock box; the summary, key facts and
+why-it-matters text are not rendered into the HTML, and RSS/search carry
+title and standfirst only.
+
+Security limitation, plainly: this is a static site, so this paywall is a
+front-end teaser, not secure access control. Article text still exists in
+this public repository. Real member accounts, entitlement checks and secure
+premium content require the Phase 2 backend with authentication, a database
+and Stripe webhooks. Do not publish genuinely sensitive premium content
+until that backend exists.

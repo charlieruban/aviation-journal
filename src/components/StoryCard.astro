@@ -15,6 +15,7 @@ const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withB
   <div class="meta" style="margin:0;padding:0">
     <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
     {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}
+    {(d.access === 'premium' || d.access === 'corporate') && <span class="pill premium-label">Premium</span>}
     {d.sponsored && <span class="pill sponsored-label">Sponsored Content</span>}
   </div>
   {featured ? (

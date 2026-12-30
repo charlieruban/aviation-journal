@@ -17,6 +17,7 @@ export const GET: APIRoute = async () => {
     sourceName: article.data.sourceName,
     publishedAt: article.data.publishedAt.toISOString(),
     status: article.data.status,
+    access: article.data.access,
     sponsored: article.data.sponsored,
     sponsorName: article.data.sponsorName || '',
     url: withBase(articlePath(article))
