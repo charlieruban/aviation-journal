@@ -1,17 +1,22 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
 ---
-<PageLayout title="Privacy" description="Airways Record privacy draft explaining saved stories, analytics and basic website data." path="/privacy/" draftNote>
+<PageLayout title="Privacy" description="How Airways Record handles saved stories, analytics, advertising and cookie consent." path="/privacy/">
   <p>This page explains what information Airways Record does and does not collect.</p>
   <h2>No accounts</h2>
-  <p>Airways Record has no user accounts, comments, subscriptions or payments.</p>
+  <p>Airways Record has no reader accounts, subscriptions or payments at present.</p>
   <h2>Saved stories and theme choice</h2>
-  <p>Saved stories and your light or dark theme choice are stored in your browser on your device using local storage. They are not sent to Airways Record by the saved stories feature.</p>
+  <p>Saved stories, your light or dark theme choice and your cookie consent choice are stored in your browser on your device using local storage. They are not sent to Airways Record by those features.</p>
   <h2>Analytics</h2>
-  <p>Airways Record does not currently use analytics trackers.</p>
-  <p>If that changes, this page will be updated first.</p>
+  <p>Airways Record does not currently run analytics trackers. If analytics are switched on, they will load only after you accept cookies in the consent banner, and this page will explain what is collected.</p>
+  <h2>Advertising and cookies</h2>
+  <p>Airways Record may show advertising, including advertising served by networks such as Google AdSense. Advertising and analytics cookies are non-essential: they load only if you accept them in the consent banner. If you reject, advertisements and analytics that need consent will not load. You can clear your choice at any time by clearing this site's data in your browser.</p>
+  <p>Advertisers do not receive your saved stories or theme choice from us.</p>
+  <h2>Sponsored content and affiliate links</h2>
+  <p>Sponsored articles are labelled Sponsored Content. Some articles may contain affiliate links, clearly disclosed in the article. If you buy through an affiliate link, the retailer may record that purchase so a commission can be paid, under that retailer's own privacy policy.</p>
   <h2>External links</h2>
   <p>Links to other websites may appear in our stories. Those websites have their own privacy policies.</p>
   <h2>Contact</h2>
-  <p>Privacy questions can be sent using the details on the Contact page.</p>
+  <p>Privacy questions can be sent using the details on the <a href={withBase('/contact/')}>Contact</a> page.</p>
 </PageLayout>

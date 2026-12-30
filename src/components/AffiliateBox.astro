@@ -1,0 +1,23 @@
+---
+interface Product { name: string; description: string; url: string; image?: string; price?: string }
+interface Props { products?: Product[] }
+const { products = [] } = Astro.props;
+---
+{products.length > 0 && (
+  <aside class="affiliate-box" aria-label="Recommended products">
+    <h2>Recommended</h2>
+    <p class="affiliate-disclosure">This article contains affiliate links. Airways Record may earn a commission if you buy through these links, at no extra cost to you.</p>
+    <ul class="affiliate-list">
+      {products.map((product) => (
+        <li>
+          {product.image && <img src={product.image} alt={product.name} loading="lazy" decoding="async" width="120" height="90" />}
+          <div>
+            <a href={product.url} rel="sponsored nofollow noopener" target="_blank">{product.name}</a>
+            <p>{product.description}</p>
+            {product.price && <p class="affiliate-price">{product.price}</p>}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </aside>
+)}

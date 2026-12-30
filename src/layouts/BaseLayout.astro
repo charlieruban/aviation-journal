@@ -3,6 +3,8 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, absoluteUrl, withBase } from '../lib/site';
+import AdSlot from '../components/AdSlot.astro';
+import { ADS, consentRequired } from '../lib/ads';
 
 interface Props {
   title: string;
@@ -86,17 +88,7 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
       .chip[aria-current=page]{color:#fff!important}
     .site-menu{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;opacity:1!important;z-index:10000!important}:root[data-theme="dark"] .site-menu{background:#171c28!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .site-menu{background:#171c28!important}}</style>
     <script type="application/ld+json" set:html={JSON.stringify(allStructuredData)} />
-    {gaId && (
-      <>
-        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
-        <script is:inline define:vars={{ gaId }}>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){ dataLayer.push(arguments); }
-          gtag('js', new Date());
-          gtag('config', gaId);
-        </script>
-      </>
-    )}
+    {/* Analytics and advertising scripts load only after reader consent. */}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -106,6 +98,68 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
       <slot />
     </main>
     <Footer />
+    <AdSlot placement="mobile-sticky" />
+    {consentRequired && (
+      <div class="consent-banner" data-consent-banner hidden role="dialog" aria-label="Cookie consent">
+        <p>We use cookies for analytics and advertising only with your consent. <a href={withBase('/privacy/')}>Privacy</a></p>
+        <div class="consent-actions">
+          <button class="button primary" type="button" data-consent-accept>Accept</button>
+          <button class="button" type="button" data-consent-reject>Reject</button>
+        </div>
+      </div>
+    )}
+    {consentRequired && (
+      <script is:inline define:vars={{ gaId, adsenseClientId: ADS.adsenseClientId }}>
+        (function () {
+          var KEY = 'airways-record-consent';
+          var banner = document.querySelector('[data-consent-banner]');
+          function loadScript(src) {
+            var s = document.createElement('script');
+            s.async = true; s.src = src; s.crossOrigin = 'anonymous';
+            document.head.appendChild(s);
+          }
+          function activate() {
+            if (gaId) {
+              window.dataLayer = window.dataLayer || [];
+              window.gtag = function () { window.dataLayer.push(arguments); };
+              window.gtag('js', new Date());
+              window.gtag('config', gaId);
+              loadScript('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId));
+            }
+            var slots = document.querySelectorAll('[data-ad-placement]');
+            var hasAdsense = false;
+            slots.forEach(function (slot) {
+              var template = slot.querySelector('[data-ad-template]');
+              if (template) slot.appendChild(template.content.cloneNode(true));
+              if (slot.querySelector('ins.adsbygoogle')) hasAdsense = true;
+              slot.hidden = false;
+            });
+            if (hasAdsense && adsenseClientId) {
+              loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(adsenseClientId));
+              slots.forEach(function (slot) {
+                if (slot.querySelector('ins.adsbygoogle')) {
+                  try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+                }
+              });
+            }
+          }
+          function choose(value) {
+            try { localStorage.setItem(KEY, value); } catch (e) {}
+            if (banner) banner.hidden = true;
+            if (value === 'accepted') activate();
+          }
+          var saved = null;
+          try { saved = localStorage.getItem(KEY); } catch (e) {}
+          if (saved === 'accepted') activate();
+          else if (saved !== 'rejected' && banner) banner.hidden = false;
+          var accept = document.querySelector('[data-consent-accept]');
+          var reject = document.querySelector('[data-consent-reject]');
+          if (accept) accept.addEventListener('click', function () { choose('accepted'); });
+          if (reject) reject.addEventListener('click', function () { choose('rejected'); });
+        })();
+      </script>
+    )}
+
         <p class="sr-only" role="status" aria-live="polite" data-share-status></p>
     <script>
       import '../scripts/site.ts';

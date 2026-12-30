@@ -1,12 +1,14 @@
 ---
 import { SITE, withBase } from '../lib/site';
+import AdSlot from './AdSlot.astro';
 const links = [
   ['About', '/about/'], ['Contact', '/contact/'], ['Privacy', '/privacy/'],
-  ['Terms', '/terms/'], ['Corrections', '/corrections/']
+  ['Terms', '/terms/'], ['Corrections', '/corrections/'], ['Advertise', '/advertise/']
 ];
 ---
 <footer class="site-footer">
   <div class="footer-inner">
+    <AdSlot placement="footer" />
     <nav class="footer-links" aria-label="Footer">
       {links.map(([label, path]) => <a href={withBase(path)}>{label}</a>)}
       <a href={withBase('/rss.xml')}>RSS</a>

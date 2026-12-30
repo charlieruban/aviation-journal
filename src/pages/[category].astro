@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryFeed from '../components/StoryFeed.astro';
+import AdSlot from '../components/AdSlot.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getVisibleArticles, getPublishedArticles } from '../lib/articles';
 import { CATEGORIES, slugify, absoluteUrl } from '../lib/site';
@@ -41,5 +42,6 @@ const structuredData = {
     <p class="eyebrow">Category</p>
     <h1>{category}</h1>
   </section>
+  <AdSlot placement="category-top" />
   <StoryFeed articles={articles} emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
 </BaseLayout>

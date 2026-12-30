@@ -34,7 +34,17 @@ const articles = defineCollection({
       credit: z.string().min(2),
       licence: z.string().min(2)
     }).optional(),
-    correctionNote: z.string().optional()
+    correctionNote: z.string().optional(),
+    sponsored: z.boolean().default(false),
+    sponsorName: z.string().optional(),
+    sponsorLogo: z.string().optional(),
+    affiliateProducts: z.array(z.object({
+      name: z.string().min(2),
+      description: z.string().min(5),
+      url: z.url(),
+      image: z.string().optional(),
+      price: z.string().optional()
+    })).default([])
   }).superRefine((data, ctx) => {
     if (data.status === 'published') {
       if (!data.sourceName.trim()) ctx.addIssue({ code: 'custom', path: ['sourceName'], message: 'Published articles need a source name.' });
@@ -49,6 +59,7 @@ const articles = defineCollection({
     if (data.status === 'sample' && !/sample story/i.test(data.title)) {
       ctx.addIssue({ code: 'custom', path: ['title'], message: 'Sample articles must be labelled Sample story.' });
     }
+    if (data.sponsored && !data.sponsorName?.trim()) ctx.addIssue({ code: 'custom', path: ['sponsorName'], message: 'Sponsored articles need a sponsor name.' });
     const copy = [data.title, data.standfirst, data.summary, data.whyItMatters, ...data.keyFacts].join(' ');
     if (copy.includes('\u2014')) ctx.addIssue({ code: 'custom', path: ['summary'], message: 'Do not use em dashes in article copy.' });
     if (/\bjet\b/i.test(copy)) ctx.addIssue({ code: 'custom', path: ['summary'], message: 'Use aircraft or plane, not jet as a noun.' });

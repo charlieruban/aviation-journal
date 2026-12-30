@@ -2,6 +2,8 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StoryFeed from '../../components/StoryFeed.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import AffiliateBox from '../../components/AffiliateBox.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
 import { formatDateTime, relativeTime } from '../../lib/format';
@@ -65,7 +67,14 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     <div class="meta" style="margin:0;padding:0">
       <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
       {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}
+      {d.sponsored && <span class="pill sponsored-label">Sponsored Content</span>}
     </div>
+    {d.sponsored && (
+      <p class="sponsored-banner">
+        {d.sponsorLogo && <img src={d.sponsorLogo} alt={d.sponsorName} loading="lazy" decoding="async" />}
+        <span><strong>Sponsored Content.</strong> Paid partnership with {d.sponsorName}. This article is advertising, not independent editorial reporting.</span>
+      </p>
+    )}
     <h1>{d.title}</h1>
     <p class="article-standfirst" set:html={linkedStandfirst}></p>
     <div class="article-meta">
@@ -77,6 +86,8 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
       {d.updatedAt && <span>Updated {formatDateTime(d.updatedAt)}</span>}
     </div>
 
+    <AdSlot placement="article-below-headline" />
+
     {d.image && (
       <figure class="article-image">
         <img src={imageSrc} alt={d.image.alt} width="1600" height="900" loading="lazy" decoding="async" />
@@ -87,6 +98,8 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
     <div class="article-body">
       {linkedParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
     </div>
+
+    <AdSlot placement="article-mid" />
 
     <aside class="key-facts glass" aria-labelledby="key-facts-heading">
       <h2 id="key-facts-heading">Key facts</h2>
@@ -104,6 +117,10 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
         <p>{d.correctionNote}</p>
       </section>
     )}
+
+    <AffiliateBox products={d.affiliateProducts} />
+
+    <AdSlot placement="article-end" />
 
     <nav class="tags" aria-label="Story tags">
       {d.tags.map((tag) => <a class="tag" href={tagHref(tag)}>{tag}</a>)}

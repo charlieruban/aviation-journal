@@ -1,0 +1,47 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE } from '../lib/site';
+const subject = encodeURIComponent('Advertising enquiry for Airways Record');
+const body = encodeURIComponent([
+  'Company name:',
+  'Contact person:',
+  'Business email:',
+  'Company website:',
+  'Industry:',
+  'Advertising budget:',
+  'Preferred placement:',
+  'Campaign duration:',
+  'Target audience:',
+  'Additional requirements:'
+].join('\n'));
+const enquiryHref = `mailto:${SITE.contactEmail}?subject=${subject}&body=${body}`;
+---
+<PageLayout title="Advertise With Us" description="Advertising, sponsorship and partnership opportunities with Airways Record, the independent global aviation news publication." path="/advertise/">
+  <p>Airways Record is an independent global aviation news publication covering airlines, aircraft, airports, fleet, routes, business, safety, technology, cargo, military aviation and analysis. Every airline story matters, and so does every advertiser who helps keep those stories free to read.</p>
+
+  <h2>Advertising opportunities</h2>
+  <ul>
+    <li><strong>Display advertising:</strong> banners and responsive placements across the homepage, category pages and article pages.</li>
+    <li><strong>Sponsored content:</strong> clearly labelled sponsored articles and branded features, written to our editorial standards and always marked Sponsored Content.</li>
+    <li><strong>Newsletter sponsorship:</strong> sponsorship of our email newsletters as they launch.</li>
+    <li><strong>Aviation jobs:</strong> recruitment listings for pilots, cabin crew, engineers and aviation professionals as the jobs board launches.</li>
+    <li><strong>Partnerships:</strong> longer-term corporate partnerships, event and documentary sponsorship.</li>
+  </ul>
+
+  <h2>Placements and formats</h2>
+  <p>Placements include the homepage, between homepage news sections, category pages, below article headlines, within articles, at the end of articles and in the footer, with mobile-specific positions. We support responsive display formats, image creatives and clearly labelled sponsored features. Campaign dates, frequency and targeting are agreed before anything is published, and every campaign is approved by us first.</p>
+
+  <h2>Our audience</h2>
+  <p>Our readers include aviation enthusiasts, airline professionals, pilots, engineers, airport operators, executives, investors and general readers who follow global aviation. We only share audience figures taken from verified analytics. Current figures are available on request, and we will publish them here once verified reporting is in place. We never invent audience statistics.</p>
+
+  <h2>Media kit and rate card</h2>
+  <p>Our media kit and advertising rate card are available on request. Tell us about your company and campaign and we will send the current pack with placements, formats and prices.</p>
+
+  <h2>Start an enquiry</h2>
+  <p>Email us with your company name, contact person, business email, company website, industry, advertising budget, preferred placement, campaign duration, target audience and any additional requirements.</p>
+  <p><a class="button primary" href={enquiryHref}>Email an advertising enquiry</a></p>
+  <p>Or write to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+
+  <h2>Advertising standards</h2>
+  <p>Advertising never buys editorial coverage. Sponsored articles are always labelled Sponsored Content wherever they appear, including homepage cards and newsletters. Affiliate links carry a clear disclosure. Advertisements are labelled Advertisement. We may refuse or remove advertising that is misleading, unsafe or unsuitable for our readers.</p>
+</PageLayout>

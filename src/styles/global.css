@@ -667,3 +667,30 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
   .brand-logo{width:38px;height:38px}
 }
 @media (max-width:380px){.brand-name{font-size:.98rem}}
+
+/* Monetisation Phase 1: ad slots, sponsored labels, affiliate box, consent */
+.ad-slot{margin:22px auto;max-width:100%;text-align:center}
+.ad-slot[hidden]{display:none!important}
+.ad-label{display:block;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ad-slot-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9000;background:var(--surface-solid);border:1px solid var(--border);border-radius:14px;padding:8px;margin:0;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+@media (min-width:760px){.ad-slot-sticky{display:none!important}}
+.pill.sponsored-label{background:#7c4a03;border-color:#7c4a03;color:#fff;font-weight:750;text-transform:uppercase;letter-spacing:.05em;font-size:.72rem}
+:root[data-theme="dark"] .pill.sponsored-label{background:#b97a12;border-color:#b97a12;color:#fff}
+.sponsored-banner{display:flex;gap:12px;align-items:center;background:var(--surface-soft,#f6f1e7);border:1px solid #d9b96a;border-radius:14px;padding:12px 14px;margin:14px 0;color:var(--text);font-size:.94rem;line-height:1.5}
+.sponsored-banner img{max-height:44px;max-width:140px;object-fit:contain}
+:root[data-theme="dark"] .sponsored-banner{background:#2a2113;border-color:#8a6a24}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sponsored-banner{background:#2a2113;border-color:#8a6a24}}
+.affiliate-box{background:var(--surface-solid);border:1px solid var(--border);border-radius:16px;padding:18px;margin:24px 0;color:var(--text)}
+.affiliate-box h2{margin:0 0 8px;font-size:1.15rem}
+.affiliate-disclosure{color:var(--muted);font-size:.88rem;line-height:1.55;margin:0 0 14px}
+.affiliate-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.affiliate-list li{display:flex;gap:14px;align-items:flex-start}
+.affiliate-list img{width:96px;height:72px;object-fit:cover;border-radius:10px;flex:none}
+.affiliate-list a{font-weight:700;color:var(--accent)}
+.affiliate-list p{margin:4px 0 0;line-height:1.5}
+.affiliate-price{font-weight:750}
+.consent-banner{position:fixed;left:12px;right:12px;bottom:12px;z-index:10002;background:var(--surface-solid);color:var(--text);border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:0 14px 40px rgba(0,0,0,.25);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto}
+.consent-banner[hidden]{display:none!important}
+.consent-banner p{margin:0;flex:1 1 260px;line-height:1.5;font-size:.94rem}
+.consent-actions{display:flex;gap:8px}
+.consent-actions .button{min-height:40px;padding:8px 16px}

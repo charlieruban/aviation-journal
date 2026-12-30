@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryFeed from '../components/StoryFeed.astro';
+import AdSlot from '../components/AdSlot.astro';
 import { getVisibleArticles, articlePath } from '../lib/articles';
 import { relativeTime } from '../lib/format';
 import { SITE, absoluteUrl, withBase, slugify } from '../lib/site';
@@ -68,6 +69,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
           {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={img(a)} alt={a.data.image.alt} width="1200" height="675" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" /></a>}
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
+            {a.data.sponsored && <span class="pill sponsored-label">Sponsored Content</span>}
             <h3><a class="card-title" href={withBase(articlePath(a))}>{a.data.title}</a></h3>
             {i === 0 && <p class="standfirst">{a.data.standfirst}</p>}
             
@@ -78,10 +80,14 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
     </div>
   </section>
 
+  <AdSlot placement="homepage-top" />
+
   <section aria-label="Latest news">
     <h2 class="section-heading">Latest news</h2>
     <StoryFeed articles={latest} pageSize={6} manualOnly hideStandfirst buttonText="See more" emptyTitle="No stories yet." emptyText="New stories will appear here soon." />
   </section>
+
+  <AdSlot placement="homepage-between-sections" />
 
   <section class="popular" aria-label="Popular this week">
     <h2 class="section-heading">Popular this week</h2>
@@ -91,6 +97,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
           {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={img(a)} alt={a.data.image.alt} width="1200" height="675" loading="lazy" decoding="async" /></a>}
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
+            {a.data.sponsored && <span class="pill sponsored-label">Sponsored Content</span>}
             <h3><a class="card-title" href={withBase(articlePath(a))}>{a.data.title}</a></h3>
             <div class="meta"><time datetime={a.data.publishedAt.toISOString()} data-relative-time={a.data.publishedAt.toISOString()}>{relativeTime(a.data.publishedAt)}</time></div>
           </div>

@@ -338,3 +338,85 @@ Legal and policy pages are drafts for owner review, not legal advice.
 ├── package.json
 └── site.config.json
 ```
+
+## Monetisation Phase 1 (static-safe foundation)
+
+Airways Record is a static Astro site on GitHub Pages with no backend, database,
+accounts or payments. Phase 1 therefore ships the monetisation surfaces that are
+safe on a static site, all switched off until real accounts exist. Readers see
+no placeholder or fake advertisements.
+
+### Advertise With Us page
+
+`/advertise/` explains display advertising, sponsored content, future
+newsletter sponsorship and jobs, placements and formats. Enquiries use a
+prefilled email to the configured contact address because there is no form
+backend yet. No audience statistics are published until verified analytics
+exist; the media kit and rate card are "available on request".
+
+### Enabling Google AdSense
+
+1. Get AdSense approval for the site's domain (a custom domain is strongly
+   recommended) and create ad units in AdSense.
+2. In `src/data/ads.json`, set `adsenseClientId` to the publisher ID
+   (`ca-pub-...`).
+3. For each placement you want live (`homepage-top`,
+   `homepage-between-sections`, `article-below-headline`, `article-mid`,
+   `article-end`, `category-top`, `footer`, `mobile-sticky`), set
+   `enabled: true`, `provider: "adsense"` and `adsenseSlot` to that unit's
+   slot ID.
+4. Rebuild and deploy. A placement renders nothing while disabled or without
+   a slot ID. When live it is labelled "Advertisement" and loads only after
+   the reader accepts cookies in the consent banner.
+
+Direct-sold creatives: set `provider: "custom"` and put the creative markup in
+`html`. Only ever paste markup from a trusted advertiser or network; it is
+inserted into the page after consent, so treat it like code.
+
+### Sponsored articles
+
+Add to an article's frontmatter:
+
+```yaml
+sponsored: true
+sponsorName: "Example Airlines"
+sponsorLogo: "https://example.com/logo.png" # optional
+```
+
+The article page, story cards, homepage trending/popular cards and search
+results then show a visible "Sponsored Content" label, and the article carries
+a paid-partnership banner. Validation requires `sponsorName` when
+`sponsored: true`.
+
+### Affiliate products
+
+Add to an article's frontmatter:
+
+```yaml
+affiliateProducts:
+  - name: "Product name"
+    description: "Short honest description."
+    url: "https://retailer.example/product"
+    image: "https://example.com/product.jpg" # optional
+    price: "£49" # optional
+```
+
+A "Recommended" box renders only when products are present, with automatic
+affiliate disclosure and `rel="sponsored nofollow noopener"` links.
+
+### Analytics and consent
+
+Set `gaMeasurementId` in `site.config.json` to enable Google Analytics. The
+consent banner appears only when analytics or live ad placements are
+configured; non-essential scripts (Analytics, AdSense, custom creatives) load
+only after the reader accepts. The choice is stored in local storage.
+
+### Revenue data and Phase 2 backend
+
+`src/data/revenue.json` is an empty, backend-ready transaction ledger
+(`currency` plus a `transactions` array). It is not imported by any page and
+contains no figures. A secure revenue dashboard, memberships, Stripe payments,
+jobs board, advertiser portal, newsletter system and report/photo marketplaces
+all require a backend with authentication and a database (Phase 2 onwards) and
+must not be faked on the static site. Record only real transactions from
+verified payment/advertising/affiliate reports once that backend exists.
