@@ -1,10 +1,10 @@
 {
   "currency": "USD",
   "enabled": true,
-  "note": "Editable prices. Add Stripe Payment Links below when the Stripe account is ready. Never put Stripe secret keys in this file or anywhere in the repository. Payment Links are public URLs only.",
+  "note": "Editable prices. Stripe Payment Links are public URLs only. Never put Stripe secret keys in this file or anywhere in the repository.",
   "stripePaymentLinks": {
-    "premiumMonthly": "",
-    "premiumYearly": ""
+    "premiumMonthly": "https://buy.stripe.com/5kQ14meNR9Od6YJ9MO5Vu01",
+    "premiumYearly": "https://buy.stripe.com/00w00i8pt7G5aaV1gi5Vu02"
   },
   "tiers": [
     {

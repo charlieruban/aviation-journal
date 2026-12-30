@@ -717,6 +717,7 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
 .premium-tier-summary{margin:0;color:var(--muted);line-height:1.5}
 .premium-tier ul{margin:4px 0 14px;padding-left:18px;line-height:1.65;flex:1}
 .premium-tier .button{text-align:center;justify-content:center}
+.premium-cta-stack{display:grid;gap:10px}
 .premium-note{color:var(--muted);line-height:1.6;font-size:.94rem}
 .premium-paywall{background:var(--surface-solid);border:2px solid #0b5fff;border-radius:16px;padding:22px;margin:22px 0;color:var(--text);text-align:center}
 .premium-paywall-badge{display:inline-block;background:#0b5fff;color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:4px 12px;border-radius:999px;margin:0 0 10px}

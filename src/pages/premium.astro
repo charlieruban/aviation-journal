@@ -47,15 +47,23 @@ const checkoutLive = Object.values(PREMIUM.stripePaymentLinks).some(Boolean);
             <p class="premium-price">{tier.priceLabel}{tier.priceNote && <span> {tier.priceNote}</span>}</p>
             <p class="premium-tier-summary">{tier.summary}</p>
             <ul>{tier.benefits.map((benefit) => <li>{benefit}</li>)}</ul>
-            <a class:list={['button', { primary: 'featured' in tier && tier.featured }]} href={finalHref} {...(external ? { rel: 'noopener' } : {})}>{tier.ctaLabel}</a>
+            {tier.id === 'premium' && PREMIUM.stripePaymentLinks.premiumMonthly && PREMIUM.stripePaymentLinks.premiumYearly ? (
+              <div class="premium-cta-stack">
+                <a class="button primary" href={PREMIUM.stripePaymentLinks.premiumMonthly} rel="noopener">Join Premium monthly, $1.99/month</a>
+                <a class="button" href={PREMIUM.stripePaymentLinks.premiumYearly} rel="noopener">Join Premium yearly, $19.99/year</a>
+              </div>
+            ) : (
+              <a class:list={['button', { primary: 'featured' in tier && tier.featured }]} href={finalHref} {...(external ? { rel: 'noopener' } : {})}>{tier.ctaLabel}</a>
+            )}
           </article>
         );
       })}
     </div>
-    {!checkoutLive && (
+    {checkoutLive ? (
+      <p class="premium-note">Secure checkout is handled by Stripe. Airways Record never sees or stores your card details. You can cancel anytime and keep access until the end of your paid period. See our <a href={withBase('/terms/')}>Terms</a> and <a href={withBase('/privacy/')}>Privacy</a> pages.</p>
+    ) : (
       <p class="premium-note">Premium membership is opening soon. Join the list by email today and we will contact you first when secure checkout opens. No payment is taken on this page.</p>
     )}
-    <p class="premium-note">Payments, when live, are handled securely by Stripe. Airways Record never sees or stores your card details. See our <a href={withBase('/terms/')}>Terms</a> and <a href={withBase('/privacy/')}>Privacy</a> pages.</p>
   </section>
 
   <section aria-labelledby="premium-stories-heading">
