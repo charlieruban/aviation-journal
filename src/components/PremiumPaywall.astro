@@ -1,13 +1,73 @@
 ---
 import { withBase } from '../lib/site';
-interface Props { access: string }
-const { access } = Astro.props;
+interface Props { access: string; slug: string }
+const { access, slug } = Astro.props;
 const label = access === 'corporate' ? 'Corporate' : 'Premium';
+const kitUrl = 'https://airways-record.kit.com/9d93fa8e69';
 ---
-<aside class="premium-paywall" aria-labelledby="premium-paywall-heading">
+<aside class="premium-paywall" aria-labelledby="premium-paywall-heading" data-premium-paywall data-article-slug={slug}>
   <p class="premium-paywall-badge">{label}</p>
   <h2 id="premium-paywall-heading">This story is for {label} members</h2>
   <p>Continue reading this Premium Aviation Report and every exclusive investigation, analysis and fleet intelligence story for $1.99/month or $19.99/year.</p>
-  <p><a class="button primary" href={withBase('/premium/')}>Unlock with Premium, $1.99/month</a></p>
+  <p><a class="button primary" href={withBase('/premium/')}>Join Premium, $1.99/month</a></p>
+  <div class="premium-sample" data-sample-box>
+    <p class="premium-sample-heading">One free Premium article when you join the weekly briefing.</p>
+    <p>Sign up to the free Airways Record weekly newsletter and read this article in full, free.</p>
+    <p><a class="button" href={kitUrl} target="_blank" rel="noopener" data-sample-signup>Read this article free</a></p>
+    <p><button class="button primary" type="button" data-sample-unlock hidden>I have signed up, unlock article</button></p>
+    <p class="premium-paywall-note" data-sample-message aria-live="polite"></p>
+  </div>
   <p class="premium-paywall-note">Already a member? Member sign-in opens with our secure accounts launch. <a href={withBase('/contact/')}>Contact us</a> if you need help.</p>
 </aside>
+<script is:inline>
+  (function () {
+    var paywall = document.querySelector('[data-premium-paywall]');
+    if (!paywall) return;
+    var slug = paywall.getAttribute('data-article-slug');
+    var PENDING = 'airways-record-newsletter-sample-pending';
+    var UNLOCKED = 'airways-record-newsletter-sample-unlocked';
+    var signup = paywall.querySelector('[data-sample-signup]');
+    var unlockButton = paywall.querySelector('[data-sample-unlock]');
+    var message = paywall.querySelector('[data-sample-message]');
+    function get(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+    function set(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+    function remove(key) { try { localStorage.removeItem(key); } catch (e) {} }
+    function reveal() {
+      var template = document.getElementById('premium-full-body');
+      var gate = document.getElementById('premium-gate');
+      if (!template || !gate) return;
+      gate.replaceWith(template.content.cloneNode(true));
+    }
+    function showUsed() {
+      if (signup) signup.hidden = true;
+      if (unlockButton) unlockButton.hidden = true;
+      if (message) message.textContent = 'Your one free Premium article has already been used. Join Premium to read this story and every Premium report.';
+    }
+    function unlock() {
+      var unlocked = get(UNLOCKED);
+      if (unlocked && unlocked !== slug) { showUsed(); return; }
+      set(UNLOCKED, slug);
+      remove(PENDING);
+      reveal();
+    }
+    var unlocked = get(UNLOCKED);
+    var params = new URLSearchParams(window.location.search);
+    if (unlocked === slug) { reveal(); return; }
+    if (params.get('sample') === '1') {
+      if (unlocked && unlocked !== slug) { showUsed(); return; }
+      unlock();
+      return;
+    }
+    if (unlocked && unlocked !== slug) { showUsed(); return; }
+    if (get(PENDING) === slug && unlockButton) {
+      unlockButton.hidden = false;
+      if (message) message.textContent = 'After signing up to the weekly briefing, tap below to unlock this article.';
+    }
+    if (signup) signup.addEventListener('click', function () {
+      set(PENDING, slug);
+      if (unlockButton) unlockButton.hidden = false;
+      if (message) message.textContent = 'Finish signing up in the new tab, then come back here and tap “I have signed up, unlock article”.';
+    });
+    if (unlockButton) unlockButton.addEventListener('click', unlock);
+  })();
+</script>

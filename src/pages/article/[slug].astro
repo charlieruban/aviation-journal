@@ -105,10 +105,17 @@ const teaserParagraphs = linkedParagraphs.slice(0, 2);
 
     {isPaid ? (
       <>
-        <div class="article-body premium-teaser">
-          {teaserParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
+        <div id="premium-gate">
+          <div class="article-body premium-teaser">
+            {teaserParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
+          </div>
+          <PremiumPaywall access={d.access} slug={d.slug} />
         </div>
-        <PremiumPaywall access={d.access} />
+        <template id="premium-full-body">
+          <div class="article-body review-body premium-full-body">
+            <Content />
+          </div>
+        </template>
       </>
     ) : isReview ? (
       <>

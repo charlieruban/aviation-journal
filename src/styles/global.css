@@ -855,3 +855,6 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
 .review-body td,.article-body td{padding:11px 14px;border:1px solid var(--border);vertical-align:top;color:var(--text)}
 .review-body tbody tr:nth-child(even),.article-body tbody tr:nth-child(even){background:var(--surface-soft,#f6f8fb)}
 .premium-teaser p{margin:0 0 1em}
+.premium-sample{border-top:1px solid var(--border);margin-top:18px;padding-top:18px}
+.premium-sample-heading{font-weight:800;font-size:1.05rem;margin:0 0 6px}
+.premium-sample .button{min-width:min(320px,100%)}
