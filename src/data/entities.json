@@ -2810,5 +2810,31 @@
       "Mesfin Tasew has been group chief executive since March 2022, having joined the airline in 1984 and held senior roles in operations and maintenance. He leads a workforce of more than 20,000 people, according to the group fact sheet for 2025 and 2026, which also listed 147 aircraft and 150 destinations. The fleet includes Airbus A350-900 and A350-1000 aircraft, Boeing 787-8 and 787-9 aircraft, Boeing 777 passenger and freighter aircraft, Boeing 737 MAX 8 aircraft and De Havilland Canada Dash 8-400 aircraft for regional and domestic flying.",
       "Ethiopian Airlines joined Star Alliance in 2011, giving passengers connections and frequent flyer benefits with partner airlines around the world. Its ShebaMiles programme rewards regular travellers, while Cloud Nine is the name of its business class cabin on many long-haul routes. The airline is wholly owned by the Ethiopian government and has remained profitable through periods that forced many rivals to cut back, helped by cargo revenue and steady demand for travel within Africa. For passengers, its size means frequent flights, a wide choice of African destinations and many one-stop journeys between continents through Addis Ababa."
     ]
+  },
+  {
+    "name": "Eurowings",
+    "slug": "eurowings",
+    "type": "airline",
+    "aliases": [
+      "Eurowings"
+    ],
+    "founded": "Formed from a merger of Nurnberger Flugdienst and Reise- und Industrieflug; operations began 1 January 1994",
+    "headquarters": "Dusseldorf, North Rhine-Westphalia, Germany",
+    "ceo": "Max Kownatzki (chief executive since 1 February 2026)",
+    "employees": "About 5,500",
+    "fleet": "Airbus A319, A320, A320neo, A321 and A321neo aircraft, with 40 Boeing 737 MAX 8 aircraft assigned for delivery between 2027 and 2032",
+    "locations": "Bases including Dusseldorf, Cologne and Bonn, Hamburg, Stuttgart, Berlin, Hanover, Nuremberg, Salzburg, Prague and Palma de Mallorca",
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/Eurowings",
+      "https://www.breakingtravelnews.com/news/article/more-routes-more-destinations-more-choice-eurowings-summer-2027-schedule-at/"
+    ],
+    "paragraphs": [
+      "Eurowings is a German low-cost airline owned by the Lufthansa Group and based in Dusseldorf. Its roots go back to two regional airlines, Nurnberger Flugdienst from Nuremberg and Reise- und Industrieflug from Dortmund, which merged to form Eurowings in the early 1990s. Scheduled operations began on 1 January 1994, at first with regional aircraft on domestic and nearby European routes. The airline later became closely tied to Lufthansa, which took a minority stake in 2001, gained control in 2005 and took full ownership in 2011.",
+      "For many years Eurowings flew regional services for Lufthansa, linking smaller German cities with the group's hubs. That role changed in the middle of the last decade, when Lufthansa decided to build a point-to-point value airline for Europe. The first Airbus A320 entered Eurowings service in February 2015, and the routes and sales of Germanwings were folded into the Eurowings brand by the end of that year. The head office had already moved from Dortmund to Dusseldorf in 2010, reflecting the growing importance of the Rhine-Ruhr market.",
+      "Today the airline operates mainly from bases in Germany and Austria, including Dusseldorf, Cologne and Bonn, Hamburg, Stuttgart, Berlin, Hanover, Nuremberg and Salzburg, with further bases elsewhere in Europe such as Prague and Palma de Mallorca. Its network is built around direct flights rather than connections through a single hub, serving city and holiday destinations across Europe and to some places beyond, including parts of North Africa and the Middle East. Summer schedules have recently covered about 150 destinations, and the summer 2027 programme was announced with 455 routes to 160 destinations in 42 countries.",
+      "The fleet is made up of Airbus A320 family aircraft, including A319, A320, A320neo, A321 and A321neo models, seating roughly 144 to 232 passengers depending on type. A major change is coming: in January 2025 the Lufthansa Group assigned 40 Boeing 737 MAX 8 aircraft to Eurowings, with deliveries planned between 2027 and 2032. Those aircraft are expected to replace the oldest A319 and A320 aircraft and will be the first Boeing type in the modern Eurowings fleet. Some flying is carried out by Eurowings Europe, a subsidiary registered in Malta.",
+      "Leadership changed at the start of 2026, when Max Kownatzki became chief executive on 1 February, succeeding Jens Bischof. Kownatzki had previously run SunExpress, the leisure airline owned jointly by Lufthansa and Turkish Airlines. Eurowings employs around five and a half thousand people across its bases and offices. Passengers can buy basic fares with paid extras, or bundled options with baggage and seat selection, and the airline also offers a premium seat product on some routes aimed at business travellers who want more space.",
+      "Eurowings sits between the Lufthansa Group's hub airlines and independent low-cost rivals such as Ryanair and easyJet. It competes on price for leisure trips while keeping links to group services such as Miles and More earning on many fares. Its growth has made it Germany's largest leisure airline by its own description, but it faces the same pressures as other European carriers: high airport charges in Germany, aircraft delivery delays, fuel costs and strong competition on holiday routes to Spain, Portugal, Greece and Italy."
+    ]
   }
 ]
