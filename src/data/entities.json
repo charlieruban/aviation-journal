@@ -3182,5 +3182,31 @@
    "https://www.aeroroutes.com/eng/261230-8bns27mel",
    "https://transnusa.co.id/en/news/transnusa-celebrates-historic-milestone-with-launch-off-maiden-melbourne-bali-flight"
   ]
+ },
+ {
+  "name": "Gulf Air",
+  "slug": "gulf-air",
+  "type": "airline",
+  "aliases": [
+   "Gulf Air"
+  ],
+  "founded": "1950 as Gulf Aviation; became Gulf Air in 1974",
+  "headquarters": "Muharraq, Bahrain",
+  "ceo": "Martin Gauss, group chief executive",
+  "employees": "1,001 to 5,000",
+  "fleet": "Airbus A320, A321, A320neo and A321neo aircraft and Boeing 787-9 aircraft",
+  "locations": "Bahrain International Airport hub",
+  "paragraphs": [
+   "Gulf Air is the national airline of Bahrain and one of the oldest commercial carriers in the Middle East. Its roots go back to the Gulf Aviation Company, registered on 24 March 1950 by British pilot Freddie Bosworth, which began with small services from Bahrain to nearby Gulf cities including Doha and Dhahran. British Overseas Airways Corporation later became the majority shareholder, and the early network grew around oil industry travel and regional trade. That modest air taxi beginning still shapes the airline today, because Bahrain remains its single hub and the Gulf region remains the centre of its route map.",
+   "In 1973 the governments of Bahrain, Qatar, Abu Dhabi and Oman agreed to buy the British holding, and on 1 January 1974 the business became Gulf Air, owned equally by the four states. For the next three decades it acted as a shared flag carrier, building services across the Middle East, Asia and Europe with aircraft including Lockheed TriStars, Boeing 737s and Boeing 767s. The arrangement slowly unravelled as each partner built its own airline. Qatar, Abu Dhabi and Oman withdrew between 2002 and 2007, leaving Bahrain as sole owner and Gulf Air as a purely Bahraini national carrier.",
+   "The airline is headquartered in Muharraq and operates from Bahrain International Airport, the country's only international airport. From there it flies to destinations across the Middle East, Europe, Africa and Asia, with frequent regional services such as Dubai and Riyadh sitting alongside longer routes to cities including London, Paris, Frankfurt and Bangkok. Because Bahrain is a small home market, connecting passengers matter greatly, and schedules are built so travellers can change aircraft at the hub between Europe, the Gulf and South Asia. Gulf Air belongs to no global alliance, so partnerships and interline deals help extend its reach.",
+   "Gulf Air now sits inside Gulf Air Group, alongside Bahrain Airport Company, which runs the hub airport, and Gulf Aviation Academy, which trains pilots, cabin crew and engineers. Martin Gauss, formerly chief executive of airBaltic, became group chief executive in November 2025, succeeding Jeffrey Goh. The group structure is meant to align the airline, the airport and training behind a single national aviation strategy for Bahrain. With around 1,001 to 5,000 employees reported for the airline, it is far smaller than Emirates, Qatar Airways or Etihad, and it presents itself as a more personal, premium connector rather than a mass hub carrier.",
+   "Its fleet is deliberately simple, built around Airbus single aisle aircraft for regional and medium length flying and Boeing 787-9 aircraft for long haul routes. In December 2026 the fleet included Airbus A320 and A321 aircraft, newer Airbus A320neo and Airbus A321neo aircraft, and ten Boeing 787-9 aircraft, with the A321neo total reaching 17 after a further delivery that month. A large Boeing 787-9 order agreed in 2025, taking commitments for the type to 17 aircraft, is intended to support long haul growth over the next decade, while more Airbus deliveries were expected during 2027.",
+   "The cabins use two classes, Economy Class and Falcon Gold Business Class, with the newest A321neo aircraft carrying 192 passengers, 12 in Business Class and 180 in Economy Class. Gulf Air retired its last Airbus A330 in January 2020, leaving the 787-9 as its only wide body type and giving long haul passengers a more consistent product. Competition from much larger neighbouring hubs remains its central challenge, along with the limits of a small local market. Its answer has been steady fleet renewal, careful route growth and a focus on service quality from a compact, easy to use Bahrain hub."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gulf_Air",
+   "https://airwaybuzz.com/gulf-air-adds-new-airbus-a321neo-to-its-fleet/"
+  ]
  }
 ]
