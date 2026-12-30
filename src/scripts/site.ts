@@ -1,4 +1,11 @@
 const savedKey = 'aviation-journal-saved-v1';
+let toastTimer: number | undefined;
+function showToast(message: string) {
+  let toast = document.querySelector<HTMLElement>('[data-toast]');
+  if (!toast) { toast = document.createElement('div'); toast.dataset.toast=''; toast.setAttribute('role','status'); toast.setAttribute('aria-live','polite'); document.body.append(toast); }
+  toast.textContent = message; toast.classList.add('show');
+  window.clearTimeout(toastTimer); toastTimer = window.setTimeout(()=>toast?.classList.remove('show'), 2600);
+}
 
 function relative(date: Date): string {
   const seconds = Math.round((date.getTime() - Date.now()) / 1000);
@@ -67,7 +74,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-save-story]').forEach((butto
       publishedAt: button.dataset.publishedAt || '',
       sourceName: button.dataset.sourceName || ''
     }, ...items]);
-    syncSaveButtons();
+    syncSaveButtons(); showToast(exists ? 'Removed from saved stories' : 'Saved. Find it under Saved.');
     document.dispatchEvent(new CustomEvent('aviation-journal:saved-changed'));
   });
 });
@@ -81,17 +88,17 @@ document.querySelectorAll<HTMLButtonElement>('[data-share-story]').forEach((butt
     try {
       if (navigator.share) {
         await navigator.share({ title, url });
-        if (status) status.textContent = 'Share sheet opened.';
+        if (status) status.textContent = 'Share sheet opened.'; showToast('Share sheet opened');
       } else {
         await navigator.clipboard.writeText(url);
-        if (status) status.textContent = 'Link copied.';
+        if (status) status.textContent = 'Link copied.'; showToast('Link copied'); button.textContent='Copied'; window.setTimeout(()=>{button.textContent='Share';},2000);
       }
     } catch {
       try {
         await navigator.clipboard.writeText(url);
-        if (status) status.textContent = 'Link copied.';
+        if (status) status.textContent = 'Link copied.'; showToast('Link copied'); button.textContent='Copied'; window.setTimeout(()=>{button.textContent='Share';},2000);
       } catch {
-        if (status) status.textContent = `Copy this link: ${url}`;
+        if (status) status.textContent = `Copy this link: ${url}`; showToast('Could not copy. Copy the link shown below.');
       }
     }
   });
