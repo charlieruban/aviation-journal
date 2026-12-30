@@ -5,12 +5,17 @@ import { ENTITIES, entityPath } from '../lib/entities';
 import { withBase } from '../lib/site';
 import fleetData from '../data/fleet.json';
 
-const airlines = ENTITIES.filter((e) => e.type === 'airline')
-  .slice()
-  .sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 
 type FleetRecord = { name: string; slug: string; sourceUrl: string; lastUpdated: string | null; totalCurrent: number | null; inService: number | null; parked: number | null; future: number | null; averageAge: number | null; breakdown: { type: string; count: number }[]; verified: boolean };
-const fleetBySlug = new Map((fleetData as FleetRecord[]).map((f) => [f.slug, f]));
+const entityAirlines = ENTITIES.filter((e) => e.type === 'airline');
+const entityBySlug = new Map(entityAirlines.map((e) => [e.slug, e]));
+const fleetRecords = (fleetData as FleetRecord[]).slice();
+const fleetSlugs = new Set(fleetRecords.map((f) => f.slug));
+// Union: every fleet record, plus any profile airline not yet in fleet data.
+const cards = [
+  ...fleetRecords.map((fleet) => ({ name: fleet.name, slug: fleet.slug, fleet, entity: entityBySlug.get(fleet.slug) })),
+  ...entityAirlines.filter((e) => !fleetSlugs.has(e.slug)).map((entity) => ({ name: entity.name, slug: entity.slug, fleet: undefined as FleetRecord | undefined, entity }))
+].sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').replace(/\bjet\b/gi, 'aircraft');
 const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
 ---
@@ -26,15 +31,14 @@ const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00
       <label for="fleet-search">Search airlines</label>
       <input id="fleet-search" type="search" name="q" placeholder="Try British Airways, Emirates, Ryanair or Qantas" autocomplete="off" data-fleet-input />
     </form>
-    <p role="status" aria-live="polite" data-fleet-status>{airlines.length} airlines</p>
+    <p role="status" aria-live="polite" data-fleet-status>{cards.length} airlines</p>
   </section>
   <div class="feed" data-fleet-list>
-    {airlines.map((airline) => {
-      const fleet = fleetBySlug.get(airline.slug);
+    {cards.map(({ name, fleet, entity }) => {
       const verified = fleet?.verified && fleet.totalCurrent !== null;
       return (
-      <article class="card" data-fleet-card data-name={airline.name.toLowerCase()} data-search={`${airline.name} ${airline.headquarters} ${airline.fleet} ${(fleet?.breakdown || []).map((b) => b.type).join(' ')}`.toLowerCase()}>
-        <h2><a class="card-title" href={withBase(entityPath(airline))}>{airline.name}</a></h2>
+      <article class="card" data-fleet-card data-name={name.toLowerCase()} data-search={`${name} ${entity?.headquarters || ''} ${entity?.fleet || ''} ${(fleet?.breakdown || []).map((b) => b.type).join(' ')}`.toLowerCase()}>
+        <h2>{entity ? <a class="card-title" href={withBase(entityPath(entity))}>{name}</a> : <span class="card-title">{name}</span>}</h2>
         {verified ? (
           <>
             <p class="fleet-total"><strong>{fleet.totalCurrent}</strong> aircraft in the current fleet</p>
@@ -50,13 +54,17 @@ const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00
               </ul>
             )}
           </>
+        ) : entity?.fleet ? (
+          <p class="standfirst">{cleanFleet(entity.fleet)}.</p>
         ) : (
-          <p class="standfirst">{cleanFleet(airline.fleet || '')}.</p>
+          <p class="standfirst">Fleet details are being added.</p>
         )}
-        <div class="meta">Headquarters: {airline.headquarters}</div>
-        <div class="card-actions">
-          <a class="button" href={withBase(entityPath(airline))}>Airline profile</a>
-        </div>
+        {entity?.headquarters && <div class="meta">Headquarters: {entity.headquarters}</div>}
+        {entity && (
+          <div class="card-actions">
+            <a class="button" href={withBase(entityPath(entity))}>Airline profile</a>
+          </div>
+        )}
         {fleet && <p class="fleet-source">Source: <a href={fleet.sourceUrl} target="_blank" rel="noopener noreferrer">Planespotters.net</a>{formatDate(fleet.lastUpdated) ? ` · Updated ${formatDate(fleet.lastUpdated)}` : ''}</p>}
       </article>
       );

@@ -1,5 +1,18 @@
 [
  {
+  "name": "Aegean Airlines",
+  "slug": "aegean-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Aegean-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Aer Lingus",
   "slug": "aer-lingus",
   "sourceUrl": "https://www.planespotters.net/airline/Aer-Lingus",
@@ -64,6 +77,19 @@
   "verified": true
  },
  {
+  "name": "Aeromexico",
+  "slug": "aeromexico",
+  "sourceUrl": "https://www.planespotters.net/airline/Aeromexico",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Air Algérie",
   "slug": "air-algerie",
   "sourceUrl": "https://www.planespotters.net/airline/Air-Algerie",
@@ -88,6 +114,32 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Air Arabia",
+  "slug": "air-arabia",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Arabia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Air Austral",
+  "slug": "air-austral",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Austral",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Air Canada",
@@ -134,6 +186,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Air Europa",
+  "slug": "air-europa",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Europa",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Air France",
@@ -224,6 +289,19 @@
   "verified": true
  },
  {
+  "name": "Air Mauritius",
+  "slug": "air-mauritius",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Mauritius",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Air New Zealand",
   "slug": "air-new-zealand",
   "sourceUrl": "https://www.planespotters.net/airline/Air-New-Zealand",
@@ -260,6 +338,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Air Peace",
+  "slug": "air-peace",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Peace",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Air Serbia",
@@ -312,6 +403,45 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Air Transat",
+  "slug": "air-transat",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Transat",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "AirAsia",
+  "slug": "airasia",
+  "sourceUrl": "https://www.planespotters.net/airline/AirAsia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "AirAsia X",
+  "slug": "airasia-x",
+  "sourceUrl": "https://www.planespotters.net/airline/AirAsia-X",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Aircalin",
@@ -448,6 +578,84 @@
   "verified": true
  },
  {
+  "name": "ANA All Nippon Airways",
+  "slug": "ana-all-nippon-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/ANA-All-Nippon-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Asiana Airlines",
+  "slug": "asiana-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Asiana-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Austrian Airlines",
+  "slug": "austrian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Austrian-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Avelo Airlines",
+  "slug": "avelo-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Avelo-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Avianca",
+  "slug": "avianca",
+  "sourceUrl": "https://www.planespotters.net/airline/Avianca",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Azul",
+  "slug": "azul",
+  "sourceUrl": "https://www.planespotters.net/airline/Azul",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Breeze Airways",
   "slug": "breeze-airways",
   "sourceUrl": "https://www.planespotters.net/airline/Breeze-Airways",
@@ -512,6 +720,19 @@
   "verified": true
  },
  {
+  "name": "Brussels Airlines",
+  "slug": "brussels-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Brussels-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Cathay Pacific",
   "slug": "cathay-pacific",
   "sourceUrl": "https://www.planespotters.net/airline/Cathay-Pacific",
@@ -556,6 +777,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Cebu Pacific",
+  "slug": "cebu-pacific",
+  "sourceUrl": "https://www.planespotters.net/airline/Cebu-Pacific",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "China Eastern Airlines",
@@ -664,6 +898,32 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Copa Airlines",
+  "slug": "copa-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Copa-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Corendon Airlines",
+  "slug": "corendon-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Corendon-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Delta Air Lines",
@@ -840,6 +1100,19 @@
   "verified": true
  },
  {
+  "name": "El Al",
+  "slug": "el-al",
+  "sourceUrl": "https://www.planespotters.net/airline/El-Al",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Emirates",
   "slug": "emirates",
   "sourceUrl": "https://www.planespotters.net/airline/Emirates",
@@ -890,6 +1163,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Ethiopian Airlines",
+  "slug": "ethiopian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Ethiopian-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Etihad Airways",
@@ -962,6 +1248,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Fiji Airways",
+  "slug": "fiji-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Fiji-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Finnair",
@@ -1064,6 +1363,58 @@
   "verified": true
  },
  {
+  "name": "Garuda Indonesia",
+  "slug": "garuda-indonesia",
+  "sourceUrl": "https://www.planespotters.net/airline/Garuda-Indonesia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "GOL Linhas Aereas",
+  "slug": "gol-linhas-aereas",
+  "sourceUrl": "https://www.planespotters.net/airline/GOL-Linhas-Aereas",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Gulf Air",
+  "slug": "gulf-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Gulf-Air",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Hainan Airlines",
+  "slug": "hainan-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Hainan-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Hawaiian Airlines",
   "slug": "hawaiian-airlines",
   "sourceUrl": "https://www.planespotters.net/airline/Hawaiian-Airlines",
@@ -1094,6 +1445,32 @@
   "verified": true
  },
  {
+  "name": "Iberia",
+  "slug": "iberia",
+  "sourceUrl": "https://www.planespotters.net/airline/Iberia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Icelandair",
+  "slug": "icelandair",
+  "sourceUrl": "https://www.planespotters.net/airline/Icelandair",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "IndiGo",
   "slug": "indigo",
   "sourceUrl": "https://www.planespotters.net/airline/IndiGo",
@@ -1118,6 +1495,71 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Japan Airlines",
+  "slug": "japan-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Japan-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Jazeera Airways",
+  "slug": "jazeera-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Jazeera-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Jeju Air",
+  "slug": "jeju-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Jeju-Air",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Jet2",
+  "slug": "jet2",
+  "sourceUrl": "https://www.planespotters.net/airline/Jet2",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "JetBlue",
+  "slug": "jetblue",
+  "sourceUrl": "https://www.planespotters.net/airline/JetBlue",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Kenya Airways",
@@ -1250,6 +1692,32 @@
   "verified": true
  },
  {
+  "name": "Kuwait Airways",
+  "slug": "kuwait-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Kuwait-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "LATAM Airlines",
+  "slug": "latam-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/LATAM-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Loganair",
   "slug": "loganair",
   "sourceUrl": "https://www.planespotters.net/airline/Loganair",
@@ -1364,6 +1832,71 @@
   "verified": true
  },
  {
+  "name": "Malaysia Airlines",
+  "slug": "malaysia-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Malaysia-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Mesa Airlines",
+  "slug": "mesa-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Mesa-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Middle East Airlines",
+  "slug": "middle-east-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Middle-East-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Norwegian",
+  "slug": "norwegian",
+  "sourceUrl": "https://www.planespotters.net/airline/Norwegian",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Oman Air",
+  "slug": "oman-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Oman-Air",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Pakistan International Airlines",
   "slug": "pakistan-international-airlines",
   "sourceUrl": "https://www.planespotters.net/airline/Pakistan-International-Airlines",
@@ -1388,6 +1921,32 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Pegasus Airlines",
+  "slug": "pegasus-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Pegasus-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Philippine Airlines",
+  "slug": "philippine-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Philippine-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Polaris Airlines",
@@ -1535,6 +2094,19 @@
   "verified": true
  },
  {
+  "name": "Republic Airways",
+  "slug": "republic-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Republic-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Riyadh Air",
   "slug": "riyadh-air",
   "sourceUrl": "https://www.planespotters.net/airline/Riyadh-Air",
@@ -1555,6 +2127,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Royal Air Maroc",
+  "slug": "royal-air-maroc",
+  "sourceUrl": "https://www.planespotters.net/airline/Royal-Air-Maroc",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Royal Jordanian",
@@ -1591,6 +2176,19 @@
   "verified": true
  },
  {
+  "name": "RwandAir",
+  "slug": "rwandair",
+  "sourceUrl": "https://www.planespotters.net/airline/RwandAir",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Ryanair",
   "slug": "ryanair",
   "sourceUrl": "https://www.planespotters.net/airline/Ryanair",
@@ -1611,6 +2209,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "SAS Scandinavian Airlines",
+  "slug": "sas-scandinavian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/SAS-Scandinavian-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Saudia",
@@ -1677,6 +2288,32 @@
   "verified": true
  },
  {
+  "name": "Shenzhen Airlines",
+  "slug": "shenzhen-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Shenzhen-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Sichuan Airlines",
+  "slug": "sichuan-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Sichuan-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Singapore Airlines",
   "slug": "singapore-airlines",
   "sourceUrl": "https://www.planespotters.net/airline/Singapore-Airlines",
@@ -1715,6 +2352,19 @@
   "verified": true
  },
  {
+  "name": "SkyWest Airlines",
+  "slug": "skywest-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/SkyWest-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Smartwings",
   "slug": "smartwings",
   "sourceUrl": "https://www.planespotters.net/airline/Smartwings",
@@ -1737,6 +2387,19 @@
   "verified": true
  },
  {
+  "name": "South African Airways",
+  "slug": "south-african-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/South-African-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Southwest Airlines",
   "slug": "southwest-airlines",
   "sourceUrl": "https://www.planespotters.net/airline/Southwest-Airlines",
@@ -1753,6 +2416,58 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Spirit Airlines",
+  "slug": "spirit-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Spirit-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Spring Airlines",
+  "slug": "spring-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Spring-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Sun Country Airlines",
+  "slug": "sun-country-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Sun-Country-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "SunExpress",
+  "slug": "sunexpress",
+  "sourceUrl": "https://www.planespotters.net/airline/SunExpress",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "SWISS",
@@ -1829,6 +2544,58 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Thai Airways",
+  "slug": "thai-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Thai-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Transavia",
+  "slug": "transavia",
+  "sourceUrl": "https://www.planespotters.net/airline/Transavia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "TUI Airways",
+  "slug": "tui-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/TUI-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Tunisair",
+  "slug": "tunisair",
+  "sourceUrl": "https://www.planespotters.net/airline/Tunisair",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Turkish Airlines",
@@ -1967,6 +2734,19 @@
   "verified": true
  },
  {
+  "name": "Vietnam Airlines",
+  "slug": "vietnam-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Vietnam-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "Virgin Atlantic",
   "slug": "virgin-atlantic",
   "sourceUrl": "https://www.planespotters.net/airline/Virgin-Atlantic",
@@ -2015,6 +2795,32 @@
   "verified": true
  },
  {
+  "name": "Volaris",
+  "slug": "volaris",
+  "sourceUrl": "https://www.planespotters.net/airline/Volaris",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
+  "name": "Vueling",
+  "slug": "vueling",
+  "sourceUrl": "https://www.planespotters.net/airline/Vueling",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
+ },
+ {
   "name": "WestJet",
   "slug": "westjet",
   "sourceUrl": "https://www.planespotters.net/airline/WestJet",
@@ -2039,6 +2845,19 @@
    }
   ],
   "verified": true
+ },
+ {
+  "name": "Wizz Air",
+  "slug": "wizz-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Wizz-Air",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false
  },
  {
   "name": "Xiamen Airlines",
