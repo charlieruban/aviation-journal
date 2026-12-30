@@ -1,18 +1,54 @@
 ---
 import { ADS, getPlacement, placementIsLive } from '../lib/ads';
+import { withBase } from '../lib/site';
 interface Props { placement: string }
 const { placement } = Astro.props;
 const config = getPlacement(placement);
 const live = placementIsLive(placement);
-// Renders nothing at all while disabled or without a creative: no placeholders.
+const isSticky = placement === 'mobile-sticky';
+const creatives = config?.creatives || {};
+const fallback = creatives.mobile || creatives.tablet || creatives.desktop;
+// Direct advertisements carry no tracking and show immediately.
+// Network advertising (AdSense) stays hidden until consent activates it.
+const hiddenUntilConsent = config?.provider === 'adsense';
 ---
 {live && config && (
-  <aside class:list={['ad-slot', { 'ad-slot-sticky': placement === 'mobile-sticky' }]} data-ad-placement={placement} hidden aria-label="Advertisement">
+  <aside class:list={['ad-slot', { 'ad-slot-sticky': isSticky }]} data-ad-placement={placement} hidden={hiddenUntilConsent} aria-label="Advertisement">
     <span class="ad-label">Advertisement</span>
+    {isSticky && (
+      <button class="ad-close" type="button" data-ad-close aria-label="Close advertisement">&times;</button>
+    )}
     {config.provider === 'adsense' ? (
       <ins class="adsbygoogle" style="display:block" data-ad-client={ADS.adsenseClientId} data-ad-slot={config.adsenseSlot} data-ad-format={config.format || 'auto'} data-full-width-responsive="true"></ins>
+    ) : fallback && config.href ? (
+      <a class="ad-link" href={config.href} target="_blank" rel="sponsored nofollow noopener">
+        <picture>
+          {creatives.desktop && <source media="(min-width: 1024px)" srcset={withBase(creatives.desktop.src)} width={creatives.desktop.width} height={creatives.desktop.height} />}
+          {creatives.tablet && <source media="(min-width: 640px)" srcset={withBase(creatives.tablet.src)} width={creatives.tablet.width} height={creatives.tablet.height} />}
+          <img src={withBase(fallback.src)} alt={config.alt || 'Advertisement'} width={fallback.width} height={fallback.height} loading={placement === 'homepage-top' ? 'eager' : 'lazy'} decoding="async" />
+        </picture>
+      </a>
     ) : (
       <template data-ad-template set:html={config.html}></template>
     )}
   </aside>
+)}
+{live && isSticky && (
+  <script is:inline>
+    (function () {
+      var KEY = 'airways-record-sticky-ad-dismissed';
+      var slot = document.querySelector('[data-ad-placement="mobile-sticky"]');
+      if (!slot) return;
+      var dismissed = false;
+      try { dismissed = sessionStorage.getItem(KEY) === '1'; } catch (e) {}
+      if (dismissed) { slot.hidden = true; return; }
+      document.body.classList.add('has-sticky-ad');
+      var close = slot.querySelector('[data-ad-close]');
+      if (close) close.addEventListener('click', function () {
+        slot.hidden = true;
+        document.body.classList.remove('has-sticky-ad');
+        try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+      });
+    })();
+  </script>
 )}

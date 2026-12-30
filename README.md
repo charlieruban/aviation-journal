@@ -369,9 +369,13 @@ exist; the media kit and rate card are "available on request".
    a slot ID. When live it is labelled "Advertisement" and loads only after
    the reader accepts cookies in the consent banner.
 
-Direct-sold creatives: set `provider: "custom"` and put the creative markup in
-`html`. Only ever paste markup from a trusted advertiser or network; it is
-inserted into the page after consent, so treat it like code.
+Direct-sold creatives: set `provider: "custom"`, `href` to the advertiser
+landing page, `alt` text, and `creatives` with `desktop`, `tablet` and
+`mobile` image entries (`src`, `width`, `height`) in `src/data/ads.json`.
+The Sensoory campaign uses this format. Direct advertisements are served by
+Airways Record with no tracking cookies, are labelled "Advertisement", link
+with `rel="sponsored nofollow noopener"`, and show without cookie consent.
+Legacy trusted markup can still go in `html`; treat it like code.
 
 ### Sponsored articles
 
