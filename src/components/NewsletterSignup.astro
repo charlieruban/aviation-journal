@@ -5,17 +5,24 @@ interface Props { idSuffix: string; compact?: boolean }
 const { idSuffix, compact = false } = Astro.props;
 ---
 {NEWSLETTER.enabled && newsletterConnected && (
-  <section class:list={['newsletter-signup', { compact }]} aria-labelledby={`newsletter-heading-${idSuffix}`}>
-    <div class="newsletter-copy">
+  <section class:list={['split-signup', { compact }]} aria-labelledby={`newsletter-heading-${idSuffix}`}>
+    <div class="split-panel">
       <p class="eyebrow">Newsletter</p>
       <h2 id={`newsletter-heading-${idSuffix}`}>The Airways Record briefing</h2>
-      <p>Every week, the biggest airline stories summarised in one email. Airlines, airports, aircraft and fleet highlights in simple English, because every airline story matters.</p>
+      <p class="split-copy">Every week, the biggest airline stories summarised in one email. Airlines, airports, aircraft and fleet highlights in simple English, because every airline story matters.</p>
+      <a class="split-button" href={NEWSLETTER.landingPageUrl} target="_blank" rel="noopener">Subscribe free</a>
+      <p class="split-note">You will finish signup on our secure Kit page. Unsubscribe anytime. No spam ever. See our <a href={withBase('/privacy/')}>Privacy</a> page.</p>
     </div>
-    <div class="newsletter-form">
-      <a class="button primary" href={NEWSLETTER.landingPageUrl} target="_blank" rel="noopener">Subscribe free</a>
+    <div class="split-panel split-panel-premium">
+      <p class="eyebrow split-eyebrow-premium">
+        <svg class="split-crown" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 18.5h18l-1.2-9.1-4.8 3.8L12 5l-3 8.2-4.8-3.8L3 18.5Zm0 2h18v1.6H3v-1.6Z"/></svg>
+        Premium
+      </p>
+      <h2 id={`premium-heading-${idSuffix}`}>Airways Record Premium</h2>
+      <p class="split-copy">Exclusive analysis, premium reports and fleet intelligence for readers who want the full story behind the headlines.</p>
+      <p class="split-price">$1.99/month <span>or $19.99/year</span></p>
+      <a class="split-button" href={withBase('/premium/')}>Join Premium</a>
+      <p class="split-note">Secure checkout with Stripe. Cancel anytime.</p>
     </div>
-    <p class="newsletter-note">
-      You will finish signup on our secure Kit page. Unsubscribe anytime. No spam ever. See our <a href={withBase('/privacy/')}>Privacy</a> page.
-    </p>
   </section>
 )}
