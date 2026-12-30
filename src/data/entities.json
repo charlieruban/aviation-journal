@@ -2836,5 +2836,31 @@
       "Leadership changed at the start of 2026, when Max Kownatzki became chief executive on 1 February, succeeding Jens Bischof. Kownatzki had previously run SunExpress, the leisure airline owned jointly by Lufthansa and Turkish Airlines. Eurowings employs around five and a half thousand people across its bases and offices. Passengers can buy basic fares with paid extras, or bundled options with baggage and seat selection, and the airline also offers a premium seat product on some routes aimed at business travellers who want more space.",
       "Eurowings sits between the Lufthansa Group's hub airlines and independent low-cost rivals such as Ryanair and easyJet. It competes on price for leisure trips while keeping links to group services such as Miles and More earning on many fares. Its growth has made it Germany's largest leisure airline by its own description, but it faces the same pressures as other European carriers: high airport charges in Germany, aircraft delivery delays, fuel costs and strong competition on holiday routes to Spain, Portugal, Greece and Italy."
     ]
+  },
+  {
+    "name": "Austrian Airlines",
+    "slug": "austrian-airlines",
+    "type": "airline",
+    "aliases": [
+      "Austrian Airlines"
+    ],
+    "founded": "Formed on 30 September 1957 through the merger of Air Austria and Austrian Airways; first scheduled flight on 31 March 1958",
+    "headquarters": "Vienna International Airport, Schwechat, Austria",
+    "ceo": "Annette Mann (chief executive since March 2022)",
+    "employees": "About 6,054 at the end of 2025",
+    "fleet": "Airbus A320 family and Embraer 195 aircraft on European routes, with Boeing 787-9 Dreamliner and Boeing 777 aircraft on long-haul services",
+    "locations": "Hub at Vienna International Airport, serving more than 120 destinations in Europe, North America and Asia",
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/Austrian_Airlines",
+      "https://www.austrianairlines.ag/en/2026/12/15/servus-and-gday-austrian-airlines-to-launch-nonstop-flights-from-austria-to-australia-in-december-2027/"
+    ],
+    "paragraphs": [
+      "Austrian Airlines is the flag carrier of Austria and the largest airline based at Vienna International Airport, where it operates its only hub. The modern company was formed on 30 September 1957 through the merger of Air Austria and Austrian Airways, and its first scheduled flight linked Vienna with London on 31 March 1958. Red, white and red colours from the Austrian flag shape its livery, and the chevron on the tail has become a familiar sight at airports across Europe. Vienna sits between western and eastern Europe, giving the airline a natural connecting role.",
+      "The airline joined Star Alliance in 2000 and became part of Lufthansa Group in 2009 after a difficult period that included heavy losses and a state-backed sale. Ownership by Deutsche Lufthansa placed Austrian Airlines beside Lufthansa, SWISS, Brussels Airlines, Eurowings and Discover Airlines, with shared sales, loyalty and purchasing strength. The group structure also brings discipline: fleet orders, network choices and investment must compete with sister airlines for capital. Austrian Airlines keeps its own brand, crews and Vienna hub, while group membership supports long-haul flying that a small home market alone could not sustain.",
+      "Chief executive Annette Mann has led the airline since March 2022, overseeing recovery from the pandemic and a long-delayed renewal of the long-haul fleet. The company employed about 6,054 people at the end of 2025, most of them in Austria. Vienna Airport is both headquarters and operating base, with offices in Schwechat on the airport grounds. That single-hub model keeps the operation simple, although it also means strikes, weather or airspace closures around Vienna affect almost the whole network at once. Ground handling, catering and maintenance links at the hub support quick connections.",
+      "The fleet mixes Airbus A320 family aircraft and Embraer 195 regional aircraft on short and medium routes with Boeing widebody aircraft on long-haul services. Boeing 787-9 Dreamliner aircraft began arriving in 2024 to replace older Boeing 767 and Boeing 777 aircraft, bringing lower fuel use and a newer cabin. Airbus A320neo family aircraft are renewing the European fleet at the same time. Fleet simplification matters because Austrian Airlines is smaller than its group partners, and each extra aircraft type adds training, spare parts and maintenance cost across a modest operation.",
+      "From Vienna, the network reaches more than 120 destinations, with dense coverage of central, eastern and south-eastern Europe and long-haul flights to North America and Asia. Cities such as Bangkok, Chicago, Montreal, New York, Toronto and Washington feature in the long-haul programme, while European services feed those flights with connecting passengers. The airline sells itself on Austrian hospitality, food and music, but the commercial core is the hub: short flights from smaller European cities meeting long-haul departures in timed banks. Competition at Vienna from low-cost airlines keeps fares and costs under constant pressure.",
+      "Planned nonstop flights between Vienna and Perth from December 2027 would take Austrian Airlines into Australia for the first time and give Lufthansa Group its longest route. The seasonal service uses the Boeing 787-9, whose range makes a flight of about 15 hours eastbound and 16 hours westbound possible. Success would depend on premium demand, cargo and connecting traffic beyond Vienna, since three weekly flights offer limited choice. The route also tests whether Perth can support a European nonstop alongside established services through Asia and the Middle East."
+    ]
   }
 ]
