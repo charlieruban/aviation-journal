@@ -9,7 +9,6 @@ import { SITE, withBase } from '../lib/site';
 const articles = await getVisibleArticles();
 const premiumStories = articles.filter((a) => isPaidAccess(a.data.access)).slice(0, 9);
 const analysisStories = articles.filter((a) => a.data.category === 'Analysis' && !isPaidAccess(a.data.access)).slice(0, 6);
-const checkoutLive = Object.values(PREMIUM.stripePaymentLinks).some(Boolean);
 ---
 <BaseLayout title="Airways Record Premium" description="Airways Record Premium: exclusive investigations, analysis, premium reports and fleet intelligence. Every airline story matters." path="/premium/">
   <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: 'Premium' }]} />
@@ -59,11 +58,7 @@ const checkoutLive = Object.values(PREMIUM.stripePaymentLinks).some(Boolean);
         );
       })}
     </div>
-    {checkoutLive ? (
-      <p class="premium-note">Secure checkout is handled by Stripe. Airways Record never sees or stores your card details. You can cancel anytime and keep access until the end of your paid period. See our <a href={withBase('/terms/')}>Terms</a> and <a href={withBase('/privacy/')}>Privacy</a> pages.</p>
-    ) : (
-      <p class="premium-note">Premium membership is opening soon. Join the list by email today and we will contact you first when secure checkout opens. No payment is taken on this page.</p>
-    )}
+    <p class="premium-note">Secure checkout is handled by Stripe. Airways Record never sees or stores your card details. You can cancel anytime and keep access until the end of your paid period. See our <a href={withBase('/terms/')}>Terms</a> and <a href={withBase('/privacy/')}>Privacy</a> pages.</p>
   </section>
 
   <section aria-labelledby="premium-stories-heading">
