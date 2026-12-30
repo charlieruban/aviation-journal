@@ -555,3 +555,15 @@ h1,h2,h3,.brand,.card h2,.card h3,.article-shell h1{
 
 .fleet-note{color:var(--muted);font-size:.92rem;line-height:1.6;margin:22px 2px 0}
 .fleet-note a{color:var(--accent);font-weight:650}
+.fleet-total{font-size:1.02rem;margin:2px 0}
+.fleet-total strong{font-size:1.45rem}
+.fleet-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:4px 0}
+.fleet-stats div{background:var(--surface-soft,#f1f4f8);border:1px solid var(--border);border-radius:12px;padding:8px;text-align:center}
+.fleet-stats dt{font-size:.72rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.fleet-stats dd{margin:2px 0 0;font-weight:800;font-size:1.05rem}
+.fleet-breakdown{list-style:none;margin:4px 0;padding:0;display:grid;gap:0}
+.fleet-breakdown li{display:flex;justify-content:space-between;gap:12px;padding:7px 2px;border-bottom:1px solid var(--border);font-size:.94rem}
+.fleet-breakdown li:last-child{border-bottom:0}
+.fleet-source{color:var(--muted);font-size:.82rem;margin:6px 0 0}
+.fleet-source a{color:var(--accent);font-weight:650}
+@media (max-width:700px){.fleet-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}

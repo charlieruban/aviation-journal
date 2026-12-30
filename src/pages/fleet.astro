@@ -3,33 +3,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { ENTITIES, entityPath } from '../lib/entities';
 import { withBase } from '../lib/site';
+import fleetData from '../data/fleet.json';
 
 const airlines = ENTITIES.filter((e) => e.type === 'airline')
   .slice()
   .sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 
-// Planespotters.net airline pages use the airline name with hyphens.
-// A few names differ there, so they are mapped explicitly.
-const planespottersSlug: Record<string, string> = {
-  'Air Algérie': 'Air-Algerie',
-  'China Southern Airlines': 'China-Southern-Airlines',
-  'China Eastern Airlines': 'China-Eastern-Airlines',
-  'Delta Air Lines': 'Delta-Air-Lines',
-  'Pakistan International Airlines': 'Pakistan-International-Airlines',
-  'TAP Air Portugal': 'TAP-Air-Portugal',
-  'UNI Air': 'UNI-Air',
-  'VietJet Air': 'VietJet-Air'
-};
-const planespottersUrl = (name: string) =>
-  `https://www.planespotters.net/airline/${planespottersSlug[name] || name.replace(/\s+/g, '-')}`;
+type FleetRecord = { name: string; slug: string; sourceUrl: string; lastUpdated: string | null; totalCurrent: number | null; inService: number | null; parked: number | null; future: number | null; averageAge: number | null; breakdown: { type: string; count: number }[]; verified: boolean };
+const fleetBySlug = new Map((fleetData as FleetRecord[]).map((f) => [f.slug, f]));
 const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').replace(/\bjet\b/gi, 'aircraft');
+const formatDate = (value: string | null) => value ? new Date(`${value}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : null;
 ---
-<BaseLayout title="Airline fleets" description="Search airline fleet information, with a live fleet list for every airline from Planespotters.net." path="/fleet/">
+<BaseLayout title="Airline fleets" description="Search up-to-date airline fleet information: aircraft totals, types in service, parked aircraft and orders." path="/fleet/">
   <Breadcrumbs items={[{ label: 'Latest', path: '/' }, { label: 'Fleet' }]} />
   <section class="hero">
     <p class="eyebrow">Fleet</p>
     <h1>Airline fleets</h1>
-    <p class="lede">Search an airline to see its fleet. Each card links to that airline's live, up-to-date fleet list on Planespotters.net.</p>
+    <p class="lede">Search any airline, current or historic, to see its fleet, aircraft types and orders.</p>
   </section>
   <section class="country-tools" aria-label="Fleet search">
     <form class="search-form" data-fleet-form>
@@ -39,24 +29,46 @@ const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').re
     <p role="status" aria-live="polite" data-fleet-status>{airlines.length} airlines</p>
   </section>
   <div class="feed" data-fleet-list>
-    {airlines.map((airline) => (
-      <article class="card" data-fleet-card data-name={airline.name.toLowerCase()} data-search={`${airline.name} ${airline.headquarters} ${airline.fleet}`.toLowerCase()}>
+    {airlines.map((airline) => {
+      const fleet = fleetBySlug.get(airline.slug);
+      const verified = fleet?.verified && fleet.totalCurrent !== null;
+      return (
+      <article class="card" data-fleet-card data-name={airline.name.toLowerCase()} data-search={`${airline.name} ${airline.headquarters} ${airline.fleet} ${(fleet?.breakdown || []).map((b) => b.type).join(' ')}`.toLowerCase()}>
         <div class="meta"><span class="pill category">Airline fleet</span></div>
         <h2><a class="card-title" href={withBase(entityPath(airline))}>{airline.name}</a></h2>
-        <p class="standfirst">{cleanFleet(airline.fleet || '')}.</p>
+        {verified ? (
+          <>
+            <p class="fleet-total"><strong>{fleet.totalCurrent}</strong> aircraft in the current fleet</p>
+            <dl class="fleet-stats">
+              {fleet.inService !== null && <div><dt>In service</dt><dd>{fleet.inService}</dd></div>}
+              {fleet.parked !== null && <div><dt>Parked</dt><dd>{fleet.parked}</dd></div>}
+              {fleet.future !== null && <div><dt>On order</dt><dd>{fleet.future}</dd></div>}
+              {fleet.averageAge !== null && <div><dt>Average age</dt><dd>{fleet.averageAge} years</dd></div>}
+            </dl>
+            {fleet.breakdown.length > 0 && (
+              <ul class="fleet-breakdown">
+                {fleet.breakdown.map((item) => <li><span>{item.type}</span><strong>{item.count}</strong></li>)}
+              </ul>
+            )}
+          </>
+        ) : (
+          <p class="standfirst">{cleanFleet(airline.fleet || '')}.</p>
+        )}
         <div class="meta">Headquarters: {airline.headquarters}</div>
         <div class="card-actions">
-          <a class="button primary" href={planespottersUrl(airline.name)} target="_blank" rel="noopener noreferrer">Live fleet on Planespotters.net</a>
           <a class="button" href={withBase(entityPath(airline))}>Airline profile</a>
         </div>
+        {fleet && <p class="fleet-source">Source: <a href={fleet.sourceUrl} target="_blank" rel="noopener noreferrer">Planespotters.net</a>{formatDate(fleet.lastUpdated) ? ` · Updated ${formatDate(fleet.lastUpdated)}` : ''}</p>}
       </article>
-    ))}
+      );
+    })}
   </div>
   <div class="empty" data-fleet-empty hidden>
-    <strong>No airline found.</strong>
-    Try a different airline name.
+    <strong data-fleet-empty-title>No airline found.</strong>
+    <p data-fleet-empty-text>Try a different airline name.</p>
+    <p><a class="button primary" data-fleet-empty-link href="https://www.planespotters.net/" target="_blank" rel="noopener noreferrer">View fleet</a></p>
+    <p class="fleet-source">Source: Planespotters.net</p>
   </div>
-  <p class="fleet-note">Fleet summaries are shown by Aviation Journal. Full aircraft-by-aircraft fleet lists are maintained by <a href="https://www.planespotters.net/" target="_blank" rel="noopener noreferrer">Planespotters.net</a> and open on their website, so you always see their latest update.</p>
   <script>
     const form = document.querySelector<HTMLFormElement>('[data-fleet-form]');
     const input = document.querySelector<HTMLInputElement>('[data-fleet-input]');
@@ -74,7 +86,19 @@ const cleanFleet = (fleet: string) => fleet.replace(/\bjets\b/gi, 'aircraft').re
         card.hidden = !match;
         if (match) shown += 1;
       }
-      if (empty) empty.hidden = !query || shown !== 0;
+      if (empty) {
+        empty.hidden = !query || shown !== 0;
+        if (query && shown === 0) {
+          const typed = (input?.value || '').trim();
+          const slug = typed.replace(/\s+/g, '-');
+          const title = empty.querySelector('[data-fleet-empty-title]');
+          const text = empty.querySelector('[data-fleet-empty-text]');
+          const link = empty.querySelector<HTMLAnchorElement>('[data-fleet-empty-link]');
+          if (title) title.textContent = typed;
+          if (text) text.textContent = 'Fleet details for this airline are being added. Its full fleet record is available from the source below.';
+          if (link) { link.href = `https://www.planespotters.net/airline/${slug}`; link.textContent = `View ${typed} fleet`; }
+        }
+      }
       if (status) status.textContent = query
         ? `${shown} ${shown === 1 ? 'airline' : 'airlines'} found for “${(input?.value || '').trim()}”.`
         : `${cards.length} airlines`;
