@@ -41,7 +41,6 @@ Turkish Airlines has changed the shape of its future Airbus A350 fleet, choosing
 
 The airline disclosed the decision in a regulatory filing on 30 December 2026. Its board had approved the changes on 17 December, but public disclosure was delayed for nearly two weeks.
 
-## What happened
 
 Twenty five firm orders for the Airbus A350-900 will instead be delivered as the longer Airbus A350-1000. That does not increase the number of passenger aircraft on firm order, but each of those 25 aircraft will be bigger than originally planned.
 
@@ -51,7 +50,6 @@ After the changes, the procurement package agreed in 2023 covers 35 firm A350-90
 
 Turkish Airlines said disclosure was postponed to protect its commercial interests while uncertainties remained in the process. It did not disclose the value of the changes, revised delivery schedules or the routes the extra capacity is intended for.
 
-## Background and context
 
 The original agreement was announced in December 2023 as part of the airline's strategic plan through 2033. It covered 230 firm aircraft and purchase rights for 125 more, one of the largest single fleet commitments made by any airline that year.
 
@@ -63,7 +61,6 @@ Cargo is the other half of the story. Turkish Cargo currently operates 12 Boeing
 
 The A350F is designed to carry up to 111 tonnes of cargo. It is a new type still in its test and certification phase, so its entry into service depends on Airbus completing that programme as well as on the airline's own delivery slots.
 
-## What it means for passengers
 
 There is no immediate change for anyone booking a flight. The aircraft affected are future deliveries, and Turkish Airlines has not said which routes will receive the larger A350-1000 or when the first of them will arrive.
 
@@ -73,7 +70,6 @@ The trade off is flexibility. A larger aircraft needs more passengers to fill it
 
 For cargo customers, a fleet of 15 new freighters points to a long term commitment to dedicated cargo flying alongside the belly hold space in passenger aircraft. That matters for trade between Turkey, Europe, Asia and the Americas, where Istanbul sits on many natural freight routes.
 
-## What happens next
 
 The next details to watch are delivery timing and cabin layout. Turkish Airlines has not published either for the additional A350-1000s, and the A350F timetable depends on certification of the type.
 
