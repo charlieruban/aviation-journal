@@ -38,10 +38,9 @@ image:
 
 flydubai has begun nonstop flights between Dubai and Aktau, a city on the eastern shore of the Caspian Sea in western Kazakhstan. The first service arrived at Aktau International Airport on 31 December 2026, where airport and local government officials met the aircraft.
 
-<figure>
-  <img src="../../images/articles/flydubai-aktau/crew-aircraft.svg" alt="flydubai pilots and cabin crew standing in front of the aircraft at Aktau after the first flight" loading="lazy" decoding="async" />
-  <figcaption>The flydubai crew with the aircraft at Aktau after the first flight from Dubai. Photo: flydubai.</figcaption>
-</figure>
+![flydubai pilots and cabin crew standing in front of the aircraft at Aktau after the first flight](/images/articles/flydubai-aktau/crew-aircraft.svg)
+
+*The flydubai crew with the aircraft at Aktau after the first flight from Dubai. Photo: flydubai.*
 
 ## What happened
 
@@ -61,10 +60,9 @@ The expansion comes at the end of a year of fleet growth for the airline. flydub
 
 Chief executive Ghaith Al Ghaith said the airline wanted to open new destinations and strengthen links between the United Arab Emirates and Kazakhstan. Jeyhun Efendi, the airline's divisional senior vice president for commercial operations and e-commerce, said the service would make western Kazakhstan easier to reach and give people there a direct connection to Dubai and the wider network.
 
-<figure>
-  <img src="../../images/articles/flydubai-aktau/pilots-cockpit.svg" alt="Two flydubai pilots in the cockpit holding an Aktau first flight sign" loading="lazy" decoding="async" />
-  <figcaption>The pilots of the first Dubai to Aktau service in the cockpit. Photo: flydubai.</figcaption>
-</figure>
+![Two flydubai pilots in the cockpit holding an Aktau first flight sign](/images/articles/flydubai-aktau/pilots-cockpit.svg)
+
+*The pilots of the first Dubai to Aktau service in the cockpit. Photo: flydubai.*
 
 ## What it means for passengers
 
@@ -82,7 +80,6 @@ The twice-weekly schedule is now in operation, and the next test will be how dem
 
 flydubai has not announced any change to the Aktau frequency. For now, the route adds a fifth point in Kazakhstan to its network and gives the Mangystau region its first nonstop air link with the United Arab Emirates.
 
-<figure>
-  <img src="../../images/articles/flydubai-aktau/crew-welcome.svg" alt="flydubai crew with hosts in traditional Kazakh dress at the Aktau route launch" loading="lazy" decoding="async" />
-  <figcaption>flydubai crew with hosts in traditional Kazakh dress at the launch of the Aktau route. Photo: flydubai.</figcaption>
-</figure>
+![flydubai crew with hosts in traditional Kazakh dress at the Aktau route launch](/images/articles/flydubai-aktau/crew-welcome.svg)
+
+*flydubai crew with hosts in traditional Kazakh dress at the launch of the Aktau route. Photo: flydubai.*

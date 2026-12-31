@@ -4259,5 +4259,34 @@
   "country": "Switzerland",
   "countryCode": "CH",
   "flag": "🇨🇭"
+ },
+ {
+  "name": "Neos",
+  "slug": "neos",
+  "sourceUrl": "https://www.planespotters.net/airline/Neos",
+  "lastUpdated": "2026-12-31",
+  "totalCurrent": 18,
+  "inService": 18,
+  "parked": 0,
+  "future": 1,
+  "averageAge": 7.7,
+  "breakdown": [
+   {
+    "count": 4,
+    "type": "Boeing 737-800"
+   },
+   {
+    "count": 8,
+    "type": "Boeing 737 MAX 8"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 787-9"
+   }
+  ],
+  "verified": false,
+  "country": "Italy",
+  "countryCode": "IT",
+  "flag": "🇮🇹"
  }
 ]

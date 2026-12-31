@@ -58,37 +58,33 @@ As soon as I stepped onboard, the cabin crew welcomed passengers with a smile.
 
 I had deliberately selected the last row because these seats are usually among the least popular, and I thought there might be a few empty seats around me. However, once boarding was completed, there was not a single empty seat on the aircraft. It was completely full.
 
-<figure>
-  <img src="../../images/reviews/air-arabia-a321neo/seats.svg" alt="Air Arabia economy seats with red headrest covers onboard the Airbus A321neo" loading="lazy" decoding="async" />
-  <figcaption>The Air Arabia cabin, with grey seats and red headrest covers. Photo: Airways Record.</figcaption>
-</figure>
+![Air Arabia economy seats with red headrest covers onboard the Airbus A321neo](/images/reviews/air-arabia-a321neo/seats.svg)
+
+*The Air Arabia cabin, with grey seats and red headrest covers. Photo: Airways Record.*
 
 When it comes to legroom, I personally did not feel cramped. The seat pitch was around 30 inches, which was manageable for me.
 
 However, if you are a taller passenger, you might find it uncomfortable. The person sitting next to me was already struggling to fit comfortably into his seat. The seats could also recline, which meant the space could feel even more restricted for the passenger sitting behind.
 
-<figure>
-  <img src="../../images/reviews/air-arabia-a321neo/legroom.svg" alt="Legroom in an Air Arabia economy seat during the journey" loading="lazy" decoding="async" />
-  <figcaption>Legroom was manageable for me, but taller passengers may find the seat tight on a long flight. Photo: Airways Record.</figcaption>
-</figure>
+![Legroom in an Air Arabia economy seat during the journey](/images/reviews/air-arabia-a321neo/legroom.svg)
+
+*Legroom was manageable for me, but taller passengers may find the seat tight on a long flight. Photo: Airways Record.*
 
 There were no conventional power sockets. Instead, each seat had one USB Type-B charging port, which I believe offered around 25W of power.
 
 There were no seat-back screens either. Passengers had to connect their own devices to the aircraft Wi-Fi network and stream content through that.
 
-<figure>
-  <img src="../../images/reviews/air-arabia-a321neo/seatback-entertainment.svg" alt="Air Arabia seat backs with device holders and streaming entertainment information" loading="lazy" decoding="async" />
-  <figcaption>No seat-back screens. Entertainment is streamed to your own device, so bring headphones and a charged phone or tablet. Photo: Airways Record.</figcaption>
-</figure>
+![Air Arabia seat backs with device holders and streaming entertainment information](/images/reviews/air-arabia-a321neo/seatback-entertainment.svg)
+
+*No seat-back screens. Entertainment is streamed to your own device, so bring headphones and a charged phone or tablet. Photo: Airways Record.*
 
 The cabin and seats were generally clean and well maintained. However, shortly after the engines were started, I noticed a rather strong smell inside the cabin. It almost reminded me of oil or fuel, and it continued for around 10 to 15 minutes.
 
 I have noticed similar complaints involving other aircraft recently, although I cannot say exactly what caused it on this flight.
 
-<figure>
-  <img src="../../images/reviews/air-arabia-a321neo/safety-card.svg" alt="Air Arabia Airbus A321neo safety instructions card in the seat pocket" loading="lazy" decoding="async" />
-  <figcaption>The Airbus A321neo safety card in the seat pocket. Photo: Airways Record.</figcaption>
-</figure>
+![Air Arabia Airbus A321neo safety instructions card in the seat pocket](/images/reviews/air-arabia-a321neo/safety-card.svg)
+
+*The Airbus A321neo safety card in the seat pocket. Photo: Airways Record.*
 
 ## Take-off and departure
 
@@ -112,17 +108,15 @@ Interestingly, on my second leg from Sharjah to Coimbatore, the crew handled thi
 
 As for the food itself, it was okay. Nothing particularly special, but good enough to satisfy my hunger. Thankfully, I did not experience any food-related problems afterwards.
 
-<figure>
-  <img src="../../images/reviews/air-arabia-a321neo/bakery-menu.svg" alt="Air Arabia bakery menu showing croissants, muffins and donuts with prices" loading="lazy" decoding="async" />
-  <figcaption>Buy-on-board bakery items from the Air Arabia menu, including a breakfast combo. Photo: Airways Record.</figcaption>
-</figure>
+![Air Arabia bakery menu showing croissants, muffins and donuts with prices](/images/reviews/air-arabia-a321neo/bakery-menu.svg)
+
+*Buy-on-board bakery items from the Air Arabia menu, including a breakfast combo. Photo: Airways Record.*
 
 Another issue was the constant queue outside the toilets. If you are travelling long distances on a narrow-body aircraft, this is something you may have to deal with. If you need to use the toilet frequently, it could become quite uncomfortable.
 
-<figure>
-  <img src="../../images/reviews/air-arabia-a321neo/lavatory.svg" alt="Inside an Air Arabia aircraft lavatory with sink, mirror and toilet" loading="lazy" decoding="async" />
-  <figcaption>The lavatory was clean, but queues formed often during the long first leg. Photo: Airways Record.</figcaption>
-</figure>
+![Inside an Air Arabia aircraft lavatory with sink, mirror and toilet](/images/reviews/air-arabia-a321neo/lavatory.svg)
+
+*The lavatory was clean, but queues formed often during the long first leg. Photo: Airways Record.*
 
 There was also an issue with the cabin announcements. They simply were not loud enough. It might sound like a minor problem, but passengers should be able to hear the captain clearly. Most of the time, all I could hear was engine noise.
 
