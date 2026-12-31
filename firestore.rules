@@ -1,0 +1,70 @@
+rules_version = '2';
+
+// Airways Record Firestore rules.
+// Paste into Firebase console > Firestore Database > Rules > Publish.
+// Admin is the single email below; the website UI checks the same email,
+// but these rules are the real protection.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() == 'airlinejournal@gmail.com';
+    }
+
+    // Comments: anyone can read, signed-in readers can post their own,
+    // owners and the admin can delete, nobody can edit a comment.
+    match /comments/{commentId} {
+      allow read: if true;
+
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(
+             ['articleSlug', 'uid', 'displayName', 'text', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.articleSlug is string
+        && request.resource.data.articleSlug.size() > 0
+        && request.resource.data.articleSlug.size() <= 200
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() > 0
+        && request.resource.data.displayName.size() <= 60
+        && request.resource.data.text is string
+        && request.resource.data.text.size() > 0
+        && request.resource.data.text.size() <= 1000
+        && !request.resource.data.text.matches('(?i).*(https?://|www\\.).*')
+        && request.resource.data.createdAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if isAdmin()
+        || (signedIn() && resource.data.uid == request.auth.uid);
+    }
+
+    // Admin article overrides: public read (applied on article pages),
+    // admin-only write.
+    match /articleOverrides/{slug} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Admin article drafts: private to the admin.
+    match /articleDrafts/{draftId} {
+      allow read, create, update, delete: if isAdmin();
+    }
+
+    // Optional reader profiles: each reader owns their own document.
+    match /users/{uid} {
+      allow read, create, update, delete: if signedIn() && request.auth.uid == uid;
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

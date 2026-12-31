@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Admin" description="Airways Record admin dashboard." path="/admin/" noindex>
+  <section class="page-shell admin-shell" data-admin>
+    <h1>Admin dashboard</h1>
+    <p class="comments-status" data-admin-status>Checking sign-in…</p>
+    <p class="comments-error" data-admin-error role="alert" hidden></p>
+
+    <div data-admin-denied hidden>
+      <p>This page is only for the Airways Record admin account.</p>
+      <p><a class="button primary" href="/account/">Go to sign in</a></p>
+    </div>
+
+    <div data-admin-panel hidden>
+      <p data-admin-label></p>
+
+      <h2>Comment moderation</h2>
+      <p class="comments-note">Latest comments across all articles. Delete removes a comment permanently.</p>
+      <button class="button" type="button" data-admin-refresh-comments>Refresh comments</button>
+      <ol class="comments-list admin-comments" data-admin-comments></ol>
+
+      <h2>Edit an article (override)</h2>
+      <p class="comments-note">
+        Overrides apply on the article page straight away for readers. The permanent
+        article file stays in GitHub, and search engines index that version, so use
+        overrides for corrections, image changes and hiding an article. For a permanent
+        rewrite, ask Muse to update the article file.
+      </p>
+      <form class="admin-form" data-admin-search>
+        <label>
+          <span>Search articles by headline</span>
+          <input type="search" name="query" placeholder="Start typing a headline" autocomplete="off" />
+        </label>
+        <ul class="admin-results" data-admin-results></ul>
+        <label>
+          <span>Article slug</span>
+          <input type="text" name="slug" placeholder="article-slug" autocomplete="off" />
+        </label>
+        <button class="button" type="submit">Load article</button>
+      </form>
+
+      <form class="admin-form" data-admin-override hidden>
+        <label><span>Headline override</span><input type="text" name="title" maxlength="200" /></label>
+        <label><span>Standfirst override</span><textarea name="standfirst" rows="2" maxlength="400"></textarea></label>
+        <label><span>Image URL override</span><input type="url" name="imageUrl" placeholder="https://…" /></label>
+        <label>
+          <span>Or upload a new image</span>
+          <input type="file" name="imageFile" accept="image/*" />
+        </label>
+        <label>
+          <span>Body override (blank line between paragraphs, ## for a heading)</span>
+          <textarea name="bodyText" rows="12" maxlength="30000"></textarea>
+        </label>
+        <label class="admin-checkbox">
+          <input type="checkbox" name="hidden" />
+          <span>Hide this article from readers</span>
+        </label>
+        <div class="comments-auth-actions">
+          <button class="button primary" type="submit">Save override</button>
+          <button class="button" type="button" data-admin-clear-override>Remove override</button>
+        </div>
+      </form>
+
+      <h2>New article draft</h2>
+      <p class="comments-note">
+        Drafts are saved privately in Firebase. They are not published to the website
+        or search engines until they are added as article files, so send the draft to
+        Muse to publish it properly with image, tags and internal links.
+      </p>
+      <form class="admin-form" data-admin-draft>
+        <label><span>Headline</span><input type="text" name="title" maxlength="200" required /></label>
+        <label><span>Standfirst</span><textarea name="standfirst" rows="2" maxlength="400"></textarea></label>
+        <label><span>Body</span><textarea name="bodyText" rows="10" maxlength="30000"></textarea></label>
+        <button class="button primary" type="submit">Save draft</button>
+      </form>
+      <ul class="admin-drafts" data-admin-drafts></ul>
+    </div>
+  </section>
+  <script>
+    import('../scripts/admin.ts').then((mod) => mod.initAdmin());
+  </script>
+</BaseLayout>

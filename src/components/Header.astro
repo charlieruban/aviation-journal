@@ -25,22 +25,9 @@ const isCurrent = (path: string) => path === '/' ? current === '/' : current.sta
     </a>
     <div class="header-actions">
       <a class="icon-button premium-button" href={withBase('/premium/')} aria-label="Airways Record Premium" title="Premium"><span class="premium-text">Premium</span><svg class="premium-crown" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 18.5h18l-1.2-9.1-4.8 3.8L12 5l-3 8.2-4.8-3.8L3 18.5Zm0 2h18v1.6H3v-1.6Z"/></svg></a>
-      <div class="menu-wrap">
-        <button class="icon-button menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
-          <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
-        </button>
-        <nav class="site-menu" id="site-menu" data-site-menu aria-label="Site menu" hidden>
-          <a href={withBase('/about/')}>About</a>
-          <a href={withBase('/contact/')}>Contact</a>
-          <a href={withBase('/privacy/')}>Privacy</a>
-          <a href={withBase('/terms/')}>Terms</a>
-          <a href={withBase('/corrections/')}>Corrections</a>
-          <a href={withBase('/advertise/')}>Advertise</a>
-          <a href={withBase('/premium/')}>Premium</a>
-          <a href={withBase('/newsletter/')}>Newsletter</a>
-          <a href={withBase('/rss.xml')}>RSS</a>
-        </nav>
-      </div>
+      <a class="icon-button account-button" href={withBase('/account/')} aria-label="Sign in or your account" title="Account">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"></path></svg>
+      </a>
     </div>
   </div>
   <nav class="category-bar" aria-label="Main categories">

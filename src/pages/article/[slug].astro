@@ -6,6 +6,7 @@ import AdSlot from '../../components/AdSlot.astro';
 import AffiliateBox from '../../components/AffiliateBox.astro';
 import PremiumPaywall from '../../components/PremiumPaywall.astro';
 import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import Comments from '../../components/Comments.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
 import { formatDateTime, relativeTime } from '../../lib/format';
@@ -229,7 +230,13 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
 
   </article>
 
+  <Comments slug={d.slug} />
+
   <NewsletterSignup idSuffix="article" compact />
+
+  <script define:vars={{ articleSlug: d.slug }}>
+    import('../../scripts/article-overrides.ts').then((mod) => mod.applyArticleOverride(articleSlug));
+  </script>
 
   {related.length > 0 && (
     <section class="related-articles" aria-labelledby="related-heading">

@@ -130,30 +130,3 @@ document.querySelectorAll<HTMLElement>('[data-load-more-list]').forEach((list) =
     observer.observe(sentinel);
   }
 });
-
-
-const menuButton = document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
-const siteMenu = document.querySelector<HTMLElement>('[data-site-menu]');
-if (menuButton && siteMenu) {
-  const closeMenu = () => {
-    siteMenu.hidden = true;
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Open menu');
-  };
-  menuButton.addEventListener('click', (event) => {
-    event.stopPropagation();
-    const opening = siteMenu.hidden;
-    siteMenu.hidden = !opening;
-    menuButton.setAttribute('aria-expanded', String(opening));
-    menuButton.setAttribute('aria-label', opening ? 'Close menu' : 'Open menu');
-  });
-  document.addEventListener('click', (event) => {
-    if (!siteMenu.hidden && !siteMenu.contains(event.target as Node)) closeMenu();
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && !siteMenu.hidden) { closeMenu(); menuButton.focus(); }
-  });
-  siteMenu.addEventListener('click', (event) => {
-    if ((event.target as HTMLElement).closest('a')) closeMenu();
-  });
-}

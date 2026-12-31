@@ -1,0 +1,78 @@
+---
+interface Props { slug: string; }
+const { slug } = Astro.props;
+---
+<section class="comments" id="comments" aria-labelledby="comments-heading" data-comments data-article-slug={slug}>
+  <h2 id="comments-heading">Comments <span class="comments-count" data-comments-count></span></h2>
+
+  <div class="comments-auth" data-comments-auth>
+    <p class="comments-note" data-comments-auth-note>Sign in to join the discussion.</p>
+    <form class="comments-login" data-comments-login hidden>
+      <label>
+        <span>Display name (new accounts)</span>
+        <input type="text" name="displayName" autocomplete="name" maxlength="60" placeholder="Your name" />
+      </label>
+      <label>
+        <span>Email</span>
+        <input type="email" name="email" autocomplete="email" required placeholder="you@example.com" />
+      </label>
+      <label>
+        <span>Password</span>
+        <input type="password" name="password" autocomplete="current-password" required minlength="6" placeholder="Password" />
+      </label>
+      <div class="comments-auth-actions">
+        <button class="button primary" type="submit" data-auth-mode="signin">Sign in</button>
+        <button class="button" type="submit" data-auth-mode="signup">Create account</button>
+        <button class="button" type="button" data-comments-google>Continue with Google</button>
+      </div>
+    </form>
+    <div class="comments-user" data-comments-user hidden>
+      <span data-comments-user-label></span>
+      <button class="button" type="button" data-comments-signout>Sign out</button>
+    </div>
+    <p class="comments-error" data-comments-error role="alert" hidden></p>
+  </div>
+
+  <form class="comments-form" data-comments-form hidden>
+    <label for={`comment-text-${slug}`}>Add a comment</label>
+    <textarea id={`comment-text-${slug}`} name="text" rows="3" maxlength="1000" required
+      placeholder="Share your view. Be respectful, no links or spam."></textarea>
+    <div class="comments-form-row">
+      <span class="comments-charcount" data-comments-charcount>0 / 1000</span>
+      <button class="button primary" type="submit" data-comments-submit>Post comment</button>
+    </div>
+  </form>
+
+  <div class="comments-sort">
+    <label>
+      Sort
+      <select data-comments-sort>
+        <option value="newest" selected>Newest first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="comments-status" data-comments-status>Loading comments…</p>
+  <ol class="comments-list" data-comments-list></ol>
+</section>
+
+<script>
+  const section = document.querySelector('[data-comments]');
+  if (section) {
+    let loaded = false;
+    const load = () => {
+      if (loaded) return;
+      loaded = true;
+      import('../scripts/comments.ts').then((mod) => mod.initComments(section as HTMLElement));
+    };
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) { observer.disconnect(); load(); }
+      }, { rootMargin: '600px 0px' });
+      observer.observe(section);
+    } else {
+      load();
+    }
+  }
+</script>

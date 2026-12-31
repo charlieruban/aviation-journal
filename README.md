@@ -491,3 +491,60 @@ To change the landing page, update `landingPageUrl` in
 `src/data/newsletter.json`, then rebuild and deploy. Never put provider API
 keys in this repository; landing page URLs are public, API keys belong
 only in a backend.
+
+## Accounts, comments and admin (Firebase)
+
+Reader accounts and article comments run on Google Firebase (project
+`airways-record`): Firebase Authentication (email/password and Google) and
+Cloud Firestore. The public web config lives in `src/lib/firebase-config.ts`;
+it identifies the project and is not a secret. Firebase Analytics is
+deliberately not loaded, because Google Analytics 4 (`G-SGE9EWGG1J`) is
+already installed with consent and loading both would double-count readers.
+Firebase code loads lazily, only on article, account and admin pages.
+
+- Comments appear on every article, above the newsletter/Premium box and
+  Related articles. Readers must sign in to post. Comments are text only
+  (rendered with `textContent`, never HTML), limited to 1,000 characters,
+  links are blocked, and posting is rate-limited in the browser. Readers can
+  delete their own comments; the admin can delete any comment.
+- `/account/` is the sign-in/sign-up page, linked from the person icon in the
+  header (Premium text on desktop, crown on mobile, then the person icon;
+  there is no hamburger menu, former menu links live in the footer).
+- `/admin/` is the admin dashboard, restricted to the admin email
+  `airlinejournal@gmail.com` in both the UI and the security rules. It offers
+  comment moderation, article overrides and private article drafts.
+
+### One-time Firebase console setup (owner)
+
+1. Authentication > Sign-in method: enable Email/Password and Google.
+2. Authentication > Settings > Authorized domains: add `airwaysrecord.com`
+   and `www.airwaysrecord.com` (needed for Google sign-in).
+3. Firestore Database > Rules: paste the contents of `firestore.rules`
+   from this repository and Publish.
+4. Storage: enable it if prompted, then Storage > Rules: paste
+   `storage.rules` and Publish. Storage is only used for admin image uploads.
+5. Create the admin account by signing up on `/account/` (or Google sign-in)
+   with `airlinejournal@gmail.com`.
+
+Until the Firestore rules are published, production-mode Firestore denies
+reads and writes, so comments will show as unavailable. Publishing the rules
+is what switches comments on.
+
+### Admin article overrides: what they can and cannot do
+
+Articles are markdown files in this GitHub repository, built into static
+pages. Firebase cannot edit those files without a GitHub token or a backend
+service, and putting a GitHub token in the browser would let anyone who
+extracts it rewrite the whole site, so that is deliberately not done.
+
+Instead, the admin dashboard stores overrides in Firestore
+(`articleOverrides/{slug}`): headline, standfirst, image URL or uploaded
+image, replacement body text, or hiding the article. Overrides apply on the
+article page in the reader's browser straight away. Limits: search engines
+index the static GitHub version, overrides do not change the homepage cards,
+category pages, RSS or sitemap, and a hidden article's URL still exists for
+search engines until the file is removed. New article drafts saved in the
+dashboard are private in Firebase and are not published until added as
+article files. For permanent edits and publishing, update the markdown in
+this repository (Muse does this), or later add a small backend/GitHub
+integration that commits changes securely.
