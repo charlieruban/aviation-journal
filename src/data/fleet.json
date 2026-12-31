@@ -4288,5 +4288,38 @@
   "country": "Italy",
   "countryCode": "IT",
   "flag": "🇮🇹"
+ },
+ {
+  "name": "Maldivian",
+  "slug": "maldivian",
+  "sourceUrl": "https://www.planespotters.net/airline/Maldivian",
+  "lastUpdated": "2026-12-31",
+  "totalCurrent": 25,
+  "inService": 25,
+  "parked": 0,
+  "future": 2,
+  "averageAge": null,
+  "breakdown": [
+   {
+    "count": 1,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 1,
+    "type": "Airbus A330-200"
+   },
+   {
+    "count": 11,
+    "type": "De Havilland Canada DHC-6 Twin Otter"
+   },
+   {
+    "count": 12,
+    "type": "ATR and Dash 8 turboprops"
+   }
+  ],
+  "verified": false,
+  "country": "Maldives",
+  "countryCode": "MV",
+  "flag": "🇲🇻"
  }
 ]
