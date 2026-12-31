@@ -1022,3 +1022,27 @@ main>.comments+.split-signup{margin-top:28px}
 .review-body p:has(>em:only-child)>em,.premium-full-body p:has(>em:only-child)>em{font-style:normal!important}
 :root[data-theme="dark"] .review-body p:has(>em:only-child),:root[data-theme="dark"] .premium-full-body p:has(>em:only-child){color:#9aa3b2!important}
 @media (max-width:560px){.review-body p img,.premium-full-body p img{border-radius:16px;max-height:72vh}}
+
+/* Careers page (Ventus, 2026-12-31) */
+.careers-role,.careers-apply{margin-top:28px}
+.careers-role h2{font-size:1.6rem;margin:6px 0 10px}
+.careers-role h3,.careers-apply h2{font-size:1.25rem;margin:26px 0 8px}
+.careers-form{margin-top:22px}
+.careers-form textarea{appearance:none;-webkit-appearance:none;min-height:96px;border-radius:14px;border:2px solid #7d8a9c;background:#ffffff;color:#16181d;padding:11px 14px;font:inherit;font-size:1rem;line-height:1.5;width:100%;box-sizing:border-box;resize:vertical}
+.careers-form textarea::placeholder{color:#687386;opacity:1}
+.careers-form textarea:focus{outline:none;border-color:#0b5fff;box-shadow:0 0 0 4px rgba(11,95,255,.20)}
+.careers-form input[type="file"]{padding:9px 12px;cursor:pointer}
+.careers-form input[type="file"]::file-selector-button{font:inherit;font-weight:650;border:1px solid #7d8a9c;border-radius:999px;background:#f2f5f9;color:#16181d;padding:6px 12px;margin-right:10px;cursor:pointer}
+.careers-hint{font-weight:400;color:var(--muted);font-size:.88rem}
+.careers-consent{display:flex!important;align-items:flex-start;gap:11px;font-weight:400!important;cursor:pointer}
+.careers-consent input{appearance:auto;-webkit-appearance:auto;width:20px;height:20px;min-height:0;margin:2px 0 0;accent-color:#0b5fff;cursor:pointer;flex:0 0 auto}
+.careers-honeypot{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.careers-submit{min-height:48px;padding:10px 22px;font-size:1rem;font-weight:650;cursor:pointer;justify-self:start}
+.careers-submit:disabled{opacity:.6;cursor:wait}
+.careers-fallback{border:2px solid #b3261e;border-radius:14px;padding:16px 18px}
+.careers-fallback .button{min-height:44px;padding:8px 18px;text-decoration:none}
+:root[data-theme="dark"] .careers-form textarea{border-color:#75839a;background:#171c26;color:#f4f5f7}
+:root[data-theme="dark"] .careers-form textarea::placeholder{color:#aeb8c8}
+:root[data-theme="dark"] .careers-form input[type="file"]::file-selector-button{border-color:#75839a;background:#222a38;color:#f4f5f7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .careers-form textarea{border-color:#75839a;background:#171c26;color:#f4f5f7}}
+@media (max-width:560px){.careers-submit{width:100%;justify-content:center}}

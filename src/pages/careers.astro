@@ -1,0 +1,100 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
+---
+<PageLayout title="Careers" description="Work with Airways Record. We are looking for a freelance content writer who knows aviation and travel." path="/careers/">
+  <p class="lede">Every airline story matters. Help us tell them.</p>
+  <p>Airways Record is a growing global aviation news publication. We cover airlines, airports, aircraft, routes, fleet and the business of flying, in clear English for readers around the world. We are now looking for freelance writers to join us.</p>
+
+  <section class="careers-role">
+    <p class="eyebrow">Open role · Freelance · Remote</p>
+    <h2>Freelance Content Writer</h2>
+    <p>We need a freelance content writer with strong knowledge of the travel industry and the aviation industry. You will write original news articles and features that readers trust, understand and want to share.</p>
+
+    <h3>What you will do</h3>
+    <ul>
+      <li>Write original aviation and travel news articles, from airline route launches and fleet news to airport developments and industry analysis.</li>
+      <li>Research stories carefully, check facts against reliable sources, and never copy another publication's words.</li>
+      <li>Explain what a story means for passengers, airlines and the wider industry, not just what happened.</li>
+      <li>Write clear, engaging headlines and articles in simple, accurate English that a global audience can follow.</li>
+      <li>Meet agreed deadlines, respond to edits, and correct mistakes openly when they happen.</li>
+      <li>Suggest story ideas from your own knowledge of airlines, airports, aircraft and travel trends.</li>
+    </ul>
+
+    <h3>What we expect from you</h3>
+    <ul>
+      <li>Real knowledge of aviation and travel: airlines, airports, aircraft types, routes and how the industry works.</li>
+      <li>Strong writing in clear English, with good grammar, structure and attention to detail.</li>
+      <li>Accuracy first. You check names, numbers, dates and aircraft types before you file.</li>
+      <li>Original work only. No copied text, no invented facts, no clickbait.</li>
+      <li>Reliability: you deliver when you say you will and communicate early if something changes.</li>
+      <li>Published writing samples we can read, ideally about aviation or travel.</li>
+    </ul>
+
+    <h3>What we offer</h3>
+    <ul>
+      <li>Freelance, remote work with flexible hours, writing for a growing global publication.</li>
+      <li>Your byline on published articles and a portfolio of work read by aviation readers worldwide.</li>
+      <li>Clear briefs, honest feedback and the chance to grow with Airways Record as we expand.</li>
+      <li>Rates and volume are agreed with each writer based on experience and the work commissioned. Tell us your expected rate in your application if you wish.</li>
+    </ul>
+  </section>
+
+  <section class="careers-apply" id="apply">
+    <h2>How to apply</h2>
+    <p>Fill in the form below, upload your resume, and instead of a cover letter, upload a <strong>30-second video</strong> of yourself explaining your experience and why you want to join Airways Record. Keep it simple: speak to the camera, tell us who you are, what you have written, and what you love about aviation.</p>
+    <ul>
+      <li>Resume: PDF or DOC, maximum 5 MB.</li>
+      <li>Video: MP4, WebM or MOV, about 30 seconds (maximum 35 seconds), maximum 50 MB.</li>
+      <li>Portfolio links: links to published articles, ideally aviation or travel.</li>
+    </ul>
+
+    <form class="account-form careers-form" data-careers-form novalidate>
+      <label>
+        <span>Full name</span>
+        <input type="text" name="name" autocomplete="name" maxlength="100" required placeholder="Your full name" />
+      </label>
+      <label>
+        <span>Email</span>
+        <input type="email" name="email" autocomplete="email" maxlength="200" required placeholder="you@example.com" />
+      </label>
+      <label>
+        <span>Country</span>
+        <input type="text" name="country" autocomplete="country-name" maxlength="100" required placeholder="Country you live in" />
+      </label>
+      <label>
+        <span>Portfolio links</span>
+        <textarea name="portfolio" rows="3" maxlength="2000" required placeholder="Paste links to your published writing, one per line"></textarea>
+      </label>
+      <label>
+        <span>Your experience</span>
+        <textarea name="experience" rows="5" maxlength="4000" required placeholder="Tell us about your writing experience and your knowledge of aviation and travel"></textarea>
+      </label>
+      <label>
+        <span>Resume (PDF or DOC, max 5 MB)</span>
+        <input type="file" name="resume" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+      </label>
+      <label>
+        <span>30-second video (MP4, WebM or MOV, max 50 MB)</span>
+        <input type="file" name="video" accept=".mp4,.webm,.mov,video/mp4,video/webm,video/quicktime" required />
+        <small class="careers-hint" data-video-hint>Explain your experience and why you want to join Airways Record. About 30 seconds, no cover letter needed.</small>
+      </label>
+      <label class="careers-consent">
+        <input type="checkbox" name="consent" required />
+        <span>I agree that Airways Record may store and use my application, resume and video to consider me for this role. See our <a href={withBase('/privacy/')}>Privacy</a> page.</span>
+      </label>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="careers-honeypot" />
+      <button class="button primary careers-submit" type="submit" data-careers-submit>Submit application</button>
+      <p class="comments-error" data-careers-error role="alert" hidden></p>
+      <p class="comments-status" data-careers-status role="status" hidden></p>
+      <div class="careers-fallback" data-careers-fallback hidden>
+        <p><strong>Your application has not been received yet.</strong> Online upload is unavailable right now, so please email your resume and your 30-second video to <a href="mailto:airlinejournal@gmail.com">airlinejournal@gmail.com</a>. Use the button below: it opens an email with your details filled in. Attach both files before you send it.</p>
+        <a class="button primary" href="mailto:airlinejournal@gmail.com" data-careers-mailto>Email my application</a>
+      </div>
+    </form>
+    <p>Prefer email? Send your resume and 30-second video to <a href="mailto:airlinejournal@gmail.com">airlinejournal@gmail.com</a> with the subject “Freelance Content Writer application”.</p>
+  </section>
+  <script>
+    import('../scripts/careers.ts').then((mod) => mod.initCareers());
+  </script>
+</PageLayout>

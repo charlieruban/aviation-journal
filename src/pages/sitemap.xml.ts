@@ -9,7 +9,7 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = new Map<string, { lastmod?: string; image?: string; imageTitle?: string }>();
   const add = (path: string, lastmod?: Date, image?: string, imageTitle?: string) => urls.set(path, { lastmod: lastmod?.toISOString(), image, imageTitle });
   add('/');
-  for (const path of ['/about/', '/contact/', '/privacy/', '/terms/', '/corrections/', '/advertise/', '/premium/', '/newsletter/', '/fleet/', '/companies/']) add(path);
+  for (const path of ['/about/', '/careers/', '/contact/', '/privacy/', '/terms/', '/corrections/', '/advertise/', '/premium/', '/newsletter/', '/fleet/', '/companies/']) add(path);
   if (articles.length > 0) add('/countries/');
   for (const category of CATEGORIES) {
     const items = articles.filter((a) => a.data.category === category);

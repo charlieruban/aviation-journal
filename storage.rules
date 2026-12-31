@@ -21,6 +21,18 @@ service firebase.storage {
       allow delete: if isAdmin();
     }
 
+    // Job application files (Careers page): applicants may upload a resume
+    // (max 5 MB) or 30-second video (max 50 MB). Files are never publicly
+    // readable; only the admin can read or delete them.
+    match /job-applications/{applicationId}/{fileName} {
+      allow read, delete: if isAdmin();
+      allow create: if (fileName.matches('resume\\.(pdf|doc|docx)')
+          && request.resource.size < 5 * 1024 * 1024)
+        || (fileName.matches('video\\.(mp4|webm|mov)')
+          && request.resource.size < 50 * 1024 * 1024);
+      allow update: if false;
+    }
+
     match /{allPaths=**} {
       allow read, write: if false;
     }

@@ -62,6 +62,36 @@ service cloud.firestore {
       allow read, create, update, delete: if signedIn() && request.auth.uid == uid;
     }
 
+    // Job applications (Careers page): anyone can submit a validated
+    // application, only the admin can read, update or delete them.
+    // Applicants cannot read other applications.
+    match /jobApplications/{applicationId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if request.resource.data.keys().hasOnly(
+             ['role', 'name', 'email', 'country', 'portfolio', 'experience',
+              'resumePath', 'videoPath', 'resumeName', 'videoName',
+              'videoSeconds', 'createdAt'])
+        && request.resource.data.role is string
+        && request.resource.data.role.size() <= 100
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.email is string
+        && request.resource.data.email.size() > 0
+        && request.resource.data.email.size() <= 200
+        && request.resource.data.country is string
+        && request.resource.data.country.size() <= 100
+        && request.resource.data.portfolio is string
+        && request.resource.data.portfolio.size() <= 2000
+        && request.resource.data.experience is string
+        && request.resource.data.experience.size() <= 4000
+        && request.resource.data.resumePath is string
+        && request.resource.data.resumePath.matches('job-applications/.*')
+        && request.resource.data.videoPath is string
+        && request.resource.data.videoPath.matches('job-applications/.*')
+        && request.resource.data.createdAt == request.time;
+    }
+
     // Everything else is closed.
     match /{document=**} {
       allow read, write: if false;
