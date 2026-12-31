@@ -356,10 +356,14 @@ exist; the media kit and rate card are "available on request".
 
 ### Enabling Google AdSense
 
-1. Get AdSense approval for the site's domain (a custom domain is strongly
-   recommended) and create ad units in AdSense.
-2. In `src/data/ads.json`, set `adsenseClientId` to the publisher ID
-   (`ca-pub-...`).
+The AdSense verification script (publisher `ca-pub-2413885523866828`) is
+installed in the head of every page via `BaseLayout.astro`, the publisher ID
+is set in `src/data/ads.json`, and `public/ads.txt` declares the account.
+Manual placements remain disabled until approval and ad unit slot IDs exist.
+
+1. Get AdSense approval for airwaysrecord.com and create ad units in AdSense.
+2. Confirm `adsenseClientId` in `src/data/ads.json` still matches the
+   approved publisher ID (`ca-pub-...`).
 3. For each placement you want live (`homepage-top`,
    `homepage-between-sections`, `article-below-headline`, `article-mid`,
    `article-end`, `category-top`, `footer`, `mobile-sticky`), set

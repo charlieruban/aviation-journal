@@ -88,7 +88,12 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
       .chip[aria-current=page]{color:#fff!important}
     .site-menu{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;opacity:1!important;z-index:10000!important}:root[data-theme="dark"] .site-menu{background:#171c28!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .site-menu{background:#171c28!important}}</style>
     <script type="application/ld+json" set:html={JSON.stringify(allStructuredData)} />
-    {/* Analytics and advertising scripts load only after reader consent. */}
+    {ADS.adsenseClientId.trim() && (
+      <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.adsenseClientId.trim()}`} crossorigin="anonymous"></script>
+    )}
+    {/* Analytics loads only after reader consent. The AdSense script above is
+        Google's site verification code; manual ad placements stay disabled
+        until approval and ad unit slot IDs are configured. */}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -135,7 +140,9 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
               slot.hidden = false;
             });
             if (hasAdsense && adsenseClientId) {
-              loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(adsenseClientId));
+              if (!document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) {
+                loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(adsenseClientId));
+              }
               slots.forEach(function (slot) {
                 if (slot.querySelector('ins.adsbygoogle')) {
                   try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
