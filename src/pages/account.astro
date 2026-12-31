@@ -25,14 +25,16 @@ import { withBase } from '../lib/site';
         <button class="button" type="submit" data-auth-mode="signup">Create account</button>
         <button class="button" type="button" data-account-google>Continue with Google</button>
       </div>
-      <button class="account-reset" type="button" data-account-reset>Forgot password?</button>
+      <button class="button account-reset" type="button" data-account-reset>Forgot password?</button>
     </form>
 
     <div class="account-profile" data-account-profile hidden>
       <p data-account-label></p>
-      <p><a href={withBase('/saved/')}>Your saved stories</a></p>
-      <p data-account-admin hidden><a class="button primary" href={withBase('/admin/')}>Open admin dashboard</a></p>
-      <button class="button" type="button" data-account-signout>Sign out</button>
+      <div class="account-actions">
+        <a class="button" href={withBase('/saved/')}>Your saved stories</a>
+        <a class="button primary" href={withBase('/admin/')} data-account-admin hidden>Open admin dashboard</a>
+        <button class="button" type="button" data-account-signout>Sign out</button>
+      </div>
     </div>
 
     <p class="comments-error" data-account-error role="alert" hidden></p>
