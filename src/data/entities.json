@@ -3712,5 +3712,32 @@
    "https://www.aeroroutes.com/eng/261231-ypns27tas",
    "https://en.wikipedia.org/wiki/Air_Premia"
   ]
+ },
+ {
+  "name": "TUI Airways",
+  "slug": "tui-airways",
+  "type": "airline",
+  "aliases": [
+   "TUI Airways",
+   "Thomson Airways"
+  ],
+  "founded": "1962 (as Euravia)",
+  "headquarters": "Wigmore House, Luton, Bedfordshire, England",
+  "ceo": "not publicly disclosed",
+  "employees": "not publicly disclosed",
+  "fleet": "about 71 Boeing aircraft",
+  "locations": "Bases across the United Kingdom including London Gatwick, Manchester, Birmingham and Bristol",
+  "paragraphs": [
+   "TUI Airways is the British airline of the TUI Group, the German travel company behind the TUI holiday brand in the United Kingdom. Its roots go back to Euravia, founded at Luton in January 1962 and renamed Britannia Airways in December 1964 after the Bristol Britannia aircraft it flew. Britannia became one of the best known charter airlines in Britain, carrying package holidaymakers to the Mediterranean and beyond, and merged with Orion Airways in 1989. The modern airline took shape after TUI bought the Thomson travel group: Britannia was rebranded Thomsonfly in May 2005, then merged with First Choice Airways in November 2008, with the combined airline flying as Thomson Airways from May 2009.",
+   "The Thomson name disappeared on 2 October 2017, when the airline legally became TUI Airways, matching sister airlines in Belgium, Germany, the Netherlands and the Nordic countries under one brand. Its head office is Wigmore House in Luton, Bedfordshire, next to London Luton Airport, the town where Euravia began more than six decades earlier. The airline holds a United Kingdom Civil Aviation Authority operating licence and flies under the codes BY and TOM, a reminder of its Britannia and Thomson past that still appears on departure boards and booking confirmations.",
+   "Unlike a network airline built around one hub, TUI Airways spreads its aircraft across regional bases so holidaymakers can fly from near home. Operating bases include Belfast International, Birmingham, Bournemouth, Bristol, Cardiff, East Midlands, Exeter, Glasgow, London Gatwick, London Stansted, Manchester, Newcastle upon Tyne and Norwich. From those airports it serves around 96 destinations across Europe, Africa, Asia and North America, with the Mediterranean, the Canary Islands and the Balearic Islands at the heart of the short-haul map and the Caribbean, Mexico and Florida among the long-haul choices.",
+   "Most passengers travel as part of a TUI package holiday or cruise, but the airline also sells flight-only tickets on many routes. That mix shapes the schedule: frequencies rise sharply in the summer school holidays, some routes run only for a short season, and aircraft are positioned around the country to match where holiday demand is strongest. Winter flying leans towards the Canary Islands, Egypt, Cape Verde and long-haul sunshine, while a smaller programme of ski and city routes fills part of the colder months.",
+   "The fleet is all Boeing, with about 71 aircraft. Boeing 737-800 and 737 MAX 8 aircraft handle short and medium-haul flying, while Boeing 787-8 and 787-9 Dreamliners operate the long-haul network. Thomson Airways was the first airline in the United Kingdom to take delivery of the Boeing 787, in May 2013, and the type remains its flagship, with the larger 787-9 seating 345 passengers in premium and economy cabins. In November 2023 TUI Airways retired its last Boeing 767, ending its time as the only remaining passenger operator of the type in the United Kingdom and leaving a simpler two-family fleet.",
+   "As part of the TUI Group, the airline works closely with hotels, cruise ships and tour operations owned by the same company, so a single booking can cover the flight, transfer, hotel and excursions. That integration is its strength and its exposure: when holiday demand falls, the airline feels it quickly, and when a supplier holding passenger data is breached, as happened in December 2026, the airline carries the responsibility to its customers. For many British travellers, though, TUI Airways remains simply the flight that starts the holiday, departing from a local airport in the early morning."
+  ],
+  "sourceUrls": [
+   "https://en.wikipedia.org/wiki/TUI_Airways",
+   "https://simpleflying.com/airline-hackers-breach-booking-system/"
+  ]
  }
 ]
