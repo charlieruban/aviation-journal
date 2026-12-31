@@ -908,23 +908,42 @@ main>.split-signup+.related-articles{margin-top:28px}
 .comments h2{margin:0 0 14px;font-size:1.35rem}
 .comments-count{color:var(--muted);font-size:1rem;font-weight:600}
 .comments-note{color:var(--muted);margin:0 0 12px}
-.comments-login,.account-form,.admin-form{display:grid;gap:12px;margin:0 0 14px}
-.comments-login label,.account-form label,.admin-form label,.comments-form label{display:grid;gap:5px;font-weight:650;font-size:.92rem}
-.comments-login input,.account-form input,.admin-form input,.admin-form textarea,.comments-form textarea,.comments-sort select{min-height:42px;border-radius:10px;border:1px solid var(--border);background:var(--surface-solid);color:var(--text);padding:9px 12px;font:inherit;width:100%;box-sizing:border-box}
-.comments-form textarea,.admin-form textarea{resize:vertical;line-height:1.5}
-.comments-auth-actions{display:flex;flex-wrap:wrap;gap:8px}
-.comments-auth-actions .button{min-height:40px;padding:7px 14px;font-size:.92rem;cursor:pointer}
+.comments-login,.account-form,.admin-form{display:grid;gap:16px;margin:0 0 16px}
+.account-form{margin-top:24px}
+.comments-login label,.account-form label,.admin-form label,.comments-form label{display:grid;gap:7px;font-weight:650;font-size:.94rem;line-height:1.35;color:var(--text)}
+.comments-login input:not([type="checkbox"]),.account-form input:not([type="checkbox"]),.admin-form input:not([type="checkbox"]),.admin-form textarea,.comments-form textarea,.comments-sort select{appearance:none;-webkit-appearance:none;min-height:48px;border-radius:14px;border:2px solid #7d8a9c;background:#ffffff;color:#16181d;padding:11px 14px;font:inherit;font-size:1rem;line-height:1.4;width:100%;box-sizing:border-box;box-shadow:inset 0 1px 2px rgba(22,24,29,.06);transition:border-color .18s ease,box-shadow .18s ease,background .18s ease}
+.comments-login input::placeholder,.account-form input::placeholder,.admin-form input::placeholder,.admin-form textarea::placeholder,.comments-form textarea::placeholder{color:#687386;opacity:1}
+.comments-login input:not([type="checkbox"]):hover,.account-form input:not([type="checkbox"]):hover,.admin-form input:not([type="checkbox"]):hover,.admin-form textarea:hover,.comments-form textarea:hover,.comments-sort select:hover{border-color:#5f6f84}
+.comments-login input:not([type="checkbox"]):focus,.account-form input:not([type="checkbox"]):focus,.admin-form input:not([type="checkbox"]):focus,.admin-form textarea:focus,.comments-form textarea:focus,.comments-sort select:focus{outline:none;border-color:#0b5fff;box-shadow:0 0 0 4px rgba(11,95,255,.20)}
+.comments-login input:-webkit-autofill,.account-form input:-webkit-autofill,.admin-form input:-webkit-autofill{-webkit-text-fill-color:#16181d;-webkit-box-shadow:0 0 0 1000px #ffffff inset;caret-color:#16181d}
+.comments-form textarea,.admin-form textarea{resize:vertical;line-height:1.55;padding:12px 14px}
+.comments-form textarea{min-height:112px}
+.admin-form input[type="file"]{padding:9px 12px;cursor:pointer}
+.admin-form input[type="file"]::file-selector-button{font:inherit;font-weight:650;border:1px solid #7d8a9c;border-radius:999px;background:#f2f5f9;color:#16181d;padding:6px 12px;margin-right:10px;cursor:pointer}
+:root[data-theme="dark"] .comments-login input:not([type="checkbox"]),:root[data-theme="dark"] .account-form input:not([type="checkbox"]),:root[data-theme="dark"] .admin-form input:not([type="checkbox"]),:root[data-theme="dark"] .admin-form textarea,:root[data-theme="dark"] .comments-form textarea,:root[data-theme="dark"] .comments-sort select{border-color:#75839a;background:#171c26;color:#f4f5f7;box-shadow:inset 0 1px 2px rgba(0,0,0,.28)}
+:root[data-theme="dark"] .comments-login input::placeholder,:root[data-theme="dark"] .account-form input::placeholder,:root[data-theme="dark"] .admin-form input::placeholder,:root[data-theme="dark"] .admin-form textarea::placeholder,:root[data-theme="dark"] .comments-form textarea::placeholder{color:#aeb8c8}
+:root[data-theme="dark"] .comments-login input:not([type="checkbox"]):hover,:root[data-theme="dark"] .account-form input:not([type="checkbox"]):hover,:root[data-theme="dark"] .admin-form input:not([type="checkbox"]):hover,:root[data-theme="dark"] .admin-form textarea:hover,:root[data-theme="dark"] .comments-form textarea:hover,:root[data-theme="dark"] .comments-sort select:hover{border-color:#93a2ba}
+:root[data-theme="dark"] .comments-login input:not([type="checkbox"]):focus,:root[data-theme="dark"] .account-form input:not([type="checkbox"]):focus,:root[data-theme="dark"] .admin-form input:not([type="checkbox"]):focus,:root[data-theme="dark"] .admin-form textarea:focus,:root[data-theme="dark"] .comments-form textarea:focus,:root[data-theme="dark"] .comments-sort select:focus{border-color:#5ea2ff;box-shadow:0 0 0 4px rgba(94,162,255,.28)}
+:root[data-theme="dark"] .comments-login input:-webkit-autofill,:root[data-theme="dark"] .account-form input:-webkit-autofill,:root[data-theme="dark"] .admin-form input:-webkit-autofill{-webkit-text-fill-color:#f4f5f7;-webkit-box-shadow:0 0 0 1000px #171c26 inset;caret-color:#f4f5f7}
+:root[data-theme="dark"] .admin-form input[type="file"]::file-selector-button{border-color:#75839a;background:#222a38;color:#f4f5f7}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .comments-login input:not([type="checkbox"]),:root:not([data-theme="light"]) .account-form input:not([type="checkbox"]),:root:not([data-theme="light"]) .admin-form input:not([type="checkbox"]),:root:not([data-theme="light"]) .admin-form textarea,:root:not([data-theme="light"]) .comments-form textarea,:root:not([data-theme="light"]) .comments-sort select{border-color:#75839a;background:#171c26;color:#f4f5f7;box-shadow:inset 0 1px 2px rgba(0,0,0,.28)}
+  :root:not([data-theme="light"]) .comments-login input::placeholder,:root:not([data-theme="light"]) .account-form input::placeholder,:root:not([data-theme="light"]) .admin-form input::placeholder,:root:not([data-theme="light"]) .admin-form textarea::placeholder,:root:not([data-theme="light"]) .comments-form textarea::placeholder{color:#aeb8c8}
+  :root:not([data-theme="light"]) .comments-login input:not([type="checkbox"]):focus,:root:not([data-theme="light"]) .account-form input:not([type="checkbox"]):focus,:root:not([data-theme="light"]) .admin-form input:not([type="checkbox"]):focus,:root:not([data-theme="light"]) .admin-form textarea:focus,:root:not([data-theme="light"]) .comments-form textarea:focus,:root:not([data-theme="light"]) .comments-sort select:focus{border-color:#5ea2ff;box-shadow:0 0 0 4px rgba(94,162,255,.28)}
+}
+.comments-auth-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:2px}
+.comments-auth-actions .button{min-height:44px;padding:8px 16px;font-size:.94rem;cursor:pointer}
 .comments-user{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-weight:650}
 .comments-user .button{min-height:36px;padding:5px 12px;font-size:.88rem;cursor:pointer}
 .comments-error{color:#b3261e;font-weight:650;margin:10px 0}
 :root[data-theme="dark"] .comments-error{color:#ff9d97}
-.comments-form{display:grid;gap:8px;margin:6px 0 16px}
-.comments-form-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.comments-form{display:grid;gap:9px;margin:8px 0 18px}
+.comments-form-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .comments-charcount{color:var(--muted);font-size:.85rem}
-.comments-form .button{min-height:40px;padding:7px 16px;cursor:pointer}
-.comments-sort{display:flex;justify-content:flex-end;margin-bottom:10px}
-.comments-sort label{display:flex;align-items:center;gap:8px;font-weight:650;font-size:.9rem}
-.comments-sort select{width:auto;min-height:36px;padding:5px 9px}
+.comments-form .button{min-height:44px;padding:8px 18px;cursor:pointer}
+.comments-sort{display:flex;justify-content:flex-end;margin-bottom:12px}
+.comments-sort label{display:flex;align-items:center;gap:9px;font-weight:650;font-size:.92rem}
+.comments-sort select{width:auto;min-height:42px;padding:7px 34px 7px 12px;border-radius:12px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-size:6px 6px;background-repeat:no-repeat;cursor:pointer}
 .comments-status{color:var(--muted);margin:8px 0}
 .comments-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
 .comment{border-top:1px solid var(--border);padding:14px 0}
@@ -933,12 +952,18 @@ main>.split-signup+.related-articles{margin-top:28px}
 .comment-text{margin:6px 0 0;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
 .comment-delete{min-height:34px;padding:4px 12px;font-size:.85rem;margin-top:9px;cursor:pointer}
 .account-shell,.admin-shell{max-width:780px}
-.account-reset{background:none;border:0;color:var(--accent-strong);font:inherit;font-weight:650;cursor:pointer;padding:4px 0;text-align:left}
+.account-reset{justify-self:start;background:none;border:0;color:var(--accent-strong);font:inherit;font-weight:650;cursor:pointer;padding:4px 0;text-align:left}
 .admin-shell h2{margin:30px 0 10px;font-size:1.3rem}
-.admin-results{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.admin-result{text-align:left;cursor:pointer;min-height:38px}
-.admin-checkbox{display:flex!important;align-items:center;gap:9px}
-.admin-checkbox input{width:auto;min-height:0}
+.admin-results{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.admin-result{text-align:left;cursor:pointer;min-height:44px;border:2px solid #7d8a9c;border-radius:12px;background:#ffffff;color:#16181d;padding:9px 13px;font:inherit}
+.admin-result:hover{border-color:#0b5fff}
+:root[data-theme="dark"] .admin-result{border-color:#75839a;background:#171c26;color:#f4f5f7}
+.admin-checkbox{display:flex!important;align-items:center;gap:11px;border:2px solid #7d8a9c;border-radius:14px;background:#ffffff;color:#16181d;padding:12px 14px;cursor:pointer}
+.admin-checkbox input{appearance:auto;-webkit-appearance:auto;width:20px;height:20px;min-height:0;margin:0;accent-color:#0b5fff;cursor:pointer;flex:0 0 auto}
+:root[data-theme="dark"] .admin-checkbox{border-color:#75839a;background:#171c26;color:#f4f5f7}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .admin-result,:root:not([data-theme="light"]) .admin-checkbox{border-color:#75839a;background:#171c26;color:#f4f5f7}
+}
 .admin-drafts{color:var(--muted)}
 .article-hidden-note{color:var(--muted);font-size:1.05rem}
 main>.comments+.split-signup{margin-top:28px}
