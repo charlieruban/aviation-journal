@@ -30,13 +30,18 @@ featured: false
 access: "free"
 sponsored: false
 image:
-  src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/FlyDubai%2C_A6-FMA%2C_Boeing_737-8_MAX_%2845620442622%29.jpg/500px-FlyDubai%2C_A6-FMA%2C_Boeing_737-8_MAX_%2845620442622%29.jpg"
-  alt: "A flydubai Boeing 737 MAX 8 aircraft"
-  credit: "Anna Zvereva via Wikimedia Commons"
-  licence: "CC BY-SA 2.0"
+  src: "/images/articles/flydubai-aktau/aircraft-aktau.svg"
+  alt: "A flydubai Boeing 737 aircraft on the apron at Aktau at night after the first flight from Dubai"
+  credit: "flydubai"
+  licence: "Supplied for publication"
 ---
 
 flydubai has begun nonstop flights between Dubai and Aktau, a city on the eastern shore of the Caspian Sea in western Kazakhstan. The first service arrived at Aktau International Airport on 31 December 2026, where airport and local government officials met the aircraft.
+
+<figure>
+  <img src="../../images/articles/flydubai-aktau/crew-aircraft.svg" alt="flydubai pilots and cabin crew standing in front of the aircraft at Aktau after the first flight" loading="lazy" decoding="async" />
+  <figcaption>The flydubai crew with the aircraft at Aktau after the first flight from Dubai. Photo: flydubai.</figcaption>
+</figure>
 
 ## What happened
 
@@ -56,6 +61,11 @@ The expansion comes at the end of a year of fleet growth for the airline. flydub
 
 Chief executive Ghaith Al Ghaith said the airline wanted to open new destinations and strengthen links between the United Arab Emirates and Kazakhstan. Jeyhun Efendi, the airline's divisional senior vice president for commercial operations and e-commerce, said the service would make western Kazakhstan easier to reach and give people there a direct connection to Dubai and the wider network.
 
+<figure>
+  <img src="../../images/articles/flydubai-aktau/pilots-cockpit.svg" alt="Two flydubai pilots in the cockpit holding an Aktau first flight sign" loading="lazy" decoding="async" />
+  <figcaption>The pilots of the first Dubai to Aktau service in the cockpit. Photo: flydubai.</figcaption>
+</figure>
+
 ## What it means for passengers
 
 For passengers in western Kazakhstan, the main change is the removal of a connection. A nonstop flight to Dubai avoids the extra take-off, landing and waiting time involved in changing aircraft, and reduces the risk of a missed connection on the first leg of a longer journey.
@@ -71,3 +81,8 @@ With only two flights a week, the route will suit planned trips more than short-
 The twice-weekly schedule is now in operation, and the next test will be how demand develops over the winter and into the busier summer season. New routes often start at low frequency so an airline can measure bookings before deciding whether to add flights.
 
 flydubai has not announced any change to the Aktau frequency. For now, the route adds a fifth point in Kazakhstan to its network and gives the Mangystau region its first nonstop air link with the United Arab Emirates.
+
+<figure>
+  <img src="../../images/articles/flydubai-aktau/crew-welcome.svg" alt="flydubai crew with hosts in traditional Kazakh dress at the Aktau route launch" loading="lazy" decoding="async" />
+  <figcaption>flydubai crew with hosts in traditional Kazakh dress at the launch of the Aktau route. Photo: flydubai.</figcaption>
+</figure>
