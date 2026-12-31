@@ -89,6 +89,9 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
     .site-menu{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;opacity:1!important;z-index:10000!important}:root[data-theme="dark"] .site-menu{background:#171c28!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .site-menu{background:#171c28!important}}</style>
     <script type="application/ld+json" set:html={JSON.stringify(allStructuredData)} />
     {ADS.adsenseClientId.trim() && (
+      <meta name="google-adsense-account" content={ADS.adsenseClientId.trim()} />
+    )}
+    {ADS.adsenseClientId.trim() && (
       <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.adsenseClientId.trim()}`} crossorigin="anonymous"></script>
     )}
     {/* Analytics loads only after reader consent. The AdSense script above is
