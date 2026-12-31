@@ -69,8 +69,7 @@ service cloud.firestore {
       allow read, update, delete: if isAdmin();
       allow create: if request.resource.data.keys().hasOnly(
              ['role', 'name', 'email', 'country', 'portfolio', 'experience',
-              'resumePath', 'videoPath', 'resumeName', 'videoName',
-              'videoSeconds', 'createdAt'])
+              'resumeLink', 'videoLink', 'createdAt'])
         && request.resource.data.role is string
         && request.resource.data.role.size() <= 100
         && request.resource.data.name is string
@@ -85,10 +84,12 @@ service cloud.firestore {
         && request.resource.data.portfolio.size() <= 2000
         && request.resource.data.experience is string
         && request.resource.data.experience.size() <= 4000
-        && request.resource.data.resumePath is string
-        && request.resource.data.resumePath.matches('job-applications/.*')
-        && request.resource.data.videoPath is string
-        && request.resource.data.videoPath.matches('job-applications/.*')
+        && request.resource.data.resumeLink is string
+        && request.resource.data.resumeLink.size() <= 1000
+        && request.resource.data.resumeLink.matches('https://.*')
+        && request.resource.data.videoLink is string
+        && request.resource.data.videoLink.size() <= 1000
+        && request.resource.data.videoLink.matches('https://.*')
         && request.resource.data.createdAt == request.time;
     }
 

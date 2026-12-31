@@ -42,10 +42,10 @@ import { withBase } from '../lib/site';
 
   <section class="careers-apply" id="apply">
     <h2>How to apply</h2>
-    <p>Fill in the form below, upload your resume, and instead of a cover letter, upload a <strong>30-second video</strong> of yourself explaining your experience and why you want to join Airways Record. Keep it simple: speak to the camera, tell us who you are, what you have written, and what you love about aviation.</p>
+    <p>Fill in the form below. Put your resume and, instead of a cover letter, a <strong>30-second video</strong> in Google Drive or WeTransfer and paste the links. In the video, explain your experience and why you want to join Airways Record. Keep it simple: speak to the camera, tell us who you are, what you have written, and what you love about aviation.</p>
     <ul>
-      <li>Resume: PDF or DOC, maximum 5 MB.</li>
-      <li>Video: MP4, WebM or MOV, about 30 seconds (maximum 35 seconds), maximum 50 MB.</li>
+      <li>Resume link: Google Drive or WeTransfer. Set sharing to <strong>anyone with the link</strong> can view.</li>
+      <li>Video link: Google Drive, WeTransfer or an unlisted YouTube video, maximum 30 seconds. Set sharing to <strong>anyone with the link</strong> can view.</li>
       <li>Portfolio links: links to published articles, ideally aviation or travel.</li>
     </ul>
 
@@ -71,28 +71,29 @@ import { withBase } from '../lib/site';
         <textarea name="experience" rows="5" maxlength="4000" required placeholder="Tell us about your writing experience and your knowledge of aviation and travel"></textarea>
       </label>
       <label>
-        <span>Resume (PDF or DOC, max 5 MB)</span>
-        <input type="file" name="resume" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+        <span>Resume link</span>
+        <input type="url" name="resumeLink" inputmode="url" maxlength="1000" required placeholder="Google Drive or WeTransfer link" />
+        <small class="careers-hint">Upload your resume to Google Drive or WeTransfer, set it to anyone with the link can view, then paste the link here.</small>
       </label>
       <label>
-        <span>30-second video (MP4, WebM or MOV, max 50 MB)</span>
-        <input type="file" name="video" accept=".mp4,.webm,.mov,video/mp4,video/webm,video/quicktime" required />
-        <small class="careers-hint" data-video-hint>Explain your experience and why you want to join Airways Record. About 30 seconds, no cover letter needed.</small>
+        <span>30-second video link</span>
+        <input type="url" name="videoLink" inputmode="url" maxlength="1000" required placeholder="Google Drive, WeTransfer or unlisted YouTube link" />
+        <small class="careers-hint">Maximum 30 seconds. Explain your experience and why you want to join Airways Record. No cover letter needed. Set sharing to anyone with the link can view.</small>
       </label>
       <label class="careers-consent">
         <input type="checkbox" name="consent" required />
-        <span>I agree that Airways Record may store and use my application, resume and video to consider me for this role. See our <a href={withBase('/privacy/')}>Privacy</a> page.</span>
+        <span>I agree that Airways Record may store and use my application and the resume and video links I provide to consider me for this role. See our <a href={withBase('/privacy/')}>Privacy</a> page.</span>
       </label>
       <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="careers-honeypot" />
       <button class="button primary careers-submit" type="submit" data-careers-submit>Submit application</button>
       <p class="comments-error" data-careers-error role="alert" hidden></p>
       <p class="comments-status" data-careers-status role="status" hidden></p>
       <div class="careers-fallback" data-careers-fallback hidden>
-        <p><strong>Your application has not been received yet.</strong> Online upload is unavailable right now, so please email your resume and your 30-second video to <a href="mailto:airlinejournal@gmail.com">airlinejournal@gmail.com</a>. Use the button below: it opens an email with your details filled in. Attach both files before you send it.</p>
+        <p><strong>Your application has not been received yet.</strong> Online submission is unavailable right now, so please email your application, including your resume link and 30-second video link, to <a href="mailto:airlinejournal@gmail.com">airlinejournal@gmail.com</a>. Use the button below: it opens an email with your details and links filled in.</p>
         <a class="button primary" href="mailto:airlinejournal@gmail.com" data-careers-mailto>Email my application</a>
       </div>
     </form>
-    <p>Prefer email? Send your resume and 30-second video to <a href="mailto:airlinejournal@gmail.com">airlinejournal@gmail.com</a> with the subject “Freelance Content Writer application”.</p>
+    <p>Prefer email? Send your resume link and 30-second video link to <a href="mailto:airlinejournal@gmail.com">airlinejournal@gmail.com</a> with the subject “Freelance Content Writer application”.</p>
   </section>
   <script>
     import('../scripts/careers.ts').then((mod) => mod.initCareers());
