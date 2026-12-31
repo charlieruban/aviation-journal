@@ -1,0 +1,21 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
+---
+<PageLayout title="Editorial Policy" description="Airways Record editorial standards: accuracy, independence, corrections and sponsored content." path="/editorial-policy/">
+  <p class="lede">Every airline story matters, and every fact in it matters.</p>
+  <h2>Accuracy</h2>
+  <p>We check names, numbers, dates, routes and aircraft types before publishing, preserve uncertainty where facts are not confirmed, and prefer being right to being first. Serious safety and military claims need confirmation before we publish them as fact.</p>
+  <h2>Independence</h2>
+  <p>Airways Record is independent. Advertisers, sponsors and companies we cover do not decide what we publish, how we report it, or what conclusions we reach. Advertising never buys editorial coverage.</p>
+  <h2>Original reporting and sources</h2>
+  <p>We write in our own words and do not copy other publications. We keep source records in our editorial system for checking and accountability. Images are used only where the licence allows or where they are supplied to us, with credit shown.</p>
+  <h2>Corrections</h2>
+  <p>When we get something wrong, we correct it openly. Tell us through the <a href={withBase('/corrections/')}>Corrections</a> page and we will review it promptly.</p>
+  <h2>Sponsored content and affiliate links</h2>
+  <p>Sponsored articles are always labelled Sponsored Content wherever they appear. Affiliate links carry a clear disclosure in the article. Advertisements are labelled Advertisement.</p>
+  <h2>Reviews and Premium</h2>
+  <p>Reviews reflect the writer's own experience and are labelled as reviews. Premium reports are written to the same accuracy and independence standards as our free reporting.</p>
+  <h2>Comments</h2>
+  <p>Readers with an account can comment. Comments must be lawful and respectful; we may remove comments that break our <a href={withBase('/terms/')}>Terms</a>.</p>
+</PageLayout>

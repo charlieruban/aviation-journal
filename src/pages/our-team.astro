@@ -1,0 +1,15 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
+---
+<PageLayout title="Our Team" description="The people behind Airways Record, independent global aviation journalism." path="/our-team/">
+  <p class="lede">Every airline story matters.</p>
+  <p>Airways Record is an independent global aviation news publication, established in 2026. We report on airlines, airports, aircraft, routes, fleet, business, safety, technology, cargo, military aviation and analysis, in clear English for readers around the world.</p>
+  <h2>How we work</h2>
+  <p>Our editorial work is led by Airways Record. Articles are researched, written and checked to the standards in our <a href={withBase('/editorial-policy/')}>Editorial Policy</a>: accuracy before speed, independence from advertisers, original reporting in our own words, and open corrections when we get something wrong.</p>
+  <p>Named contributors are credited on the articles they write, including Premium reports and reviews. Ordinary news articles are published under the Airways Record byline.</p>
+  <h2>Join us</h2>
+  <p>We are growing. We are currently looking for a freelance content writer with strong knowledge of the travel industry and the aviation industry.</p>
+  <p><a class="button primary" href={withBase('/careers/')}>See the freelance writer opening</a></p>
+  <p>For editorial enquiries, contact us through the <a href={withBase('/contact/')}>Contact</a> page. For media enquiries, see <a href={withBase('/press/')}>Press</a>.</p>
+</PageLayout>

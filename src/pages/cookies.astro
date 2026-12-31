@@ -1,0 +1,15 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
+---
+<PageLayout title="Cookies" description="How Airways Record uses cookies and local storage, and how to control them." path="/cookies/">
+  <p>This page explains the cookies and similar storage Airways Record uses. Read it with our <a href={withBase('/privacy/')}>Privacy</a> page.</p>
+  <h2>Essential storage</h2>
+  <p>Your saved stories, light or dark theme choice and cookie consent choice are stored in your browser using local storage, so the site remembers them on your device. Account sign-in uses Google Firebase, which stores sign-in information in your browser so you stay signed in.</p>
+  <h2>Analytics cookies</h2>
+  <p>Google Analytics 4 cookies load only after you accept them in the consent banner. If you reject, Google Analytics does not load. Analytics helps us understand, in aggregate, how many people read Airways Record and which stories are popular.</p>
+  <h2>Advertising cookies</h2>
+  <p>Google AdSense code is present so Google can verify the site and, once approved and switched on, serve advertisements labelled Advertisement. Google and its partners may use cookies to serve and measure advertisements, including personalised advertising, under Google's own policies.</p>
+  <h2>Your choices</h2>
+  <p>You can accept or reject analytics in the consent banner, clear cookies and local storage in your browser settings, and manage advertising personalisation in Google's advertising settings. Clearing storage will remove saved stories and theme choice from that browser and sign you out.</p>
+</PageLayout>

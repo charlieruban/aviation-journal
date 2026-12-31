@@ -1,0 +1,16 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE, withBase } from '../lib/site';
+---
+<PageLayout title="Press" description="Media and press enquiries for Airways Record." path="/press/">
+  <p class="lede">Every airline story matters.</p>
+  <p><strong>Airways Record</strong> is an independent global aviation news publication, established in 2026. Always use the full name Airways Record, never shortened. Our tagline is “Every airline story matters.”</p>
+  <h2>Media enquiries</h2>
+  <p>Journalists, broadcasters and researchers can contact Airways Record for comment, background, corrections and permission requests.</p>
+  <p><a class="button primary" href={`mailto:${SITE.contactEmail}?subject=${encodeURIComponent('Press enquiry for Airways Record')}`}>Email a press enquiry</a></p>
+  <p>Or write to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. Please include your name, publication, deadline and what you need.</p>
+  <h2>Press releases</h2>
+  <p>Airlines, airports, manufacturers and aviation companies can send press releases and story tips to the same address. Sending a release does not guarantee coverage, and editorial decisions are independent of advertising. Paid placements are labelled Sponsored Content; see <a href={withBase('/advertise/')}>Advertise With Us</a> and the <a href={withBase('/media-kit/')}>Media Kit</a>.</p>
+  <h2>Corrections</h2>
+  <p>If you spot an error, tell us through the <a href={withBase('/corrections/')}>Corrections</a> page. We correct mistakes openly.</p>
+</PageLayout>

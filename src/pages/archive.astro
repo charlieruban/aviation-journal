@@ -1,0 +1,50 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { getPublishedArticles, articlePath } from '../lib/articles';
+import { withBase } from '../lib/site';
+const articles = await getPublishedArticles();
+const groups = new Map<string, typeof articles>();
+for (const article of articles) {
+  const key = article.data.publishedAt.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  groups.set(key, [...(groups.get(key) || []), article]);
+}
+const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<PageLayout title="Archive" description="Every Airways Record article, organised by month and year." path="/archive/">
+  <p>Every Airways Record story, newest first. Use search to find a headline, airline, airport or aircraft.</p>
+  <div class="archive-search">
+    <label class="sr-only" for="archive-search">Search the archive</label>
+    <input id="archive-search" type="search" placeholder="Search the archive" data-archive-search />
+  </div>
+  <p data-archive-empty hidden>No stories match your search.</p>
+  {[...groups.entries()].map(([month, items]) => (
+    <section class="archive-month" data-archive-month>
+      <h2>{month}</h2>
+      <ul class="archive-list">
+        {items.map((article) => (
+          <li data-archive-item data-search={`${article.data.title} ${article.data.category} ${article.data.countries.join(' ')} ${article.data.tags.join(' ')}`.toLowerCase()}>
+            <a href={withBase(articlePath(article))}>{article.data.title}</a>
+            <time datetime={article.data.publishedAt.toISOString()}>{fmt(article.data.publishedAt)} · {article.data.category}</time>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <script>
+    const input = document.querySelector<HTMLInputElement>('[data-archive-search]');
+    const empty = document.querySelector<HTMLElement>('[data-archive-empty]');
+    input?.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      let visible = 0;
+      document.querySelectorAll<HTMLElement>('[data-archive-item]').forEach((item) => {
+        const show = !q || (item.dataset.search || '').includes(q);
+        item.hidden = !show;
+        if (show) visible++;
+      });
+      document.querySelectorAll<HTMLElement>('[data-archive-month]').forEach((month) => {
+        month.hidden = !month.querySelector('[data-archive-item]:not([hidden])');
+      });
+      if (empty) empty.hidden = visible !== 0;
+    });
+  </script>
+</PageLayout>

@@ -1,0 +1,32 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE, withBase } from '../lib/site';
+const subject = encodeURIComponent('Media kit request for Airways Record');
+const body = encodeURIComponent(['Company name:','Contact person:','Business email:','Company website:','Industry:','Advertising budget:','Preferred placement:','Campaign duration:','Target audience:','Additional requirements:'].join('\n'));
+const href = `mailto:${SITE.contactEmail}?subject=${subject}&body=${body}`;
+---
+<PageLayout title="Media Kit" description="Airways Record advertising formats, dimensions and media kit information." path="/media-kit/">
+  <p class="lede">Reach readers who follow global aviation.</p>
+  <p>Airways Record is an independent global aviation news publication covering airlines, airports, aircraft, routes, fleet, business, safety, technology, cargo, military aviation and analysis. Our readers include aviation enthusiasts, airline and airport professionals, pilots, engineers, executives, investors and travellers.</p>
+  <h2>Audience figures</h2>
+  <p>We only share audience figures taken from verified analytics, and current figures are available on request. We never invent audience statistics. Contact us and we will send the current verified pack.</p>
+  <h2>Display formats and dimensions</h2>
+  <ul>
+    <li>Leaderboard: 728 × 90</li>
+    <li>Mobile banner: 320 × 50</li>
+    <li>Large mobile banner: 320 × 100</li>
+    <li>Medium rectangle: 300 × 250</li>
+    <li>Large rectangle: 336 × 280</li>
+    <li>Half page: 300 × 600</li>
+    <li>Billboard: 970 × 250</li>
+  </ul>
+  <p>Placements include the homepage, between homepage sections, category pages, below article headlines, within articles, at the end of articles, the footer and mobile positions. Supply JPG, PNG, GIF or HTML5, ideally at twice the display size for sharp screens, and keep each file under 150 KB where possible.</p>
+  <h2>Sponsored content and press releases</h2>
+  <p>Sponsored articles and branded features use a 1200 × 630 image and are always labelled Sponsored Content. Newsletter sponsorship uses a 600 × 200 banner. Video can be supplied at 640 × 360, or 720 × 1280 for vertical placements.</p>
+  <h2>Request the media kit</h2>
+  <p>Email us with your company, campaign, budget, preferred placement and dates, and we will send the current media kit and rate card.</p>
+  <p><a class="button primary" href={href}>Request the media kit</a></p>
+  <p>Or write to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. See also <a href={withBase('/advertise/')}>Advertise With Us</a>.</p>
+  <h2>Standards</h2>
+  <p>Advertising never buys editorial coverage. Advertisements are labelled Advertisement, sponsored articles are labelled Sponsored Content, and affiliate links carry a clear disclosure.</p>
+</PageLayout>
