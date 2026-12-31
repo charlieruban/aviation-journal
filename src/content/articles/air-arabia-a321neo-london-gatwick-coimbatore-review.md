@@ -21,7 +21,7 @@ tags:
   - "Airbus A321neo"
   - "India"
 sourceName: "Airways Record"
-sourceUrl: "https://charlieruban.github.io/aviation-journal/article/air-arabia-a321neo-london-gatwick-coimbatore-review/"
+sourceUrl: "https://airwaysrecord.com/article/air-arabia-a321neo-london-gatwick-coimbatore-review/"
 sourcePublishedAt: "2026-12-30T20:46:00Z"
 publishedAt: "2026-12-30T20:46:00Z"
 author: "Airways Record"

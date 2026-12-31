@@ -20,7 +20,7 @@ tags:
   - "GPS spoofing"
   - "British Airways"
 sourceName: "Airways Record Premium"
-sourceUrl: "https://charlieruban.github.io/aviation-journal/article/russia-suspected-gps-spoofing-british-airlines/"
+sourceUrl: "https://airwaysrecord.com/article/russia-suspected-gps-spoofing-british-airlines/"
 sourcePublishedAt: "2026-12-30T21:23:00Z"
 publishedAt: "2026-12-30T21:23:00Z"
 author: "Crischellyn Abayon"

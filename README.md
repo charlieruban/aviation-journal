@@ -35,7 +35,7 @@ Edit `site.config.json` before launch:
 
 ```json
 {
-  "siteUrl": "https://your-real-domain.example",
+  "siteUrl": "https://airwaysrecord.com",
   "basePath": "/",
   "facebookUrl": "https://www.facebook.com/your-real-page",
   "contactEmail": "you@example.com",
@@ -46,7 +46,7 @@ Edit `site.config.json` before launch:
 Rules:
 
 - `siteUrl` is the single source for canonical URLs, Open Graph URLs, RSS, robots and the sitemap.
-- For a GitHub project page, the deploy workflow supplies `SITE_URL` and `BASE_PATH` from GitHub Pages settings.
+- Production domain is https://airwaysrecord.com (`public/CNAME`). Deploy workflow pins `SITE_URL=https://airwaysrecord.com` and `BASE_PATH=/`. GitHub repository Settings → Pages → Custom domain must be `airwaysrecord.com`, with Enforce HTTPS enabled after the certificate is issued.
 - `facebookUrl` must be the real Aviation Journal Facebook Page URL. Leave it blank until known.
 - `contactEmail` must be a real monitored email address. Leave it blank until known.
 - `gaMeasurementId` must be a real Google Analytics 4 ID such as `G-XXXXXXXXXX`, or blank. Blank means no analytics script loads. A real ID loads GA4 exactly once in the base layout.
