@@ -27,7 +27,7 @@ export function withBase(path: string): string {
 }
 
 export function absoluteUrl(path: string, site: URL | undefined): string {
-  const origin = site?.toString() || SITE.siteUrl;
+  const origin = SITE.siteUrl;
   return new URL(withBase(path), origin).toString();
 }
 
