@@ -13,7 +13,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
 import { formatDateTime, relativeTime } from '../../lib/format';
 import { SITE, absoluteUrl, slugify, withBase } from '../../lib/site';
-import { linkify } from '../../lib/entities';
+import { linkify, ENTITIES, entityPath, entityMentionedIn } from '../../lib/entities';
 import { countWords, isLongFormArticle } from '../../lib/editorial.mjs';
 import { parseArticleBody } from '../../lib/articleBody';
 
@@ -44,21 +44,41 @@ const breadcrumbData = {
     { '@type': 'ListItem', position: 3, name: d.title, item: absoluteUrl(path, Astro.site) }
   ]
 };
+// AEO: entities named in the headline/standfirst/summary/key facts become
+// schema.org about/mentions with links to their Airways Record profiles, so
+// search engines and AI assistants can resolve exactly who/what the story is
+// about. The standfirst is the answer-first summary; speakable points voice
+// assistants at it and the key facts box.
+const schemaText = [d.title, d.standfirst, d.summary, ...d.keyFacts].join(' ');
+const schemaTypeFor = (type: string) => type === 'airline' ? 'Airline' : type === 'airport' ? 'Airport' : type === 'aircraft' ? 'Product' : 'Organization';
+const mentionedEntities = ENTITIES.filter((entity) => entityMentionedIn(entity, schemaText)).slice(0, 12)
+  .map((entity) => ({ '@type': schemaTypeFor(entity.type), name: entity.name, url: absoluteUrl(entityPath(entity), Astro.site) }));
 const articleData = d.status === 'published' ? {
   '@context': 'https://schema.org', '@type': 'NewsArticle',
+  '@id': `${absoluteUrl(path, Astro.site)}#article`,
+  url: absoluteUrl(path, Astro.site),
   headline: d.title,
+  alternativeHeadline: d.standfirst,
   description: d.standfirst,
+  abstract: d.summary,
   datePublished: d.publishedAt.toISOString(),
   dateModified: (d.updatedAt || d.publishedAt).toISOString(),
-  author: (d.author && d.author !== 'Airways Record' && d.author !== 'Aviation Journal') ? { '@type': 'Person', name: d.author } : { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
-  publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/android-chrome-512x512.png', Astro.site) } },
+  author: (d.author && d.author !== 'Airways Record' && d.author !== 'Aviation Journal') ? { '@type': 'Person', name: d.author, url: absoluteUrl('/about/', Astro.site) } : { '@type': 'Organization', '@id': `${absoluteUrl('/', Astro.site)}#organization`, name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
+  publisher: { '@type': 'Organization', '@id': `${absoluteUrl('/', Astro.site)}#organization`, name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/android-chrome-512x512.png', Astro.site), width: 512, height: 512 } },
+  isPartOf: { '@id': `${absoluteUrl('/', Astro.site)}#website` },
   inLanguage: 'en-GB',
   isAccessibleForFree: !(d.access === 'premium' || d.access === 'corporate'),
   wordCount: isLongFormArticle({ ...d, publishedAt: d.publishedAt.toISOString() }) ? countWords(article.body || '') : d.summary.split(/\s+/).length,
-  mainEntityOfPage: absoluteUrl(path, Astro.site),
+  mainEntityOfPage: { '@type': 'WebPage', '@id': absoluteUrl(path, Astro.site) },
   articleSection: d.category,
   keywords: d.tags.join(', '),
-  ...(d.image ? { image: [absoluteUrl(d.image.src, Astro.site)] } : {})
+  ...(mentionedEntities.length ? { about: mentionedEntities.slice(0, 4), mentions: mentionedEntities } : {}),
+  ...(d.countries?.length ? { spatialCoverage: d.countries.map((name: string) => ({ '@type': 'Place', name })) } : {}),
+  speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-standfirst', '.key-facts'] },
+  ...(d.image ? {
+    image: [{ '@type': 'ImageObject', url: d.image.src.startsWith('http') ? d.image.src : absoluteUrl(d.image.src, Astro.site), caption: d.image.alt, creditText: d.image.credit, copyrightNotice: d.image.licence }],
+    thumbnailUrl: d.image.src.startsWith('http') ? d.image.src : absoluteUrl(d.image.src, Astro.site)
+  } : {})
 } : null;
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
 const isPaid = d.access === 'premium' || d.access === 'corporate';
@@ -120,7 +140,7 @@ const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2)
 
     {d.image && (
       <figure class="article-image">
-        <img src={imageSrc} alt={d.image.alt} width="1600" height="900" loading="lazy" decoding="async" />
+        <img src={imageSrc} alt={d.image.alt} width="1600" height="900" fetchpriority="high" decoding="async" />
         <figcaption class="article-caption">Image: {d.image.credit}. Licence: {d.image.licence}.</figcaption>
       </figure>
     )}

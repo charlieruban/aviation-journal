@@ -31,7 +31,7 @@ const ogImage = image ? (image.startsWith('http') ? image : absoluteUrl(image, A
 const gaId = SITE.gaMeasurementId.trim();
 const siteSchema = [
   { '@context': 'https://schema.org', '@type': 'Organization', '@id': `${absoluteUrl('/', Astro.site)}#organization`, name: SITE.name, url: absoluteUrl('/', Astro.site), logo: absoluteUrl('/android-chrome-512x512.png', Astro.site), description: SITE.description, ...(SITE.facebookUrl ? { sameAs: [SITE.facebookUrl] } : {}) },
-  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${absoluteUrl('/', Astro.site)}#website`, name: SITE.name, alternateName: 'Airways Record', url: absoluteUrl('/', Astro.site), description: SITE.description, inLanguage: 'en-GB', publisher: { '@id': `${absoluteUrl('/', Astro.site)}#organization` } }
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${absoluteUrl('/', Astro.site)}#website`, name: SITE.name, alternateName: 'Airways Record', url: absoluteUrl('/', Astro.site), description: SITE.description, inLanguage: 'en-GB', publisher: { '@id': `${absoluteUrl('/', Astro.site)}#organization` }, potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${absoluteUrl('/search/', Astro.site)}?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } }
 ];
 const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [])];
 ---
@@ -59,16 +59,13 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
     {modifiedAt && <meta property="article:modified_time" content={modifiedAt.toISOString()} />}
     {section && <meta property="article:section" content={section} />}
     {tags.map((tag) => <meta property="article:tag" content={tag} />)}
-    <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content={imageAlt || fullTitle} />
-    <meta property="og:site_name" content={SITE.name} />
     <meta property="og:type" content={ogType} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={imageAlt || fullTitle} />
+    {tags.length > 0 && <meta name="news_keywords" content={tags.join(', ')} />}
     <meta name="theme-color" content="#0b6fc4" />
     <link rel="icon" href={withBase('/favicon.ico')} sizes="48x48" />
     <link rel="icon" href={withBase('/favicon-48x48.png')} type="image/png" sizes="48x48" />
