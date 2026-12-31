@@ -1,9 +1,48 @@
 import { linkify } from './entities';
 
 export interface ArticleBlock {
-  type: 'heading' | 'subheading' | 'paragraph' | 'list' | 'quote';
+  type: 'heading' | 'subheading' | 'paragraph' | 'list' | 'quote' | 'image';
   html?: string;
   items?: string[];
+  src?: string;
+  alt?: string;
+  caption?: string;
+}
+
+function escapeHtml(text: string): string {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/** Only https or site-local image paths; relative ../../images/... normalises to /images/... */
+function safeImageSrc(raw: string): string | null {
+  const src = raw.trim();
+  if (/^https:\/\/[^\s"'<>]+$/i.test(src)) return src;
+  const local = src.replace(/^(?:\.\.\/)+/, '/').replace(/^\.\//, '/');
+  if (/^\/[A-Za-z0-9._~%/-]+$/.test(local) && !local.includes('..')) return local;
+  return null;
+}
+
+function attr(tag: string, name: string): string {
+  const m = tag.match(new RegExp(`${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i'));
+  return (m?.[1] ?? m?.[2] ?? '').trim();
+}
+
+/** Safe <figure><img><figcaption> or markdown ![alt](src) image block, else null. */
+function parseImageBlock(text: string): ArticleBlock | null {
+  const md = text.match(/^!\[([^\]]*)\]\(([^)\s]+)\)(?:\s*\n\s*\*([^*]+)\*)?$/);
+  if (md) {
+    const src = safeImageSrc(md[2]);
+    if (!src) return null;
+    return { type: 'image', src, alt: escapeHtml(md[1].trim()), caption: md[3] ? escapeHtml(md[3].trim()) : undefined };
+  }
+  if (!/^<(figure|img)\b/i.test(text)) return null;
+  const img = text.match(/<img\b[^>]*>/i)?.[0];
+  if (!img) return null;
+  const src = safeImageSrc(attr(img, 'src'));
+  if (!src) return null;
+  const captionRaw = text.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1] ?? '';
+  const caption = captionRaw.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  return { type: 'image', src, alt: escapeHtml(attr(img, 'alt')), caption: caption ? escapeHtml(caption) : undefined };
 }
 
 function inline(text: string, used: Set<string>): string {
@@ -34,7 +73,10 @@ export function parseArticleBody(body: string, used: Set<string>): ArticleBlock[
   for (const chunk of body.split(/\n\s*\n/)) {
     const text = chunk.trim();
     if (!text) continue;
-    if (text.startsWith('### ')) {
+    const image = parseImageBlock(text);
+    if (image) {
+      blocks.push(image);
+    } else if (text.startsWith('### ')) {
       blocks.push({ type: 'subheading', html: inline(text.slice(4).trim(), used) });
     } else if (text.startsWith('## ')) {
       blocks.push({ type: 'heading', html: inline(text.slice(3).trim(), used) });

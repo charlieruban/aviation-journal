@@ -158,6 +158,12 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
         : block.type === 'subheading' ? <h3 set:html={block.html}></h3>
         : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
         : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
+        : block.type === 'image' ? (
+          <figure class="article-inline-image">
+            <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
+            {block.caption && <figcaption set:html={block.caption}></figcaption>}
+          </figure>
+        )
         : <p set:html={block.html}></p>
       ))}
     </div>
@@ -170,6 +176,12 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
         : block.type === 'subheading' ? <h3 set:html={block.html}></h3>
         : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
         : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
+        : block.type === 'image' ? (
+          <figure class="article-inline-image">
+            <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
+            {block.caption && <figcaption set:html={block.caption}></figcaption>}
+          </figure>
+        )
         : <p set:html={block.html}></p>
       ))}
     </div>
