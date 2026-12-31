@@ -26,16 +26,14 @@ document.querySelectorAll<HTMLElement>('[data-relative-time]').forEach((el) => {
 
 const themeButton = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
 function syncThemeButton() {
-  const dark = document.documentElement.dataset.theme === 'dark' ||
-    (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+  const dark = document.documentElement.dataset.theme === 'dark';
   themeButton?.setAttribute('aria-pressed', String(dark));
   const label = themeButton?.querySelector('[data-theme-label]');
   if (label) label.textContent = dark ? 'Light' : 'Dark';
 }
 syncThemeButton();
 themeButton?.addEventListener('click', () => {
-  const dark = document.documentElement.dataset.theme === 'dark' ||
-    (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+  const dark = document.documentElement.dataset.theme === 'dark';
   const next = dark ? 'light' : 'dark';
   document.documentElement.dataset.theme = next;
   try { localStorage.setItem('aviation-journal-theme', next); } catch {}

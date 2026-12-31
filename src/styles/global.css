@@ -593,7 +593,7 @@ h1,h2,h3,.brand,.card h2,.card h3,.article-shell h1{
 .fleet-table tbody tr:nth-child(even) td{background:#f2f6fc}
 .fleet-table-total td{background:#e3edff!important}
 .fleet-stats dt{white-space:nowrap}
-@media (prefers-color-scheme:dark){.fleet-table tbody tr:nth-child(even) td{background:#1d2534}.fleet-table-total td{background:#24365c!important}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fleet-table tbody tr:nth-child(even) td{background:#1d2534}:root:not([data-theme="light"]) .fleet-table-total td{background:#24365c!important}}
 html[data-theme="dark"] .fleet-table tbody tr:nth-child(even) td{background:#1d2534}
 html[data-theme="dark"] .fleet-table-total td{background:#24365c!important}
 

@@ -36,7 +36,7 @@ const siteSchema = [
 const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [])];
 ---
 <!doctype html>
-<html lang={SITE.language}>
+<html lang={SITE.language} data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -77,8 +77,10 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
     <script is:inline>
       try {
         const saved = localStorage.getItem('aviation-journal-theme');
-        if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
-      } catch {}
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
     </script>
     <style is:inline>
       .site-header{position:sticky!important;top:0!important;z-index:9999!important;background:#fafaf8!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
