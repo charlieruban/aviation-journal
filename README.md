@@ -414,10 +414,14 @@ affiliate disclosure and `rel="sponsored nofollow noopener"` links.
 
 ### Analytics and consent
 
-Set `gaMeasurementId` in `site.config.json` to enable Google Analytics. The
-consent banner appears only when analytics or live ad placements are
-configured; non-essential scripts (Analytics, AdSense, custom creatives) load
-only after the reader accepts. The choice is stored in local storage.
+Google Analytics 4 is installed directly via gtag.js: `gaMeasurementId` in
+`site.config.json` is `G-SGE9EWGG1J`. The consent banner appears because
+analytics is configured; GA4 (`gtag/js?id=G-SGE9EWGG1J` plus `gtag('config',
+...)`) loads only after the reader accepts, and not at all if they reject.
+The choice is stored in local storage. A Google Tag Manager container
+(`GTM-NS6BNK64`) was also supplied but is deliberately not installed, to
+avoid double counting; install GTM instead of, never as well as, the direct
+GA4 tag if tag management is wanted later.
 
 ### Revenue data and Phase 2 backend
 
