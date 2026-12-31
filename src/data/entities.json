@@ -629,6 +629,34 @@
   ]
  },
  {
+  "name": "Aktau International Airport",
+  "slug": "aktau-international-airport",
+  "type": "airport",
+  "aliases": [
+   "Aktau International Airport",
+   "Aktau Airport"
+  ],
+  "founded": "1983, as Shevchenko-Central",
+  "headquarters": "Aktau, Mangystau Region, Kazakhstan",
+  "ceo": "Meruert Zholdybayeva, Director General",
+  "employees": "around 500 to 1,000 people",
+  "fleet": "One passenger terminal and one runway, 11/29, about 3,052 metres long",
+  "locations": "About 21 kilometres north-west of Aktau, serving the Mangystau region",
+  "paragraphs": [
+   "Aktau International Airport is the main air gateway for Aktau and the Mangystau region of western Kazakhstan. The airport lies about 21 kilometres north-west of the city, close to the eastern shore of the Caspian Sea. It serves a region shaped by oil and gas production, shipping and, increasingly, tourism to desert landscapes such as Bozzhyra and Kyzylkup. Its airport code is SCO, a reminder of the city's former name, Shevchenko, and its ICAO code is UATE.",
+   "The airport opened in 1983 as Shevchenko-Central. Aktau itself was a Soviet-era industrial city built to support uranium mining and later oil production on the Mangystau peninsula. After Kazakhstan became independent, the city regained the name Aktau in 1991, but the airport kept the SCO code. In November 1996, Aktau International Airport Joint Stock Company was established to operate the airport. Growth in Caspian oil activity increased both passenger traffic and the need to move equipment quickly, which put pressure on the original terminal and airfield.",
+   "A major rebuilding followed in the late 2000s. In 2007 the airport was placed under a long-term concession arrangement linked to construction of a new passenger terminal. The terminal was completed in 2009, with capacity of about 450 passengers an hour and a total area of around 13,400 square metres, including VIP and CIP halls. The runway and apron were also rebuilt and lighting was upgraded. The airport has one passenger terminal and one runway, designated 11/29, about 3,052 metres long, which is long enough for large widebody and heavy cargo aircraft.",
+   "Passenger traffic passed one million a year before the pandemic, with 1,023,900 passengers recorded in 2018. That made Aktau one of the busiest airports in Kazakhstan, behind the larger gateways at Almaty and Astana. Domestic routes link Aktau with other Kazakh cities, including Atyrau, Almaty and Astana, while international services connect the region with destinations in the Caucasus, Turkey, Russia and the Middle East. SCAT Airlines has used Aktau as an important base, and Kazakh carriers including Air Astana and FlyArystan also serve the airport.",
+   "Cargo is a significant part of the airport's role. Mangystau's oil and gas fields, Caspian ports and industrial sites generate demand for equipment, spare parts and project freight that cannot always wait for road or sea transport. The airport's long runway and open land around it have also made it a focus for plans to develop air cargo between Europe and Asia. In 2026 the airport received European Union aviation security validation for cargo operations, and a large expansion including cargo, maintenance and training facilities has been proposed for construction from 2027.",
+   "On 25 December 2024, Azerbaijan Airlines flight 8243, an Embraer 190 flying from Baku to Grozny, crashed near Aktau while attempting an emergency landing. Twenty-nine of the 67 people on board survived. The accident brought international attention to the airport and to the emergency response in Mangystau. Investigations into the circumstances have continued since the crash.",
+   "In December 2026, flydubai began nonstop flights between Dubai and Aktau, giving western Kazakhstan a direct link to the United Arab Emirates and onward connections through Dubai. The service operates twice a week. For an airport built for Soviet industry and shaped by oil traffic, the route adds a new international connection and underlines Aktau's position as the principal air gateway to Kazakhstan's Caspian coast."
+  ],
+  "sourceUrls": [
+   "https://en.wikipedia.org/wiki/Aktau_International_Airport",
+   "https://www.gov.kz/article/625?lang=en"
+  ]
+ },
+ {
   "name": "Alaska Airlines",
   "slug": "alaska-airlines",
   "type": "airline",
