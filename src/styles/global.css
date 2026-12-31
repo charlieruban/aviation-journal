@@ -981,3 +981,27 @@ main>.comments+.split-signup{margin-top:28px}
   .comments{padding:18px 15px;border-radius:14px}
   .comments-auth-actions .button{flex:1 1 auto}
 }
+
+/* Image captions: clearly subtle (Ventus, 2026-12-31) */
+.article-body figure.article-inline-image,
+.long-form-body figure.article-inline-image,
+.review-body figure,
+.article-body figure.article-image{margin:20px 0}
+.article-body figure.article-inline-image>figcaption,
+.long-form-body figure.article-inline-image>figcaption,
+.review-body figure>figcaption,
+.article-body figure.article-image>figcaption,
+.article-body figcaption{font-family:var(--sans);font-size:.78rem!important;line-height:1.4!important;font-style:normal!important;font-weight:400!important;color:#6b7280!important;margin:4px 0 0!important;padding:0}
+.article-body figcaption em,.article-body figcaption i{font-style:normal!important;font-size:inherit!important;color:inherit!important}
+.article-body figure.article-inline-image+p:has(>em:only-child),
+.long-form-body figure.article-inline-image+p:has(>em:only-child),
+.review-body figure+p:has(>em:only-child){font-size:.78rem!important;line-height:1.4!important;color:#6b7280!important;margin:-16px 0 20px!important}
+.article-body figure.article-inline-image+p:has(>em:only-child)>em,
+.long-form-body figure.article-inline-image+p:has(>em:only-child)>em,
+.review-body figure+p:has(>em:only-child)>em{font-style:normal!important}
+:root[data-theme="dark"] .article-body figcaption,
+:root[data-theme="dark"] .article-body figure.article-inline-image+p:has(>em:only-child),
+:root[data-theme="dark"] .long-form-body figure.article-inline-image+p:has(>em:only-child),
+:root[data-theme="dark"] .review-body figure+p:has(>em:only-child){color:#9aa3b2!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .article-body figcaption,:root:not([data-theme="light"]) .article-body figure.article-inline-image+p:has(>em:only-child),:root:not([data-theme="light"]) .long-form-body figure.article-inline-image+p:has(>em:only-child),:root:not([data-theme="light"]) .review-body figure+p:has(>em:only-child){color:#9aa3b2!important}}
+@media (max-width:560px){.article-body figure.article-inline-image,.long-form-body figure.article-inline-image,.review-body figure{margin:18px 0}}
