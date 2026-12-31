@@ -551,3 +551,13 @@ dashboard are private in Firebase and are not published until added as
 article files. For permanent edits and publishing, update the markdown in
 this repository (Muse does this), or later add a small backend/GitHub
 integration that commits changes securely.
+
+## Image and caption standard
+
+Site-wide for every current and future article (hero, inline, review and
+Premium report): captions are small and subtle, 0.78rem grey, normal style,
+4px below the image, using `article-caption` styling. A markdown image
+followed by an italic-only paragraph is merged by the article parser into a
+figure with that caption. Inline and review images keep their natural aspect
+ratio with no cropping or stretching, centred with rounded corners and a
+sensible maximum height. Only the hero image may use a landscape crop.

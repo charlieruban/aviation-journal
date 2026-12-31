@@ -67,14 +67,31 @@ function inline(text: string, used: Set<string>): string {
   }).join('');
 }
 
+/** Italic-only paragraph directly after an image = its caption (Neos/flydubai pattern). */
+function parseCaptionChunk(text: string): string | null {
+  const m = text.match(/^\*([^*]+)\*$/) ?? text.match(/^_([^_]+)_$/);
+  if (!m) return null;
+  const caption = m[1].replace(/\s+/g, ' ').trim();
+  return caption ? escapeHtml(caption) : null;
+}
+
 /** Parse a long-form markdown body into renderable blocks with entity links. */
 export function parseArticleBody(body: string, used: Set<string>): ArticleBlock[] {
   const blocks: ArticleBlock[] = [];
-  for (const chunk of body.split(/\n\s*\n/)) {
-    const text = chunk.trim();
-    if (!text) continue;
+  const chunks = body.split(/\n\s*\n/).map((c) => c.trim()).filter(Boolean);
+  for (let i = 0; i < chunks.length; i++) {
+    const text = chunks[i];
     const image = parseImageBlock(text);
     if (image) {
+      // Merge a following italic-only caption paragraph into the figure,
+      // so it renders as <figcaption class="article-caption">, not body text.
+      if (!image.caption && i + 1 < chunks.length) {
+        const caption = parseCaptionChunk(chunks[i + 1]);
+        if (caption) {
+          image.caption = caption;
+          i++;
+        }
+      }
       blocks.push(image);
     } else if (text.startsWith('### ')) {
       blocks.push({ type: 'subheading', html: inline(text.slice(4).trim(), used) });

@@ -1005,3 +1005,13 @@ main>.comments+.split-signup{margin-top:28px}
 :root[data-theme="dark"] .review-body figure+p:has(>em:only-child){color:#9aa3b2!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .article-body figcaption,:root:not([data-theme="light"]) .article-body figure.article-inline-image+p:has(>em:only-child),:root:not([data-theme="light"]) .long-form-body figure.article-inline-image+p:has(>em:only-child),:root:not([data-theme="light"]) .review-body figure+p:has(>em:only-child){color:#9aa3b2!important}}
 @media (max-width:560px){.article-body figure.article-inline-image,.long-form-body figure.article-inline-image,.review-body figure{margin:18px 0}}
+
+.article-caption,.review-body figcaption,.premium-full-body figcaption{font-family:var(--sans);font-size:.78rem!important;line-height:1.4!important;font-style:normal!important;font-weight:400!important;color:#6b7280!important;margin:4px 0 0!important;padding:0}
+:root[data-theme="dark"] .article-caption{color:#9aa3b2!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .article-caption{color:#9aa3b2!important}}
+
+/* Inline/review images: natural aspect, never cropped (Ventus, 2026-12-31) */
+.article-body figure.article-inline-image img,.long-form-body figure.article-inline-image img,.review-body figure img,.premium-full-body figure img{width:auto!important;max-width:100%!important;height:auto!important;max-height:78vh;aspect-ratio:auto!important;object-fit:contain!important;display:block;margin:0 auto;border-radius:20px;background:transparent}
+.article-body figure.article-inline-image,.review-body figure,.premium-full-body figure{text-align:center}
+.article-body figure.article-inline-image figcaption,.review-body figure figcaption,.premium-full-body figure figcaption{text-align:left}
+@media (max-width:560px){.article-body figure.article-inline-image img,.review-body figure img,.premium-full-body figure img{border-radius:16px;max-height:72vh}}

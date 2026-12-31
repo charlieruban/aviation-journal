@@ -112,7 +112,7 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
     {d.image && (
       <figure class="article-image">
         <img src={imageSrc} alt={d.image.alt} width="1600" height="900" loading="lazy" decoding="async" />
-        <figcaption>Image: {d.image.credit}. Licence: {d.image.licence}.</figcaption>
+        <figcaption class="article-caption">Image: {d.image.credit}. Licence: {d.image.licence}.</figcaption>
       </figure>
     )}
 
@@ -161,7 +161,7 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
         : block.type === 'image' ? (
           <figure class="article-inline-image">
             <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
-            {block.caption && <figcaption set:html={block.caption}></figcaption>}
+            {block.caption && <figcaption class="article-caption" set:html={block.caption}></figcaption>}
           </figure>
         )
         : <p set:html={block.html}></p>
@@ -179,7 +179,7 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
         : block.type === 'image' ? (
           <figure class="article-inline-image">
             <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
-            {block.caption && <figcaption set:html={block.caption}></figcaption>}
+            {block.caption && <figcaption class="article-caption" set:html={block.caption}></figcaption>}
           </figure>
         )
         : <p set:html={block.html}></p>
