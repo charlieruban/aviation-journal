@@ -3739,5 +3739,32 @@
    "https://en.wikipedia.org/wiki/TUI_Airways",
    "https://simpleflying.com/airline-hackers-breach-booking-system/"
   ]
+ },
+ {
+  "name": "Warsaw Chopin Airport",
+  "slug": "warsaw-chopin-airport",
+  "type": "airport",
+  "aliases": [
+   "Warsaw Chopin Airport",
+   "Chopin Airport"
+  ],
+  "founded": "29 April 1934, as Central Airport at Okecie",
+  "headquarters": "Wlochy district, Warsaw, Poland",
+  "ceo": "Polish Airports (PPL), state operator",
+  "employees": "not publicly disclosed",
+  "fleet": "One passenger terminal and two intersecting runways, 15/33 at 3,690 metres and 11/29 at 2,800 metres",
+  "locations": "About ten kilometres south-west of central Warsaw, serving the Polish capital",
+  "paragraphs": [
+   "Warsaw Chopin Airport is the busiest airport in Poland and the main international gateway to the capital, handling approximately a third of the country's air passenger traffic. It sits in the Wlochy district of Warsaw, about ten kilometres south-west of the city centre, close enough that an underground railway station beneath the terminal connects it directly with the suburban rail network. The airport covers about 834 hectares and is the central hub of LOT Polish Airlines, as well as an operating base for carriers including Enter Air and Wizz Air.",
+   "The airport opened on 29 April 1934 as Central Airport at Okecie, replacing the earlier civilian aerodrome at Mokotow Field as the growing city closed in around it. Land near the village of Okecie had been bought in the 1920s, and President Ignacy Moscicki opened the new airport, which handled more than 10,000 passengers in its first year. For most of its history it was known as Warsaw Okecie Airport, after the neighbourhood where it stands. In 2001 it was renamed for the composer Frederic Chopin, giving the airport the name it carries today.",
+   "Two intersecting asphalt runways serve the airport. The main runway, 15/33, is 3,690 metres long and handles the heaviest long-haul departures, including LOT Polish Airlines Boeing 787 Dreamliners flying to North America and Asia. The second runway, 11/29, is 2,800 metres long. Because the runways cross rather than running in parallel, and because housing and city development surround the site, there is little room to add another runway, which makes terminal and stand capacity central to every expansion debate in Warsaw.",
+   "Passenger numbers have grown sharply in recent years. The airport handled 21.3 million passengers in 2024 and more than 24 million in 2025, then passed 25 million in a single year for the first time on 18 December 2026. International routes account for the great majority of traffic, reflecting both Warsaw's connecting role for LOT Polish Airlines and Poland's large diaspora travelling between the capital and cities across Europe and North America. Cargo volumes have also risen, passing 137,600 tonnes in the first eleven months of 2026.",
+   "That growth has pushed the airport close to its estimated capacity of about 26 million passengers a year. In December 2026 the Mazovian regional governor issued an immediately enforceable permit to expand the passenger terminal, including a new two-storey building and an extended southern pier, with the upgraded terminal designed for 32 to 33 million passengers a year and completion planned for June 2029. A new aircraft apron opened in October 2026 and new security scanners followed, as the operator modernises the airport in phases while flights continue.",
+   "The expansion is a bridge to a larger change. Poland is building Port Polska, a new airport west of Warsaw due to begin operating in 2032 with initial capacity designed for between 34 million and 44 million passengers a year. Until then, Warsaw Chopin Airport must carry the capital's growth on a constrained city site, balancing its role as LOT Polish Airlines hub with the needs of low-cost, charter and cargo operators. Its future after the new airport opens remains a subject of debate, but for now it remains the front door to Poland."
+  ],
+  "sourceUrls": [
+   "https://ceo.com.pl/en/warsaw-chopin-airport-terminal-expansion-permit-21823/",
+   "https://en.wikipedia.org/wiki/Warsaw_Chopin_Airport"
+  ]
  }
 ]
