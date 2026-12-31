@@ -3973,5 +3973,30 @@
   "sourceUrls": [
    "https://onemileatatime.com/news/starlux-airlines-lounges-kaohsiung-taichung/"
   ]
+ },
+ {
+  "name": "XEJet",
+  "slug": "xejet",
+  "type": "airline",
+  "aliases": [
+   "XEJet"
+  ],
+  "founded": "2015",
+  "headquarters": "Lagos, Nigeria",
+  "ceo": "Emmanuel Iza",
+  "employees": "Dozens of people across flight, ground and corporate operations",
+  "fleet": "Bombardier CRJ-200 and Embraer ERJ-145 regional aircraft, plus a Gulfstream G600",
+  "locations": "Murtala Muhammed International Airport, Lagos, Nigeria",
+  "paragraphs": [
+   "XEJet is a Nigerian airline based in Lagos, founded by Emmanuel Iza, who remains its chief executive. The company was registered in April 2015 and spent several years working towards certification before receiving its air operator certificate from the Nigerian Civil Aviation Authority in January 2022. Flight operations began the following month, initially as a charter operator rather than a scheduled airline. From the start, XEJet positioned itself at the premium end of the Nigerian domestic market, offering private charter, aircraft management, maintenance and engineering, catering and aircraft acquisition advice alongside passenger flying.",
+   "The airline's early years were not smooth. In August 2023 the Nigerian Civil Aviation Authority suspended its air transport licence and air operator certificate after the National Insurance Commission could not verify an insurance certificate submitted for one of its Embraer aircraft. XEJet was cleared to resume flying the following month once the paperwork was resolved. The episode underlined how closely small Nigerian carriers are watched on insurance and documentation, and it delayed the airline's move into scheduled services by more than a year while it rebuilt its standing with the regulator.",
+   "In September 2024 the authority approved XEJet for scheduled operations, and in November that year the airline began scheduled flights between Lagos and Abuja, the busiest domestic route in Nigeria. Services were sold under premium and express brands, and the network later grew to include cities such as Gusau and Kano, with an Abuja to Gusau route among the additions. In July 2025 the regulator also allowed the new carrier Enugu Air to begin flights using XEJet's certificate while it completed its own certification, a sign of how far the airline's operating approval had come.",
+   "Before December 2026, XEJet operated eight aircraft: five Bombardier CRJ-200 aircraft, two Embraer ERJ-145 aircraft and a Gulfstream G600 business aircraft. The CRJ-200 and ERJ-145 are small regional types seating about 50 passengers, suited to thinner domestic routes that cannot support the larger Boeing 737 and Airbus A320 family aircraft flown by Nigeria's biggest carriers. The airline had spoken of plans to begin international flights to Saudi Arabia in 2027, which would have been its first step beyond the domestic market, and it employed dozens of people across flight, ground and corporate operations in Lagos and Abuja. Its Lagos base at Murtala Muhammed International Airport placed it alongside Nigeria's largest carriers, while its small aircraft and premium positioning were aimed at business travellers and charter clients who valued frequency and service over the lowest possible fare on domestic routes.",
+   "On 28 December 2026, an XEJet Embraer ERJ-145 registered 5N-BZN crashed on approach to Sam Mbakwe International Cargo Airport near Owerri while positioning empty from Abuja to pick up passengers. All five crew members on board died, four in the crash and the first officer in hospital two days later. XEJet suspended all scheduled flights from 30 December and withdrew its ERJ-145 and CRJ-200 aircraft from service pending an internal safety and operational review, while Nigeria's safety investigation bureau opened a full investigation. The airline's future now depends on the findings of that investigation and on regulatory clearance to restart scheduled flying."
+  ],
+  "sourceUrls": [
+   "https://en.wikipedia.org/wiki/XEJet",
+   "https://simpleflying.com/embraer-erj-145-crash-4-dead-first-officer-survivor/"
+  ]
  }
 ]
