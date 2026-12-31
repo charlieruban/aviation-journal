@@ -4369,5 +4369,37 @@
   "country": "Bangladesh",
   "countryCode": "BD",
   "flag": "🇧🇩"
+ },
+ {
+  "name": "SCAT Airlines",
+  "slug": "scat-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/SCAT-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Kazakhstan",
+  "countryCode": "KZ",
+  "flag": "🇰🇿"
+ },
+ {
+  "name": "Starlux Airlines",
+  "slug": "starlux-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Starlux-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Taiwan",
+  "countryCode": "TW",
+  "flag": "🇹🇼"
  }
 ]
