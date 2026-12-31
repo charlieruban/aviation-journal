@@ -834,6 +834,20 @@ input[type="search"],.search-input{border:2px solid #9db8d2!important;border-rad
   .split-button{width:100%}
 }
 
+/* Mid-article newsletter box: compact, newsletter only, every article */
+.mid-newsletter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--surface-solid);border:1px solid var(--border);border-radius:16px;padding:20px;margin:28px 0;color:var(--text);font-family:var(--sans)}
+.mid-newsletter-eyebrow{display:inline-flex;align-items:center;gap:6px;margin:0;color:var(--accent-strong)}
+.mid-newsletter h2{margin:8px 0 0;font-size:1.2rem;line-height:1.25;letter-spacing:-.015em}
+.mid-newsletter-copy>p:last-child{margin:8px 0 0;color:var(--muted);font-size:.98rem;line-height:1.55}
+.mid-newsletter-action{display:grid;justify-items:center;gap:8px}
+.mid-newsletter-button{width:170px;margin-top:0}
+.mid-newsletter-action p{margin:0;color:var(--muted);font-size:.82rem;line-height:1.4;text-align:center}
+@media (max-width:700px){
+  .mid-newsletter{grid-template-columns:1fr;padding:18px;margin:24px 0}
+  .mid-newsletter-action{justify-items:stretch}
+  .mid-newsletter-button{width:100%}
+}
+
 /* Airline reviews */
 .review-glance{margin-top:22px}
 .review-body h2{font-family:var(--sans);font-size:1.55rem;line-height:1.25;letter-spacing:-.015em;margin:1.7em 0 .65em}

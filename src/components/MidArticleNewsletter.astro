@@ -1,0 +1,19 @@
+---
+import { NEWSLETTER, newsletterConnected } from '../lib/newsletter';
+---
+{NEWSLETTER.enabled && newsletterConnected && (
+  <aside class="mid-newsletter" aria-labelledby="mid-newsletter-heading">
+    <div class="mid-newsletter-copy">
+      <p class="eyebrow mid-newsletter-eyebrow">
+        <svg class="split-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Newsletter
+      </p>
+      <h2 id="mid-newsletter-heading">The weekly briefing, in your inbox</h2>
+      <p>Social feeds come and go. Get the biggest airline, airport, aircraft and fleet stories summarised in one free email every week.</p>
+    </div>
+    <div class="mid-newsletter-action">
+      <a class="split-button mid-newsletter-button" href={NEWSLETTER.landingPageUrl} target="_blank" rel="noopener">Subscribe free</a>
+      <p>Unsubscribe anytime. No spam ever.</p>
+    </div>
+  </aside>
+)}

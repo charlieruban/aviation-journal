@@ -6,6 +6,8 @@ import AdSlot from '../../components/AdSlot.astro';
 import AffiliateBox from '../../components/AffiliateBox.astro';
 import PremiumPaywall from '../../components/PremiumPaywall.astro';
 import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import MidArticleNewsletter from '../../components/MidArticleNewsletter.astro';
+import ArticleBlocks from '../../components/ArticleBlocks.astro';
 import Comments from '../../components/Comments.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../../lib/articles';
@@ -77,6 +79,13 @@ const linkedWhy = linkify(d.whyItMatters, linkedEntities);
 const linkedWhyLong = linkedWhy;
 const teaserParagraphs = linkedParagraphs.slice(0, 2);
 const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3)));
+// Newsletter box after about half the body paragraphs (never after the last block).
+const paragraphBlockIndexes = bodyBlocks
+  .map((block, index) => (block.type === 'paragraph' ? index : -1))
+  .filter((index) => index >= 0);
+const halfParagraph = paragraphBlockIndexes[Math.max(0, Math.ceil(paragraphBlockIndexes.length / 2) - 1)] ?? midBlockIndex;
+const newsletterBlockIndex = Math.min(bodyBlocks.length - 1, Math.max(midBlockIndex, halfParagraph + 1));
+const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2));
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
   ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
@@ -129,6 +138,9 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
             <Content />
           </div>
         </template>
+        <template data-mid-newsletter-template>
+          <MidArticleNewsletter />
+        </template>
       </>
     ) : isReview ? (
       <>
@@ -140,6 +152,9 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
     <div class="article-body review-body">
       <Content />
     </div>
+    <template data-mid-newsletter-template>
+      <MidArticleNewsletter />
+    </template>
 
     <AdSlot placement="article-mid" />
 
@@ -153,37 +168,19 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
     </aside>
 
     <div class="article-body long-form-body">
-      {bodyBlocks.slice(0, midBlockIndex).map((block) => (
-        block.type === 'heading' ? <h2 set:html={block.html}></h2>
-        : block.type === 'subheading' ? <h3 set:html={block.html}></h3>
-        : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
-        : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
-        : block.type === 'image' ? (
-          <figure class="article-inline-image">
-            <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
-            {block.caption && <figcaption class="article-caption" set:html={block.caption}></figcaption>}
-          </figure>
-        )
-        : <p set:html={block.html}></p>
-      ))}
+      <ArticleBlocks blocks={bodyBlocks.slice(0, midBlockIndex)} />
     </div>
 
     <AdSlot placement="article-mid" />
 
     <div class="article-body long-form-body">
-      {bodyBlocks.slice(midBlockIndex).map((block) => (
-        block.type === 'heading' ? <h2 set:html={block.html}></h2>
-        : block.type === 'subheading' ? <h3 set:html={block.html}></h3>
-        : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
-        : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
-        : block.type === 'image' ? (
-          <figure class="article-inline-image">
-            <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
-            {block.caption && <figcaption class="article-caption" set:html={block.caption}></figcaption>}
-          </figure>
-        )
-        : <p set:html={block.html}></p>
-      ))}
+      <ArticleBlocks blocks={bodyBlocks.slice(midBlockIndex, newsletterBlockIndex)} />
+    </div>
+
+    <MidArticleNewsletter />
+
+    <div class="article-body long-form-body">
+      <ArticleBlocks blocks={bodyBlocks.slice(newsletterBlockIndex)} />
     </div>
 
     <section class="why" aria-labelledby="why-heading">
@@ -202,7 +199,13 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
     ) : (
       <>
     <div class="article-body">
-      {linkedParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
+      {linkedParagraphs.slice(0, legacyNewsletterIndex).map((paragraph) => <p set:html={paragraph}></p>)}
+    </div>
+
+    <MidArticleNewsletter />
+
+    <div class="article-body">
+      {linkedParagraphs.slice(legacyNewsletterIndex).map((paragraph) => <p set:html={paragraph}></p>)}
     </div>
 
     <AdSlot placement="article-mid" />
@@ -245,6 +248,32 @@ const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3))
   <Comments slug={d.slug} />
 
   <NewsletterSignup idSuffix="article" compact />
+
+  {(isReview || isPaid) && (
+    <script is:inline>
+      (function () {
+        var template = document.querySelector('[data-mid-newsletter-template]');
+        if (!template) return;
+        function insertMidNewsletter(body) {
+          if (!body || body.querySelector('.mid-newsletter')) return true;
+          var paragraphs = Array.prototype.filter.call(body.children, function (el) {
+            return el.tagName === 'P' && el.textContent.trim().length > 0;
+          });
+          if (!paragraphs.length) return false;
+          var target = paragraphs[Math.max(0, Math.ceil(paragraphs.length / 2) - 1)];
+          var node = template.content.firstElementChild.cloneNode(true);
+          target.after(node);
+          return true;
+        }
+        // Review body is present immediately; Premium full body appears after unlock.
+        if (insertMidNewsletter(document.querySelector('.review-body:not(.premium-full-body)'))) return;
+        var observer = new MutationObserver(function () {
+          if (insertMidNewsletter(document.querySelector('.premium-full-body'))) observer.disconnect();
+        });
+        observer.observe(document.body, { childList: true, subtree: true });
+      })();
+    </script>
+  )}
 
   <script define:vars={{ articleSlug: d.slug }}>
     import('../../scripts/article-overrides.ts').then((mod) => mod.applyArticleOverride(articleSlug));
