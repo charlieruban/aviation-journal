@@ -1015,3 +1015,10 @@ main>.comments+.split-signup{margin-top:28px}
 .article-body figure.article-inline-image,.review-body figure,.premium-full-body figure{text-align:center}
 .article-body figure.article-inline-image figcaption,.review-body figure figcaption,.premium-full-body figure figcaption{text-align:left}
 @media (max-width:560px){.article-body figure.article-inline-image img,.review-body figure img,.premium-full-body figure img{border-radius:16px;max-height:72vh}}
+
+/* Review/report markdown images + italic captions: same standard */
+.review-body p img,.premium-full-body p img,.article-body p>img{width:auto!important;max-width:100%!important;height:auto!important;max-height:78vh;aspect-ratio:auto!important;object-fit:contain!important;display:block;margin:20px auto 4px;border-radius:20px}
+.review-body p:has(>em:only-child),.premium-full-body p:has(>em:only-child){font-size:.78rem!important;line-height:1.4!important;color:#6b7280!important;margin:4px 0 20px!important}
+.review-body p:has(>em:only-child)>em,.premium-full-body p:has(>em:only-child)>em{font-style:normal!important}
+:root[data-theme="dark"] .review-body p:has(>em:only-child),:root[data-theme="dark"] .premium-full-body p:has(>em:only-child){color:#9aa3b2!important}
+@media (max-width:560px){.review-body p img,.premium-full-body p img{border-radius:16px;max-height:72vh}}
