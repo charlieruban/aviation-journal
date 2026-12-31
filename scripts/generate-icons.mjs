@@ -1,7 +1,7 @@
 import sharp from 'sharp';
 import { writeFile } from 'node:fs/promises';
 
-const source = 'public/logo.png';
+const source = 'public/logo.svg';
 const mask = Buffer.from(
   '<svg width="512" height="512"><rect width="512" height="512" rx="115" fill="#fff"/></svg>'
 );
@@ -43,4 +43,4 @@ entries.forEach((size, i) => {
   offset += pngs[size].length;
 });
 await writeFile('public/favicon.ico', Buffer.concat([header, ...entries.map((s) => pngs[s])]));
-console.log('Generated favicon and app icons from public/logo.png');
+console.log('Generated favicon and app icons from public/logo.svg');
