@@ -16,7 +16,7 @@ const all = await getVisibleArticles();
 const stories = all.filter((article) => {
   const d = article.data;
   return d.tags.some((tag) => entityMentionedIn(entity, tag)) ||
-    entityMentionedIn(entity, `${d.title} ${d.standfirst} ${d.summary}`);
+    entityMentionedIn(entity, `${d.title} ${d.standfirst} ${d.summary} ${article.body || ''}`);
 }).slice(0, 12);
 const typeLabel = entity.type === 'airline' ? 'Airline profile'
   : entity.type === 'airport' ? 'Airport profile'

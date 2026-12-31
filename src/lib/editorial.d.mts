@@ -1,0 +1,12 @@
+export const LONG_FORM_CUTOFF: string;
+export const LONG_FORM_MIN_WORDS: number;
+export const LONG_FORM_MAX_WORDS: number;
+export const LONG_FORM_MIN_HEADINGS: number;
+export const SUMMARY_MIN_WORDS: number;
+export const SUMMARY_MAX_WORDS: number;
+export const LEGACY_SUMMARY_MIN_WORDS: number;
+export const LEGACY_SUMMARY_MAX_WORDS: number;
+export function countWords(value?: string): number;
+export function isLongFormArticle(data?: Record<string, unknown>): boolean;
+export function validateSummaryLength(data?: Record<string, unknown>): string[];
+export function validateArticleLength(data?: Record<string, unknown>, body?: string): string[];

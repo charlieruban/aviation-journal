@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import countriesData from '../src/data/countries.json' with { type: 'json' };
 import sourcesData from '../src/data/sources.json' with { type: 'json' };
+import { validateArticleLength } from '../src/lib/editorial.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlesDir = path.join(root, 'src/content/articles');
@@ -59,8 +60,7 @@ for (const file of files) {
   if (seenSlugs.has(data.slug)) fail(file, `duplicate slug also used by ${seenSlugs.get(data.slug)}`);
   seenSlugs.set(data.slug, file);
 
-  const summaryWords = wordCount(data.summary);
-  if (summaryWords < 130 || summaryWords > 180) fail(file, `summary must be 130 to 180 words, found ${summaryWords}`);
+  for (const message of validateArticleLength(data, body)) fail(file, message);
   if (!Array.isArray(data.keyFacts) || data.keyFacts.length < 3 || data.keyFacts.length > 4) {
     fail(file, 'keyFacts must contain 3 or 4 facts');
   }

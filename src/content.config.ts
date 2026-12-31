@@ -3,6 +3,7 @@ import * as z from 'zod/v4';
 import { glob } from 'astro/loaders';
 import { COUNTRY_NAMES } from './lib/countries';
 import { CATEGORIES } from './lib/site';
+import { validateSummaryLength } from './lib/editorial.mjs';
 
 const wordCount = (value: string) => value.trim().split(/\s+/).filter(Boolean).length;
 
@@ -12,8 +13,12 @@ const articles = defineCollection({
     title: z.string().min(8),
     slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
     standfirst: z.string().min(20).max(240),
-    summary: z.string().refine((v) => wordCount(v) >= 130 && wordCount(v) <= 180, {
-      message: 'Summary must be 130 to 180 words.'
+    // Legacy articles: 130-180 word summary. Long-form articles from
+    // 2026-12-31: concise 60-160 word introduction, body carries the story.
+    // Exact bounds are enforced in superRefine via validateArticleLength;
+    // the markdown body length is enforced by scripts/validate-content.mjs.
+    summary: z.string().refine((v) => wordCount(v) >= 40 && wordCount(v) <= 240, {
+      message: 'Summary length is outside the allowed range.'
     }),
     keyFacts: z.array(z.string().min(3)).min(3).max(4),
     whyItMatters: z.string().min(30),
@@ -61,6 +66,9 @@ const articles = defineCollection({
     }
     if (data.status === 'sample' && !/sample story/i.test(data.title)) {
       ctx.addIssue({ code: 'custom', path: ['title'], message: 'Sample articles must be labelled Sample story.' });
+    }
+    for (const message of validateSummaryLength({ ...data, publishedAt: data.publishedAt.toISOString() })) {
+      ctx.addIssue({ code: 'custom', path: ['summary'], message });
     }
     if (data.sponsored && !data.sponsorName?.trim()) ctx.addIssue({ code: 'custom', path: ['sponsorName'], message: 'Sponsored articles need a sponsor name.' });
     const copy = [data.title, data.standfirst, data.summary, data.whyItMatters, ...data.keyFacts].join(' ');

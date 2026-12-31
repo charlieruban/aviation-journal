@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Airways Record: world aviation news briefings in simple UK English.",
+  "description": "Airways Record: world aviation news in clear UK English.",
   "engines": {
     "node": ">=22.12.0"
   },

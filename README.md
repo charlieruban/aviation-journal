@@ -1,6 +1,6 @@
 # Aviation Journal
 
-Aviation Journal is a static Astro and TypeScript website for world aviation news briefings in simple UK English. It is designed mobile first for GitHub Pages, with no database or server for the public website.
+Aviation Journal is a static Astro and TypeScript website for world aviation news in clear UK English. It is designed mobile first for GitHub Pages, with no database or server for the public website.
 
 The site is linked to the Aviation Journal Facebook Page once the owner adds the real Facebook URL in `site.config.json`. No Facebook URL, contact email, analytics ID, traffic, users or followers have been invented.
 
@@ -96,18 +96,28 @@ Every article has 4 or 5 tags. Category tags open category pages. Country tags o
 1. Copy `templates/article-template.md` into `src/content/articles/`.
 2. Rename the file so the filename exactly matches the `slug` field, for example `src/content/articles/delta-opens-new-route.md`.
 3. Write an original title and one sentence standfirst.
-4. Write a 130 to 180 word summary in simple UK English.
-5. Add short original body paragraphs, 3 or 4 key facts and a short why it matters section.
-6. Set `category` to `Airlines`, `Airports`, `Aircraft` or `Routes`.
+4. Write a concise 60 to 160 word summary introduction in clear UK English.
+5. Write the long-form body below the frontmatter: 500 to 800 words with at
+   least three level-two headings covering what happened, background and
+   context, what it means for passengers and what happens next. No filler,
+   repetition or padding to reach the word count. Add 3 or 4 key facts and a
+   why it matters section that does not repeat the body.
+6. Set `category` to one of the configured categories.
 7. Set `countries` using exact names from `src/data/countries.json`.
 8. Add 4 or 5 tags, including the category and at least one country.
 9. Add the real `sourceName`, HTTPS `sourceUrl` and `sourcePublishedAt`.
-10. Set `author` to `Aviation Journal`.
+10. Set `author` to `Airways Record` unless a named author is supplied.
 11. Keep `status: "draft"` during review. Draft articles are not built as public pages.
 12. Change to `status: "published"` only after human approval.
 13. Run `npm run validate`, `npm test` and `npm run build`.
 
 Editorial rules:
+
+- Standard news articles published from 31 December 2026 are long-form
+  (500 to 800 word body, at least three headings). Earlier articles keep
+  their original summary format and are exempt. Reviews, reports and Premium
+  supplied pieces are exempt from the body length rule. The validator
+  enforces this; see `src/lib/editorial.mjs`.
 
 - Report facts in your own words. Do not copy sentences, headlines, structure or long passages.
 - Do not scrape or bypass paywalls, logins, robots restrictions or terms.

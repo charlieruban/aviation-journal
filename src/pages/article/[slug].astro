@@ -11,6 +11,8 @@ import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../..
 import { formatDateTime, relativeTime } from '../../lib/format';
 import { SITE, absoluteUrl, slugify, withBase } from '../../lib/site';
 import { linkify } from '../../lib/entities';
+import { countWords, isLongFormArticle } from '../../lib/editorial.mjs';
+import { parseArticleBody } from '../../lib/articleBody';
 
 export async function getStaticPaths() {
   const articles = await getVisibleArticles();
@@ -49,7 +51,7 @@ const articleData = d.status === 'published' ? {
   publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.svg', Astro.site) } },
   inLanguage: 'en-GB',
   isAccessibleForFree: !(d.access === 'premium' || d.access === 'corporate'),
-  wordCount: d.summary.split(/\s+/).length,
+  wordCount: isLongFormArticle({ ...d, publishedAt: d.publishedAt.toISOString() }) ? countWords(article.body || '') : d.summary.split(/\s+/).length,
   mainEntityOfPage: absoluteUrl(path, Astro.site),
   articleSection: d.category,
   keywords: d.tags.join(', '),
@@ -61,10 +63,19 @@ const isReview = d.format === 'review';
 const displayAuthor = (!d.author || d.author === 'Aviation Journal') ? SITE.name : d.author;
 const linkedEntities = new Set<string>();
 const linkedStandfirst = linkify(d.standfirst, linkedEntities);
-const linkedParagraphs = summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
-const linkedKeyFacts = d.keyFacts.map((fact) => linkify(fact, linkedEntities));
+// Long-form standard news (from 2026-12-31): the markdown body is the article.
+// Legacy articles keep rendering their summary exactly as before.
+const isLongForm = isLongFormArticle({ ...d, publishedAt: d.publishedAt.toISOString() });
+const linkedKeyFactsLong = isLongForm ? d.keyFacts.map((fact) => linkify(fact, linkedEntities)) : [];
+const bodyBlocks = isLongForm ? parseArticleBody(article.body || '', linkedEntities) : [];
+const bodyWordCount = isLongForm ? countWords(article.body || '') : 0;
+const readingMinutes = isLongForm ? Math.max(1, Math.round(bodyWordCount / 200)) : d.readingMinutes;
+const linkedParagraphs = isLongForm ? [] : summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
+const linkedKeyFacts = isLongForm ? linkedKeyFactsLong : d.keyFacts.map((fact) => linkify(fact, linkedEntities));
 const linkedWhy = linkify(d.whyItMatters, linkedEntities);
+const linkedWhyLong = linkedWhy;
 const teaserParagraphs = linkedParagraphs.slice(0, 2);
+const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3)));
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
   ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
@@ -87,6 +98,7 @@ const teaserParagraphs = linkedParagraphs.slice(0, 2);
     <div class="article-meta">
       <span>By {displayAuthor}</span>
       {d.format === 'report' && <span>Premium Aviation Report{d.readingMinutes ? ` · ${d.readingMinutes} min read` : ''}</span>}
+      {isLongForm && <span>{readingMinutes} min read</span>}
       <span>
         <time datetime={d.publishedAt.toISOString()} data-relative-time={d.publishedAt.toISOString()}>{relativeTime(d.publishedAt)}</time>
         {' · '}{formatDateTime(d.publishedAt)}
@@ -132,6 +144,48 @@ const teaserParagraphs = linkedParagraphs.slice(0, 2);
 
     </>
 
+    ) : isLongForm ? (
+      <>
+    <aside class="key-facts glass" aria-labelledby="key-facts-heading">
+      <h2 id="key-facts-heading">Key facts</h2>
+      <ul>{linkedKeyFactsLong.map((fact) => <li set:html={fact}></li>)}</ul>
+    </aside>
+
+    <div class="article-body long-form-body">
+      {bodyBlocks.slice(0, midBlockIndex).map((block) => (
+        block.type === 'heading' ? <h2 set:html={block.html}></h2>
+        : block.type === 'subheading' ? <h3 set:html={block.html}></h3>
+        : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
+        : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
+        : <p set:html={block.html}></p>
+      ))}
+    </div>
+
+    <AdSlot placement="article-mid" />
+
+    <div class="article-body long-form-body">
+      {bodyBlocks.slice(midBlockIndex).map((block) => (
+        block.type === 'heading' ? <h2 set:html={block.html}></h2>
+        : block.type === 'subheading' ? <h3 set:html={block.html}></h3>
+        : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
+        : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
+        : <p set:html={block.html}></p>
+      ))}
+    </div>
+
+    <section class="why" aria-labelledby="why-heading">
+      <h2 id="why-heading">Why it matters</h2>
+      <p set:html={linkedWhyLong}></p>
+    </section>
+    {d.correctionNote && (
+      <section class="correction" aria-labelledby="correction-heading">
+        <h2 id="correction-heading">Correction</h2>
+        <p>{d.correctionNote}</p>
+      </section>
+    )}
+
+    <AffiliateBox products={d.affiliateProducts} />
+      </>
     ) : (
       <>
     <div class="article-body">

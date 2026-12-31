@@ -330,7 +330,7 @@ ${draft.internalNotes.map((note) => `- ${note}`).join('\n')}
 
 - [ ] Open the original source and check the facts.
 - [ ] Confirm serious claims with an official or second source where needed.
-- [ ] Write an original title, standfirst and 130 to 180 word summary in simple UK English.
+- [ ] Write an original title, standfirst, concise 60 to 160 word summary and a 500 to 800 word long-form body with at least three level-two headings (what happened, background and context, what it means, what happens next), in clear UK English with no filler or repetition.
 - [ ] Add 3 or 4 key facts and a short why it matters section.
 - [ ] Confirm category, countries and 4 or 5 tags.
 - [ ] Use only an image with clear reuse rights, alt text, credit and licence.
