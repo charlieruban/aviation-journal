@@ -4337,5 +4337,21 @@
   "country": "Maldives",
   "countryCode": "MV",
   "flag": "🇲🇻"
+ },
+ {
+  "name": "Air Premia",
+  "slug": "air-premia",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Premia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
  }
 ]

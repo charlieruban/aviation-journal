@@ -3686,5 +3686,31 @@
    "https://en.wikipedia.org/wiki/Maldivian_(airline)",
    "https://miadhu.mv/en/articles/14422"
   ]
+ },
+ {
+  "name": "Air Premia",
+  "slug": "air-premia",
+  "type": "airline",
+  "aliases": [
+   "Air Premia"
+  ],
+  "founded": "2017",
+  "headquarters": "Seoul, South Korea",
+  "ceo": "Kim Jong-chul (founder)",
+  "employees": "not publicly disclosed",
+  "fleet": "nine Boeing 787-9 Dreamliner aircraft",
+  "locations": "Seoul Incheon hub, serving North America and Asia, with Tashkent planned from March 2027",
+  "paragraphs": [
+   "Air Premia is a South Korean airline founded on 27 July 2017 by Kim Jong-chul, a former president of Jeju Air. It first used the name APair before becoming Air Premia in May 2018, and it received its international air transport licence in March 2019. The first Boeing 787-9 arrived in April 2021, the air operator certificate followed that July, and commercial flying began on 11 August 2021 with a domestic service between Seoul Gimpo and Jeju, a modest start for an airline built for long-haul routes.",
+   "The airline describes itself as a hybrid service carrier, a Korean term for an airline between a low-cost carrier and a full-service one. In practice that means widebody aircraft, included checked baggage on most fares and a proper premium cabin, without the cost of a business class product. Its headquarters are in Seoul and its hub is Incheon International Airport, the main gateway for the capital region, from where every international route begins.",
+   "Air Premia flies only one aircraft type, the Boeing 787-9 Dreamliner, with nine in the fleet by the end of 2026. A single type keeps training, maintenance and spare parts simpler for a small airline, while the aircraft's range lets it reach North America and, in the other direction, Central Asia. Cabins have two classes: Wide Premium, a premium economy cabin with about 42 inches of seat pitch, and economy, where the airline has been standardising legroom at around 33 inches, more generous than many rivals.",
+   "The network grew across the Pacific first. Los Angeles opened in October 2022, followed by New York Newark in May 2023, San Francisco in May 2024, Honolulu in July 2025 and Washington Dulles in April 2026, the first new Seoul to Washington service by a Korean carrier in more than 30 years. In Asia it serves Tokyo Narita, Bangkok, Hong Kong and Da Nang, added Ho Chi Minh City, Sapporo and Ningbo in December 2026, and has filed Seoul to Tashkent flights from March 2027, its first Central Asia route. Frankfurt was served briefly in 2023 before the route ended.",
+   "Ownership and money have shaped the airline's pace. Tire Bank Group took a controlling stake in May 2025, and the company restructured its capital in March 2026 to deal with accumulated losses, a reminder that long-haul flying is expensive for a carrier with nine aircraft. Competing with Korean Air, which absorbed Asiana Airlines in December 2026, means Air Premia must win passengers on price, legroom and its premium economy cabin rather than on network size or alliance connections.",
+   "For travellers, Air Premia is best understood as a focused long-haul specialist. It will not take passengers to hundreds of cities, and it has no business class, but on the routes it flies it offers a modern aircraft, a roomy front cabin and fares aimed below the large network airlines. Whether that model can keep growing, west to Tashkent and beyond as well as across the Pacific, depends on filling nine large aircraft profitably in markets where much bigger rivals set the pace."
+  ],
+  "sourceUrls": [
+   "https://www.aeroroutes.com/eng/261231-ypns27tas",
+   "https://en.wikipedia.org/wiki/Air_Premia"
+  ]
  }
 ]
