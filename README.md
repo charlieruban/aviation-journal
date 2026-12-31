@@ -97,11 +97,13 @@ Every article has 4 or 5 tags. Category tags open category pages. Country tags o
 2. Rename the file so the filename exactly matches the `slug` field, for example `src/content/articles/delta-opens-new-route.md`.
 3. Write an original title and one sentence standfirst.
 4. Write a concise 60 to 160 word summary introduction in clear UK English.
-5. Write the long-form body below the frontmatter: 500 to 800 words with at
-   least three level-two headings covering what happened, background and
-   context, what it means for passengers and what happens next. No filler,
-   repetition or padding to reach the word count. Add 3 or 4 key facts and a
-   why it matters section that does not repeat the body.
+5. Write the long-form body below the frontmatter: 500 to 800 words as
+   flowing paragraphs with clear gaps between them and images in between.
+   No section headings in 500 to 800 word articles; headings are only for
+   truly long pieces over 800 words, reports and reviews. Cover what
+   happened, background and context, what it means for passengers and what
+   happens next inside the paragraphs. No filler, repetition or padding.
+   Add 3 or 4 key facts and a why it matters box that does not repeat the body.
 6. Set `category` to one of the configured categories.
 7. Set `countries` using exact names from `src/data/countries.json`.
 8. Add 4 or 5 tags, including the category and at least one country.
@@ -114,7 +116,8 @@ Every article has 4 or 5 tags. Category tags open category pages. Country tags o
 Editorial rules:
 
 - Standard news articles published from 31 December 2026 are long-form
-  (500 to 800 word body, at least three headings). Earlier articles keep
+  (500 to 800 word body, flowing paragraphs, no section headings; headings
+  only over 800 words, reports and reviews). Earlier articles keep
   their original summary format and are exempt. Reviews, reports and Premium
   supplied pieces are exempt from the body length rule. The validator
   enforces this; see `src/lib/editorial.mjs`.

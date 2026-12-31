@@ -1,11 +1,14 @@
 // Editorial length policy set by Ventus on 2026-12-31.
 // Standard news published from this moment is long-form: a 500 to 800 word
-// markdown body with headings. Earlier articles keep the old summary format.
+// markdown body. Ventus refined this later the same day: 500 to 800 word
+// articles flow as paragraphs with clear gaps and images in between, with
+// NO section headings. Headings are only for truly long pieces over 800
+// words, reports and reviews. Earlier articles keep their original format.
 // Reviews, reports and Premium supplied pieces are exempt from the body rule.
 export const LONG_FORM_CUTOFF = '2026-12-31T09:30:00Z';
 export const LONG_FORM_MIN_WORDS = 500;
 export const LONG_FORM_MAX_WORDS = 800;
-export const LONG_FORM_MIN_HEADINGS = 3;
+export const NO_HEADINGS_CUTOFF = '2026-12-31T10:25:00Z';
 export const SUMMARY_MIN_WORDS = 60;
 export const SUMMARY_MAX_WORDS = 160;
 export const LEGACY_SUMMARY_MIN_WORDS = 130;
@@ -51,9 +54,9 @@ export function validateArticleLength(data = {}, body = '') {
     if (bodyWords < LONG_FORM_MIN_WORDS || bodyWords > LONG_FORM_MAX_WORDS) {
       errors.push(`long-form article body must be ${LONG_FORM_MIN_WORDS} to ${LONG_FORM_MAX_WORDS} words, found ${bodyWords}`);
     }
-    const headings = String(body).match(/^##\s+\S/gm) || [];
-    if (headings.length < LONG_FORM_MIN_HEADINGS) {
-      errors.push(`long-form article body needs at least ${LONG_FORM_MIN_HEADINGS} level-two headings, found ${headings.length}`);
+    const headings = String(body).match(/^#{1,6}\s+\S/gm) || [];
+    if (Date.parse(data.publishedAt) >= Date.parse(NO_HEADINGS_CUTOFF) && headings.length > 0) {
+      errors.push('500 to 800 word articles must not use section headings; write flowing paragraphs with clear gaps and images in between (headings only for pieces over 800 words, reports and reviews)');
     }
     const normalise = (value) => String(value).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     if (data.summary && normalise(body).includes(normalise(data.summary))) {

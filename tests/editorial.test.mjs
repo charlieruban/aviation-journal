@@ -4,14 +4,12 @@ import { countWords, isLongFormArticle, validateArticleLength } from '../src/lib
 
 const words = (n, word = 'aviation') => Array.from({ length: n }, () => word).join(' ');
 const longBody = [
-  words(140, 'opening'),
-  '## What happened', words(140, 'detail'),
-  '## Background and context', words(140, 'context'),
-  '## What happens next', words(130, 'next')
+  words(140, 'opening'), words(140, 'detail'),
+  words(140, 'context'), words(130, 'next')
 ].join('\n\n');
 const base = {
   status: 'published', format: 'news', access: 'free',
-  publishedAt: '2026-12-31T10:00:00Z', summary: words(90, 'summary')
+  publishedAt: '2026-12-31T11:00:00Z', summary: words(90, 'summary')
 };
 
 test('long-form fixture body is within 500 to 800 words', () => {
@@ -21,9 +19,8 @@ test('long-form fixture body is within 500 to 800 words', () => {
 });
 
 test('new standard news with a short body fails', () => {
-  const errors = validateArticleLength(base, '## One\n\nShort body.');
+  const errors = validateArticleLength(base, 'Short body.');
   assert.ok(errors.some((e) => e.includes('500 to 800')));
-  assert.ok(errors.some((e) => e.includes('headings')));
 });
 
 test('legacy articles keep the 130 to 180 word summary rule', () => {
@@ -44,4 +41,14 @@ test('summary must not be repeated in the body', () => {
   const data = { ...base, summary: words(90, 'repeated') };
   const errors = validateArticleLength(data, `${data.summary}\n\n${longBody}`);
   assert.ok(errors.some((e) => e.includes('repeat the summary')));
+});
+
+test('section headings are rejected in 500 to 800 word articles', () => {
+  const errors = validateArticleLength(base, `## What happened\n\n${longBody}`);
+  assert.ok(errors.some((e) => e.includes('must not use section headings')));
+});
+
+test('articles before the no-headings cutoff keep their headings', () => {
+  const earlier = { ...base, publishedAt: '2026-12-31T10:00:00Z' };
+  assert.deepEqual(validateArticleLength(earlier, `## What happened\n\n${longBody}`), []);
 });
