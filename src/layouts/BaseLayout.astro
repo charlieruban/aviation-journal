@@ -30,7 +30,7 @@ const canonical = path.startsWith('http') ? path : absoluteUrl(pathWithoutBase, 
 const ogImage = image ? (image.startsWith('http') ? image : absoluteUrl(image, Astro.site)) : absoluteUrl('/og-default.svg', Astro.site);
 const gaId = SITE.gaMeasurementId.trim();
 const siteSchema = [
-  { '@context': 'https://schema.org', '@type': 'Organization', '@id': `${absoluteUrl('/', Astro.site)}#organization`, name: SITE.name, url: absoluteUrl('/', Astro.site), logo: absoluteUrl('/logo.svg', Astro.site), description: SITE.description, ...(SITE.facebookUrl ? { sameAs: [SITE.facebookUrl] } : {}) },
+  { '@context': 'https://schema.org', '@type': 'Organization', '@id': `${absoluteUrl('/', Astro.site)}#organization`, name: SITE.name, url: absoluteUrl('/', Astro.site), logo: absoluteUrl('/android-chrome-512x512.png', Astro.site), description: SITE.description, ...(SITE.facebookUrl ? { sameAs: [SITE.facebookUrl] } : {}) },
   { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${absoluteUrl('/', Astro.site)}#website`, name: SITE.name, alternateName: 'Airways Record', url: absoluteUrl('/', Astro.site), description: SITE.description, inLanguage: 'en-GB', publisher: { '@id': `${absoluteUrl('/', Astro.site)}#organization` } }
 ];
 const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [])];
@@ -70,8 +70,12 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     <meta name="theme-color" content="#0b6fc4" />
-    <link rel="icon" href={withBase('/logo.svg')} type="image/svg+xml" />
-    <link rel="apple-touch-icon" href={withBase('/logo.svg')} />
+    <link rel="icon" href={withBase('/favicon.ico')} sizes="48x48" />
+    <link rel="icon" href={withBase('/favicon-48x48.png')} type="image/png" sizes="48x48" />
+    <link rel="icon" href={withBase('/favicon-32x32.png')} type="image/png" sizes="32x32" />
+    <link rel="icon" href={withBase('/favicon-16x16.png')} type="image/png" sizes="16x16" />
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} sizes="180x180" />
     <link rel="manifest" href={withBase('/manifest.webmanifest')} />
     <link rel="alternate" type="application/rss+xml" title="Airways Record RSS" href={withBase('/rss.xml')} />
     <script is:inline>

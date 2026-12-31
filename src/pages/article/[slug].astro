@@ -49,7 +49,7 @@ const articleData = d.status === 'published' ? {
   datePublished: d.publishedAt.toISOString(),
   dateModified: (d.updatedAt || d.publishedAt).toISOString(),
   author: (d.author && d.author !== 'Airways Record' && d.author !== 'Aviation Journal') ? { '@type': 'Person', name: d.author } : { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/about/', Astro.site) },
-  publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/logo.svg', Astro.site) } },
+  publisher: { '@type': 'Organization', name: SITE.name, url: absoluteUrl('/', Astro.site), logo: { '@type': 'ImageObject', url: absoluteUrl('/android-chrome-512x512.png', Astro.site) } },
   inLanguage: 'en-GB',
   isAccessibleForFree: !(d.access === 'premium' || d.access === 'corporate'),
   wordCount: isLongFormArticle({ ...d, publishedAt: d.publishedAt.toISOString() }) ? countWords(article.body || '') : d.summary.split(/\s+/).length,

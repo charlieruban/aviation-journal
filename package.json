@@ -12,7 +12,7 @@
     "validate": "node scripts/validate-content.mjs",
     "check": "astro check",
     "test": "node --test tests/*.test.mjs",
-    "build": "node scripts/validate-content.mjs && astro build",
+    "build": "node scripts/generate-icons.mjs && node scripts/validate-content.mjs && astro build",
     "preview": "astro preview",
     "ingest": "node scripts/ingest/cli.mjs",
     "ingest:dry-run": "node scripts/ingest/cli.mjs --dry-run"
