@@ -6,7 +6,7 @@
 // (G-SGE9EWGG1J) is already installed with consent, and loading Firebase
 // Analytics as well would double-count readers.
 export const FIREBASE_CONFIG = {
-  apiKey: 'AIzaSyAxUVJYbVodR6CpInjuP70oMtFoUaNOaj4',
+  apiKey: 'AIzaSyAxUVJYbVodR6CpInjuP7OoMtFoUaNOaj4',
   authDomain: 'airways-record.firebaseapp.com',
   projectId: 'airways-record',
   storageBucket: 'airways-record.firebasestorage.app',
