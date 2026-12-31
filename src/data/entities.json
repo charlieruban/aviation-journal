@@ -3582,5 +3582,32 @@
    "Leadership changed during that transition. Edi Wolfensberger, previously chief operating officer of Eurowings, became chief executive on 1 October 2026, succeeding Bernd Bauer after 12 years in charge. Wolfensberger inherits an airline growing in both halves of its network: a summer 2027 programme adding Karpathos in Greece and extra flights to Crete, Cyprus, Iceland and the Azores, alongside long haul services such as five weekly flights to Tampa in Florida in high summer and an extended Windhoek season.",
    "Edelweiss sells a simple proposition: direct flights from Zurich to holiday destinations, without connections, in economy, premium economy style and business cabins depending on route. Its network reaches across Europe, Africa, North and Central America and the Indian Ocean, and codeshares with Swiss and Lufthansa Group partners widen its reach. The risks are those of any leisure carrier, including seasonal demand, fuel prices and aircraft availability during fleet change. With the A350 fleet complete and the A320neo arriving, Edelweiss enters 2027 with one of the youngest fleets in its history and a clear role as the Lufthansa Group's Swiss holiday airline."
   ]
+ },
+ {
+  "name": "Rafael Núñez International Airport",
+  "slug": "rafael-nunez-international-airport",
+  "type": "airport",
+  "aliases": [
+   "Rafael Núñez International Airport"
+  ],
+  "founded": "1946, as Crespo Air Field",
+  "headquarters": "Crespo, Cartagena de Indias, Colombia; operated by Operadora Internacional Aeropuerto de Cartagena (OINAC)",
+  "ceo": "Patricia Mejía, manager of the OINAC concession",
+  "employees": "Not stated in checked sources",
+  "fleet": "One 2,600-metre runway and one passenger terminal; more than 6 million passengers in 2025, with expansion towards nearly 11 million a year",
+  "locations": "Cartagena de Indias, Bolívar, Colombia, serving the Caribbean coast",
+  "paragraphs": [
+   "Rafael Núñez International Airport serves Cartagena de Indias on Colombia's Caribbean coast, from a site in the Crespo district between the sea and the Ciénaga de la Virgen lagoon. Flying in Cartagena began in the early twentieth century, with a first flight in February 1920 and an airfield on Manzanillo island built by SCADTA in 1930. The present Crespo airfield opened in December 1946, and a new passenger terminal and extended runway followed in 1982 as tourism demand outgrew the earlier facilities. The airport is named for Rafael Núñez, the Cartagena-born president who wrote the words of Colombia's national anthem.",
+   "The airport has one runway, 01/19, which is 2,600 metres long with an asphalt surface, and a single passenger terminal split between domestic and international areas. Its position inside the city gives short transfers to the walled old town and the hotel districts, but leaves little room to grow, with housing, the coast road and protected mangrove areas around the boundary. That tight footprint shapes every expansion plan, because new taxiways, aprons and terminal buildings must fit between the runway, the sea and the lagoon.",
+   "Private operation began in 1996, when Sociedad Aeroportuaria de la Costa, known as SACSA, took over under a concession and oversaw terminal upgrades as international traffic built up. A new concession was awarded in November 2023 to Operadora Internacional Aeropuerto de Cartagena, known as OINAC, which began operating the airport on 1 March 2024 under a contract with the National Infrastructure Agency covering expansion, remodelling, operation and maintenance. OINAC is part of the Ethuss group through Termotécnica Coindustrial, a Colombian company with a long record in infrastructure concessions.",
+   "Traffic growth explains the pressure on the site. The airport handled about 5.5 million passengers in 2018, passed 7.2 million in 2022 with more than one million international travellers for the first time, and reached a record 7,510,922 passengers in 2024, making it Colombia's third busiest airport. More than 6 million passengers used it in 2025, across 18 international and 6 domestic routes. Avianca is the largest carrier, with domestic links to Bogotá, Medellín and other Colombian cities and international services, alongside airlines such as LATAM Colombia, Wingo, Copa Airlines and American Airlines.",
+   "International growth has been the recent story. United Airlines added flights to Washington and Houston in December 2026 and Frontier Airlines added Orlando, while November 2026 flights closed with load factors of 86 per cent. Links to Panama City, Miami, New York, Toronto and Madrid connect Cartagena with North America and Europe, and the restored old town, cruise traffic and beach resorts keep demand high through the northern winter. The airport's challenge is that this growth arrives at a terminal built for far fewer people, so queues and crowded departure areas are a recurring complaint in peak season.",
+   "The current expansion, approved through an environmental licence change in December 2026, is designed to lift annual capacity from 7 million to nearly 11 million passengers. It adds a 17,360 square metre international terminal, a northern pier with five stands and three air bridges, a 980-metre parallel taxiway to raise movements from 19 to 24 an hour, a larger apron, a new fuel system and remodelled terminal space. The operator must offset 78.54 hectares of mangrove impact and replace 4,464 plants near the Ciénaga de la Virgen. Local reports say delivery is targeted for 2028."
+  ],
+  "sourceUrls": [
+   "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/colombia/anla-approves-the-environmental-licence-for-the-cartagena-airport-expansion_a6b35c4dd5854ea63b1e6ba7b",
+   "https://aeropuertocartagena.com.co/en/ani-inicia-nueva-concesion-para-modernizar-el-aeropuerto-rafael-nunez-de-cartagena/",
+   "https://aeropuertocartagena.com.co/en/con-crecimiento-de-mas-del-16-oinac-informa-que-aeropuerto-de-cartagena-bate-record-de-trafico-de-pasajeros-en-2024/"
+  ]
  }
 ]
