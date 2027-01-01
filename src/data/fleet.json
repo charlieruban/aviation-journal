@@ -1,4565 +1,4565 @@
 [
-  {
-    "name": "Aegean Airlines",
-    "slug": "aegean-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Aegean-Airlines",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 69,
-    "inService": 55,
-    "parked": 14,
-    "future": 1,
-    "averageAge": 8.2,
-    "breakdown": [
-      {
-        "count": 43,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 26,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "Greece",
-    "countryCode": "GR",
-    "flag": "🇬🇷"
-  },
-  {
-    "name": "Aer Lingus",
-    "slug": "aer-lingus",
-    "sourceUrl": "https://www.planespotters.net/airline/Aer-Lingus",
-    "lastUpdated": "2026-12-27",
-    "totalCurrent": 64,
-    "inService": 57,
-    "parked": 7,
-    "future": 0,
-    "averageAge": 13,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 36
-      },
-      {
-        "type": "Airbus A321",
-        "count": 14
-      },
-      {
-        "type": "Airbus A330",
-        "count": 14
-      }
-    ],
-    "verified": true,
-    "country": "Ireland",
-    "countryCode": "IE",
-    "flag": "🇮🇪"
-  },
-  {
-    "name": "Aeroflot",
-    "slug": "aeroflot",
-    "sourceUrl": "https://www.planespotters.net/airline/Aeroflot-Russian-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 171,
-    "inService": 154,
-    "parked": 17,
-    "future": 0,
-    "averageAge": 10.9,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 58
-      },
-      {
-        "type": "Airbus A321",
-        "count": 35
-      },
-      {
-        "type": "Airbus A330",
-        "count": 12
-      },
-      {
-        "type": "Airbus A350",
-        "count": 7
-      },
-      {
-        "type": "Boeing 737",
-        "count": 37
-      },
-      {
-        "type": "Boeing 777",
-        "count": 22
-      }
-    ],
-    "verified": true,
-    "country": "Russia",
-    "countryCode": "RU",
-    "flag": "🇷🇺"
-  },
-  {
-    "name": "Aeromexico",
-    "slug": "aeromexico",
-    "sourceUrl": "https://www.planespotters.net/airline/Aeromexico",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 137,
-    "inService": 132,
-    "parked": 5,
-    "future": 0,
-    "averageAge": 7.9,
-    "breakdown": [
-      {
-        "count": 112,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 25,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "Mexico",
-    "countryCode": "MX",
-    "flag": "🇲🇽"
-  },
-  {
-    "name": "Air Algérie",
-    "slug": "air-algerie",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Algerie",
-    "lastUpdated": "2026-12-23",
-    "totalCurrent": 67,
-    "inService": 58,
-    "parked": 9,
-    "future": 1,
-    "averageAge": 15.9,
-    "breakdown": [
-      {
-        "type": "ATR 42/72",
-        "count": 15
-      },
-      {
-        "type": "Airbus A330",
-        "count": 14
-      },
-      {
-        "type": "Boeing 737",
-        "count": 38
-      }
-    ],
-    "verified": true,
-    "country": "Algeria",
-    "countryCode": "DZ",
-    "flag": "🇩🇿"
-  },
-  {
-    "name": "Air Arabia",
-    "slug": "air-arabia",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Arabia",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 63,
-    "inService": 61,
-    "parked": 2,
-    "future": 3,
-    "averageAge": 9.4,
-    "breakdown": [
-      {
-        "count": 53,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 10,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "flag": "🇦🇪"
-  },
-  {
-    "name": "Air Austral",
-    "slug": "air-austral",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Austral",
-    "lastUpdated": "2026-12-10",
-    "totalCurrent": 5,
-    "inService": 5,
-    "parked": 0,
-    "future": 1,
-    "averageAge": 11.6,
-    "breakdown": [
-      {
-        "count": 3,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 2,
-        "type": "Boeing 787 Dreamliner"
-      }
-    ],
-    "verified": true,
-    "country": "Réunion",
-    "countryCode": "RE",
-    "flag": "🇷🇪"
-  },
-  {
-    "name": "Air Ayodhya",
-    "slug": "air-ayodhya",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Ayodhya",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "India",
-    "countryCode": "IN",
-    "flag": "🇮🇳"
-  },
-  {
-    "name": "Air Canada",
-    "slug": "air-canada",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Canada",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 257,
-    "inService": 237,
-    "parked": 20,
-    "future": 11,
-    "averageAge": 11.1,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 56
-      },
-      {
-        "type": "Airbus A320",
-        "count": 16
-      },
-      {
-        "type": "Airbus A321",
-        "count": 38
-      },
-      {
-        "type": "Airbus A330",
-        "count": 20
-      },
-      {
-        "type": "Boeing 737",
-        "count": 52
-      },
-      {
-        "type": "Boeing 767",
-        "count": 8
-      },
-      {
-        "type": "Boeing 777",
-        "count": 25
-      },
-      {
-        "type": "Boeing 787",
-        "count": 42
-      }
-    ],
-    "verified": true,
-    "country": "Canada",
-    "countryCode": "CA",
-    "flag": "🇨🇦"
-  },
-  {
-    "name": "Air Europa",
-    "slug": "air-europa",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Europa",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 49,
-    "inService": 49,
-    "parked": 0,
-    "future": 3,
-    "averageAge": 8.0,
-    "breakdown": [
-      {
-        "count": 20,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 29,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "Spain",
-    "countryCode": "ES",
-    "flag": "🇪🇸"
-  },
-  {
-    "name": "Air France",
-    "slug": "air-france",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-France",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 226,
-    "inService": 211,
-    "parked": 15,
-    "future": 3,
-    "averageAge": 11.5,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 60
-      },
-      {
-        "type": "Airbus A318",
-        "count": 4
-      },
-      {
-        "type": "Airbus A319",
-        "count": 1
-      },
-      {
-        "type": "Airbus A320",
-        "count": 34
-      },
-      {
-        "type": "Airbus A321",
-        "count": 4
-      },
-      {
-        "type": "Airbus A330",
-        "count": 5
-      },
-      {
-        "type": "Airbus A350",
-        "count": 45
-      },
-      {
-        "type": "Boeing 777",
-        "count": 63
-      },
-      {
-        "type": "Boeing 787",
-        "count": 10
-      }
-    ],
-    "verified": true,
-    "country": "France",
-    "countryCode": "FR",
-    "flag": "🇫🇷"
-  },
-  {
-    "name": "Air India",
-    "slug": "air-india",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-India",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 171,
-    "inService": 158,
-    "parked": 13,
-    "future": 2,
-    "averageAge": 8.7,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 2
-      },
-      {
-        "type": "Airbus A320",
-        "count": 89
-      },
-      {
-        "type": "Airbus A321",
-        "count": 16
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 8
-      },
-      {
-        "type": "Boeing 777",
-        "count": 19
-      },
-      {
-        "type": "Boeing 787",
-        "count": 37
-      }
-    ],
-    "verified": true,
-    "country": "India",
-    "countryCode": "IN",
-    "flag": "🇮🇳"
-  },
-  {
-    "name": "Air Mauritius",
-    "slug": "air-mauritius",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Mauritius",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 11,
-    "inService": 11,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 11.6,
-    "breakdown": [
-      {
-        "count": 4,
-        "type": "ATR 42 / 72"
-      },
-      {
-        "count": 3,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 4,
-        "type": "Airbus A350 XWB"
-      }
-    ],
-    "verified": true,
-    "country": "Mauritius",
-    "countryCode": "MU",
-    "flag": "🇲🇺"
-  },
-  {
-    "name": "Air New Zealand",
-    "slug": "air-new-zealand",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-New-Zealand",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 114,
-    "inService": 110,
-    "parked": 4,
-    "future": 4,
-    "averageAge": 11.8,
-    "breakdown": [
-      {
-        "type": "ATR 42/72",
-        "count": 31
-      },
-      {
-        "type": "Airbus A320",
-        "count": 21
-      },
-      {
-        "type": "Airbus A321",
-        "count": 14
-      },
-      {
-        "type": "Boeing 777",
-        "count": 9
-      },
-      {
-        "type": "Boeing 787",
-        "count": 16
-      },
-      {
-        "type": "De Havilland Canada DHC-8",
-        "count": 23
-      }
-    ],
-    "verified": true,
-    "country": "New Zealand",
-    "countryCode": "NZ",
-    "flag": "🇳🇿"
-  },
-  {
-    "name": "Air Peace",
-    "slug": "air-peace",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Peace",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 31,
-    "inService": 24,
-    "parked": 7,
-    "future": 3,
-    "averageAge": 19.1,
-    "breakdown": [
-      {
-        "count": 9,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 4,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 5,
-        "type": "Embraer E2"
-      },
-      {
-        "count": 8,
-        "type": "Embraer ERJ-145"
-      },
-      {
-        "count": 1,
-        "type": "Embraer ERJ-170"
-      },
-      {
-        "count": 4,
-        "type": "Embraer ERJ-190"
-      }
-    ],
-    "verified": true,
-    "country": "Nigeria",
-    "countryCode": "NG",
-    "flag": "🇳🇬"
-  },
-  {
-    "name": "Air Serbia",
-    "slug": "air-serbia",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Serbia",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 31,
-    "inService": 30,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 14.9,
-    "breakdown": [
-      {
-        "type": "ATR 42/72",
-        "count": 10
-      },
-      {
-        "type": "Airbus A319",
-        "count": 7
-      },
-      {
-        "type": "Airbus A320",
-        "count": 6
-      },
-      {
-        "type": "Airbus A330",
-        "count": 4
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 4
-      }
-    ],
-    "verified": true,
-    "country": "Serbia",
-    "countryCode": "RS",
-    "flag": "🇷🇸"
-  },
-  {
-    "name": "Air Tahiti Nui",
-    "slug": "air-tahiti-nui",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Tahiti-Nui",
-    "lastUpdated": "2026-09-26",
-    "totalCurrent": 4,
-    "inService": 4,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 7.8,
-    "breakdown": [
-      {
-        "type": "Boeing 787",
-        "count": 4
-      }
-    ],
-    "verified": true,
-    "country": "French Polynesia",
-    "countryCode": "PF",
-    "flag": "🇵🇫"
-  },
-  {
-    "name": "Air Transat",
-    "slug": "air-transat",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Transat",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 41,
-    "inService": 37,
-    "parked": 4,
-    "future": 0,
-    "averageAge": 12.5,
-    "breakdown": [
-      {
-        "count": 26,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 15,
-        "type": "Airbus A330"
-      }
-    ],
-    "verified": true,
-    "country": "Canada",
-    "countryCode": "CA",
-    "flag": "🇨🇦"
-  },
-  {
-    "name": "AirAsia",
-    "slug": "airasia",
-    "sourceUrl": "https://www.planespotters.net/airline/AirAsia",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 106,
-    "inService": 91,
-    "parked": 15,
-    "future": 0,
-    "averageAge": 12.0,
-    "breakdown": [
-      {
-        "count": 93,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 13,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "Malaysia",
-    "countryCode": "MY",
-    "flag": "🇲🇾"
-  },
-  {
-    "name": "AirAsia X",
-    "slug": "airasia-x",
-    "sourceUrl": "https://www.planespotters.net/airline/AirAsia-X",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 16,
-    "inService": 11,
-    "parked": 5,
-    "future": 0,
-    "averageAge": 15.2,
-    "breakdown": [
-      {
-        "count": 16,
-        "type": "Airbus A330"
-      }
-    ],
-    "verified": true,
-    "country": "Malaysia",
-    "countryCode": "MY",
-    "flag": "🇲🇾"
-  },
-  {
-    "name": "Aircalin",
-    "slug": "aircalin",
-    "sourceUrl": "https://www.planespotters.net/airline/Aircalin",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 5,
-    "inService": 3,
-    "parked": 2,
-    "future": 0,
-    "averageAge": 4.8,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 2
-      },
-      {
-        "type": "Airbus A330",
-        "count": 2
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 1
-      }
-    ],
-    "verified": true,
-    "country": "New Caledonia",
-    "countryCode": "NC",
-    "flag": "🇳🇨"
-  },
-  {
-    "name": "AirSial",
-    "slug": "airsial",
-    "sourceUrl": "https://www.planespotters.net/airline/AirSial",
-    "lastUpdated": "2026-11-20",
-    "totalCurrent": 12,
-    "inService": 11,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 15.9,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 12
-      }
-    ],
-    "verified": true,
-    "country": "Pakistan",
-    "countryCode": "PK",
-    "flag": "🇵🇰"
-  },
-  {
-    "name": "Alaska Airlines",
-    "slug": "alaska-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Alaska-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 353,
-    "inService": 343,
-    "parked": 10,
-    "future": 8,
-    "averageAge": 9.8,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 254
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 6
-      },
-      {
-        "type": "Embraer ERJ-170",
-        "count": 93
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Allegiant Air",
-    "slug": "allegiant-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Allegiant-Air",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 126,
-    "inService": 122,
-    "parked": 4,
-    "future": 3,
-    "averageAge": 13.8,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 26
-      },
-      {
-        "type": "Airbus A320",
-        "count": 75
-      },
-      {
-        "type": "Boeing 737",
-        "count": 25
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "American Airlines",
-    "slug": "american-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/American-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 1045,
-    "inService": 996,
-    "parked": 49,
-    "future": 16,
-    "averageAge": 14.9,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 132
-      },
-      {
-        "type": "Airbus A320",
-        "count": 48
-      },
-      {
-        "type": "Airbus A321",
-        "count": 322
-      },
-      {
-        "type": "Boeing 737",
-        "count": 406
-      },
-      {
-        "type": "Boeing 777",
-        "count": 67
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 70
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "ANA All Nippon Airways",
-    "slug": "ana-all-nippon-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/All-Nippon-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 245,
-    "inService": 237,
-    "parked": 8,
-    "future": 44,
-    "averageAge": 12.6,
-    "breakdown": [
-      {
-        "count": 11,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 26,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 3,
-        "type": "Airbus A380"
-      },
-      {
-        "count": 39,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 21,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 27,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 92,
-        "type": "Boeing 787"
-      },
-      {
-        "count": 26,
-        "type": "De Havilland Canada DHC-8 Dash 8"
-      }
-    ],
-    "verified": true,
-    "country": "Japan",
-    "countryCode": "JP",
-    "flag": "🇯🇵"
-  },
-  {
-    "name": "Asiana Airlines",
-    "slug": "asiana-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Asiana-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 0,
-    "inService": 0,
-    "parked": 0,
-    "future": 0,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": true,
-    "country": "South Korea",
-    "countryCode": "KR",
-    "flag": "🇰🇷"
-  },
-  {
-    "name": "Austrian Airlines",
-    "slug": "austrian-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Austrian-Airlines",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 65,
-    "inService": 56,
-    "parked": 9,
-    "future": 3,
-    "averageAge": 18.6,
-    "breakdown": [
-      {
-        "count": 36,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 6,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 5,
-        "type": "Boeing 787"
-      },
-      {
-        "count": 12,
-        "type": "Embraer ERJ-190"
-      }
-    ],
-    "verified": true,
-    "country": "Austria",
-    "countryCode": "AT",
-    "flag": "🇦🇹"
-  },
-  {
-    "name": "Avelo Airlines",
-    "slug": "avelo-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Avelo-Airlines",
-    "lastUpdated": "2026-12-21",
-    "totalCurrent": 17,
-    "inService": 17,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 17.2,
-    "breakdown": [
-      {
-        "count": 17,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Avianca",
-    "slug": "avianca",
-    "sourceUrl": "https://www.planespotters.net/airline/Avianca",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 130,
-    "inService": 125,
-    "parked": 5,
-    "future": 2,
-    "averageAge": 11.1,
-    "breakdown": [
-      {
-        "count": 7,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 107,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 16,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "Colombia",
-    "countryCode": "CO",
-    "flag": "🇨🇴"
-  },
-  {
-    "name": "Azul",
-    "slug": "azul",
-    "sourceUrl": "https://www.planespotters.net/airline/Azul-Linhas-Aereas-Brasileiras",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 173,
-    "inService": 149,
-    "parked": 24,
-    "future": 11,
-    "averageAge": 8.6,
-    "breakdown": [
-      {
-        "count": 38,
-        "type": "ATR 72"
-      },
-      {
-        "count": 50,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 10,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 8,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 1,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 1,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 48,
-        "type": "Embraer E-Jet E2"
-      },
-      {
-        "count": 17,
-        "type": "Embraer ERJ-190"
-      }
-    ],
-    "verified": true,
-    "country": "Brazil",
-    "countryCode": "BR",
-    "flag": "🇧🇷"
-  },
-  {
-    "name": "Breeze Airways",
-    "slug": "breeze-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Breeze-Airways",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 69,
-    "inService": 63,
-    "parked": 6,
-    "future": 3,
-    "averageAge": 2.8,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 69
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "British Airways",
-    "slug": "british-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/British-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 298,
-    "inService": 274,
-    "parked": 24,
-    "future": 7,
-    "averageAge": 14.7,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 20
-      },
-      {
-        "type": "Airbus A320",
-        "count": 93
-      },
-      {
-        "type": "Airbus A321",
-        "count": 32
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 18
-      },
-      {
-        "type": "Airbus A380",
-        "count": 12
-      },
-      {
-        "type": "Boeing 777",
-        "count": 59
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 44
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 20
-      }
-    ],
-    "verified": true,
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧"
-  },
-  {
-    "name": "Brussels Airlines",
-    "slug": "brussels-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Brussels-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 46,
-    "inService": 44,
-    "parked": 2,
-    "future": 1,
-    "averageAge": 17.3,
-    "breakdown": [
-      {
-        "count": 11,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 24,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 11,
-        "type": "Airbus A330"
-      }
-    ],
-    "verified": true,
-    "country": "Belgium",
-    "countryCode": "BE",
-    "flag": "🇧🇪"
-  },
-  {
-    "name": "Cathay Pacific",
-    "slug": "cathay-pacific",
-    "sourceUrl": "https://www.planespotters.net/airline/Cathay-Pacific",
-    "lastUpdated": "2026-12-19",
-    "totalCurrent": 181,
-    "inService": 177,
-    "parked": 4,
-    "future": 9,
-    "averageAge": 13.6,
-    "breakdown": [
-      {
-        "count": 19,
-        "type": "Airbus A321neo"
-      },
-      {
-        "count": 42,
-        "type": "Airbus A330-300"
-      },
-      {
-        "count": 30,
-        "type": "Airbus A350-900"
-      },
-      {
-        "count": 18,
-        "type": "Airbus A350-1000"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 747-400"
-      },
-      {
-        "count": 14,
-        "type": "Boeing 747-8"
-      },
-      {
-        "count": 17,
-        "type": "Boeing 777-300"
-      },
-      {
-        "count": 35,
-        "type": "Boeing 777-300ER"
-      }
-    ],
-    "verified": true,
-    "country": "Hong Kong",
-    "countryCode": "HK",
-    "flag": "🇭🇰"
-  },
-  {
-    "name": "Cebu Pacific",
-    "slug": "cebu-pacific",
-    "sourceUrl": "https://www.planespotters.net/airline/CEBU-Pacific-Air",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 100,
-    "inService": 89,
-    "parked": 11,
-    "future": 3,
-    "averageAge": 6.1,
-    "breakdown": [
-      {
-        "count": 18,
-        "type": "ATR 42/72"
-      },
-      {
-        "count": 39,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 28,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 15,
-        "type": "Airbus A330"
-      }
-    ],
-    "verified": true,
-    "country": "Philippines",
-    "countryCode": "PH",
-    "flag": "🇵🇭"
-  },
-  {
-    "name": "China Eastern Airlines",
-    "slug": "china-eastern-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/China-Eastern-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 686,
-    "inService": 659,
-    "parked": 27,
-    "future": 28,
-    "averageAge": 9.5,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 30
-      },
-      {
-        "type": "Airbus A320",
-        "count": 254
-      },
-      {
-        "type": "Airbus A321",
-        "count": 112
-      },
-      {
-        "type": "Airbus A330",
-        "count": 56
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 20
-      },
-      {
-        "type": "Boeing 737",
-        "count": 133
-      },
-      {
-        "type": "Boeing 777",
-        "count": 20
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 9
-      },
-      {
-        "type": "COMAC ARJ21/C909",
-        "count": 32
-      },
-      {
-        "type": "COMAC C919",
-        "count": 20
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "China Southern Airlines",
-    "slug": "china-southern-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/China-Southern-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 705,
-    "inService": 682,
-    "parked": 23,
-    "future": 29,
-    "averageAge": 9.4,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 9
-      },
-      {
-        "type": "Airbus A320",
-        "count": 167
-      },
-      {
-        "type": "Airbus A321",
-        "count": 187
-      },
-      {
-        "type": "Airbus A330",
-        "count": 25
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 20
-      },
-      {
-        "type": "Boeing 737",
-        "count": 206
-      },
-      {
-        "type": "Boeing 777",
-        "count": 20
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 22
-      },
-      {
-        "type": "COMAC ARJ21/C909",
-        "count": 35
-      },
-      {
-        "type": "COMAC C919",
-        "count": 14
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "Copa Airlines",
-    "slug": "copa-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/COPA",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 120,
-    "inService": 119,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 10,
-    "breakdown": [
-      {
-        "count": 120,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Panama",
-    "countryCode": "PA",
-    "flag": "🇵🇦"
-  },
-  {
-    "name": "Corendon Airlines",
-    "slug": "corendon-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Corendon-Airlines",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 13,
-    "inService": 6,
-    "parked": 7,
-    "future": 0,
-    "averageAge": 11.7,
-    "breakdown": [
-      {
-        "count": 13,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Turkey",
-    "countryCode": "TR",
-    "flag": "🇹🇷"
-  },
-  {
-    "name": "Delta Air Lines",
-    "slug": "delta-air-lines",
-    "sourceUrl": "https://www.planespotters.net/airline/Delta-Air-Lines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 1013,
-    "inService": 964,
-    "parked": 49,
-    "future": 12,
-    "averageAge": 14.9,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 99
-      },
-      {
-        "type": "Airbus A319",
-        "count": 57
-      },
-      {
-        "type": "Airbus A320",
-        "count": 38
-      },
-      {
-        "type": "Airbus A321",
-        "count": 239
-      },
-      {
-        "type": "Airbus A330",
-        "count": 81
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 43
-      },
-      {
-        "type": "Boeing 717",
-        "count": 74
-      },
-      {
-        "type": "Boeing 737",
-        "count": 240
-      },
-      {
-        "type": "Boeing 757",
-        "count": 85
-      },
-      {
-        "type": "Boeing 767",
-        "count": 57
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Discover Airlines",
-    "slug": "discover-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Discover-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 33,
-    "inService": 31,
-    "parked": 2,
-    "future": 5,
-    "averageAge": 13.8,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 18
-      },
-      {
-        "type": "Airbus A330",
-        "count": 15
-      }
-    ],
-    "verified": true,
-    "country": "Germany",
-    "countryCode": "DE",
-    "flag": "🇩🇪"
-  },
-  {
-    "name": "Drukair",
-    "slug": "drukair",
-    "sourceUrl": "https://www.planespotters.net/airline/Druk-Air-Royal-Bhutan-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 7,
-    "inService": 7,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 10.3,
-    "breakdown": [
-      {
-        "type": "ATR 72/42",
-        "count": 1
-      },
-      {
-        "type": "Airbus A319",
-        "count": 3
-      },
-      {
-        "type": "Airbus A320",
-        "count": 2
-      },
-      {
-        "type": "Pilatus PC-24",
-        "count": 1
-      }
-    ],
-    "verified": true,
-    "country": "Bhutan",
-    "countryCode": "BT",
-    "flag": "🇧🇹"
-  },
-  {
-    "name": "easyJet",
-    "slug": "easyjet",
-    "sourceUrl": "https://www.planespotters.net/airline/easyJet",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 199,
-    "inService": 184,
-    "parked": 15,
-    "future": 2,
-    "averageAge": 11.6,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 42
-      },
-      {
-        "type": "Airbus A320",
-        "count": 134
-      },
-      {
-        "type": "Airbus A321",
-        "count": 23
-      }
-    ],
-    "verified": true,
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧"
-  },
-  {
-    "name": "EgyptAir",
-    "slug": "egyptair",
-    "sourceUrl": "https://www.planespotters.net/airline/EgyptAir",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 72,
-    "inService": 66,
-    "parked": 6,
-    "future": 2,
-    "averageAge": 9.9,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 8
-      },
-      {
-        "type": "Airbus A321",
-        "count": 7
-      },
-      {
-        "type": "Airbus A330",
-        "count": 6
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 5
-      },
-      {
-        "type": "Boeing 737",
-        "count": 36
-      },
-      {
-        "type": "Boeing 777",
-        "count": 2
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 8
-      }
-    ],
-    "verified": true,
-    "country": "Egypt",
-    "countryCode": "EG",
-    "flag": "🇪🇬"
-  },
-  {
-    "name": "El Al",
-    "slug": "el-al",
-    "sourceUrl": "https://www.planespotters.net/airline/El-Al-Israel-Airlines",
-    "lastUpdated": "2026-12-27",
-    "totalCurrent": 55,
-    "inService": 52,
-    "parked": 3,
-    "future": 0,
-    "averageAge": 15.2,
-    "breakdown": [
-      {
-        "count": 31,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 18,
-        "type": "Boeing 787 Dreamliner"
-      }
-    ],
-    "verified": true,
-    "country": "Israel",
-    "countryCode": "IL",
-    "flag": "🇮🇱"
-  },
-  {
-    "name": "Emirates",
-    "slug": "emirates",
-    "sourceUrl": "https://www.planespotters.net/airline/Emirates",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 295,
-    "inService": 268,
-    "parked": 27,
-    "future": 24,
-    "averageAge": 11.0,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 1
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 33
-      },
-      {
-        "type": "Airbus A380",
-        "count": 116
-      },
-      {
-        "type": "Boeing 777",
-        "count": 145
-      }
-    ],
-    "verified": true,
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "flag": "🇦🇪"
-  },
-  {
-    "name": "Endeavor Air",
-    "slug": "endeavor-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Endeavor-Air",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 155,
-    "inService": 145,
-    "parked": 10,
-    "future": 10,
-    "averageAge": 16.4,
-    "breakdown": [
-      {
-        "type": "Bombardier CRJ-700",
-        "count": 15
-      },
-      {
-        "type": "Bombardier CRJ-900",
-        "count": 140
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Ethiopian Airlines",
-    "slug": "ethiopian-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Ethiopian-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 169,
-    "inService": 163,
-    "parked": 6,
-    "future": 4,
-    "averageAge": 9.4,
-    "breakdown": [
-      {
-        "count": 2,
-        "type": "ATR 42 / 72"
-      },
-      {
-        "count": 26,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 54,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 3,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 22,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 30,
-        "type": "Boeing 787 Dreamliner"
-      },
-      {
-        "count": 1,
-        "type": "De Havilland Canada DHC-6 Twin Otter"
-      },
-      {
-        "count": 31,
-        "type": "De Havilland Canada DHC-8 Dash 8"
-      }
-    ],
-    "verified": true,
-    "country": "Ethiopia",
-    "countryCode": "ET",
-    "flag": "🇪🇹"
-  },
-  {
-    "name": "Etihad Airways",
-    "slug": "etihad-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Etihad-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 139,
-    "inService": 136,
-    "parked": 3,
-    "future": 9,
-    "averageAge": 8.4,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 21
-      },
-      {
-        "type": "Airbus A321",
-        "count": 33
-      },
-      {
-        "type": "Airbus A330",
-        "count": 1
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 13
-      },
-      {
-        "type": "Airbus A380",
-        "count": 9
-      },
-      {
-        "type": "Boeing 777",
-        "count": 15
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 47
-      }
-    ],
-    "verified": true,
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "flag": "🇦🇪"
-  },
-  {
-    "name": "Eurowings",
-    "slug": "eurowings",
-    "sourceUrl": "https://www.planespotters.net/airline/Eurowings",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 69,
-    "inService": 65,
-    "parked": 4,
-    "future": 0,
-    "averageAge": 14.1,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 23
-      },
-      {
-        "type": "Airbus A320",
-        "count": 35
-      },
-      {
-        "type": "Airbus A321",
-        "count": 11
-      }
-    ],
-    "verified": true,
-    "country": "Germany",
-    "countryCode": "DE",
-    "flag": "🇩🇪"
-  },
-  {
-    "name": "EVA Air",
-    "slug": "eva-air",
-    "sourceUrl": "https://www.planespotters.net/airline/EVA-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 89,
-    "inService": 85,
-    "parked": 4,
-    "future": 0,
-    "averageAge": 10.0,
-    "breakdown": [
-      {
-        "type": "Airbus A321",
-        "count": 17
-      },
-      {
-        "type": "Airbus A330",
-        "count": 8
-      },
-      {
-        "type": "Boeing 777",
-        "count": 41
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 23
-      }
-    ],
-    "verified": true,
-    "country": "Taiwan",
-    "countryCode": "TW",
-    "flag": "🇹🇼"
-  },
-  {
-    "name": "Fiji Airways",
-    "slug": "fiji-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Fiji-Airways",
-    "lastUpdated": "2026-12-21",
-    "totalCurrent": 14,
-    "inService": 14,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 9.9,
-    "breakdown": [
-      {
-        "count": 4,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 4,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Fiji",
-    "countryCode": "FJ",
-    "flag": "🇫🇯"
-  },
-  {
-    "name": "Finnair",
-    "slug": "finnair",
-    "sourceUrl": "https://www.planespotters.net/airline/Finnair",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 80,
-    "inService": 74,
-    "parked": 6,
-    "future": 1,
-    "averageAge": 15.9,
-    "breakdown": [
-      {
-        "type": "ATR 72/42",
-        "count": 13
-      },
-      {
-        "type": "Airbus A319",
-        "count": 5
-      },
-      {
-        "type": "Airbus A320",
-        "count": 10
-      },
-      {
-        "type": "Airbus A321",
-        "count": 14
-      },
-      {
-        "type": "Airbus A330",
-        "count": 7
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 19
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 12
-      }
-    ],
-    "verified": true,
-    "country": "Finland",
-    "countryCode": "FI",
-    "flag": "🇫🇮"
-  },
-  {
-    "name": "Flair Airlines",
-    "slug": "flair-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Flair-Airlines",
-    "lastUpdated": "2026-12-21",
-    "totalCurrent": 21,
-    "inService": 21,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 8.3,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 21
-      }
-    ],
-    "verified": true,
-    "country": "Canada",
-    "countryCode": "CA",
-    "flag": "🇨🇦"
-  },
-  {
-    "name": "flydubai",
-    "slug": "flydubai",
-    "sourceUrl": "https://www.planespotters.net/airline/flydubai",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 102,
-    "inService": 98,
-    "parked": 4,
-    "future": 1,
-    "averageAge": 5.8,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 102
-      }
-    ],
-    "verified": true,
-    "country": "United Arab Emirates",
-    "countryCode": "AE",
-    "flag": "🇦🇪"
-  },
-  {
-    "name": "Frontier Airlines",
-    "slug": "frontier-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Frontier-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 159,
-    "inService": 157,
-    "parked": 2,
-    "future": 15,
-    "averageAge": 4.8,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 66
-      },
-      {
-        "type": "Airbus A321",
-        "count": 93
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Garuda Indonesia",
-    "slug": "garuda-indonesia",
-    "sourceUrl": "https://www.planespotters.net/airline/Garuda-Indonesia",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 77,
-    "inService": 69,
-    "parked": 8,
-    "future": 2,
-    "averageAge": 13.0,
-    "breakdown": [
-      {
-        "count": 17,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 1,
-        "type": "Airbus A340"
-      },
-      {
-        "count": 51,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 8,
-        "type": "Boeing 777"
-      }
-    ],
-    "verified": true,
-    "country": "Indonesia",
-    "countryCode": "ID",
-    "flag": "🇮🇩"
-  },
-  {
-    "name": "GOL Linhas Aereas",
-    "slug": "gol-linhas-aereas",
-    "sourceUrl": "https://www.planespotters.net/airline/GOL",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 149,
-    "inService": 144,
-    "parked": 5,
-    "future": 14,
-    "averageAge": 12,
-    "breakdown": [
-      {
-        "count": 2,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 147,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Brazil",
-    "countryCode": "BR",
-    "flag": "🇧🇷"
-  },
-  {
-    "name": "Gulf Air",
-    "slug": "gulf-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Gulf-Air",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 43,
-    "inService": 42,
-    "parked": 1,
-    "future": 3,
-    "averageAge": 6.6,
-    "breakdown": [
-      {
-        "count": 16,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 17,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 10,
-        "type": "Boeing 787 Dreamliner"
-      }
-    ],
-    "verified": true,
-    "country": "Bahrain",
-    "countryCode": "BH",
-    "flag": "🇧🇭"
-  },
-  {
-    "name": "Hainan Airlines",
-    "slug": "hainan-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Hainan-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 224,
-    "inService": 197,
-    "parked": 27,
-    "future": 6,
-    "averageAge": 9.5,
-    "breakdown": [
-      {
-        "count": 18,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 6,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 27,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 145,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 28,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "Hawaiian Airlines",
-    "slug": "hawaiian-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Hawaiian-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 73,
-    "inService": 69,
-    "parked": 4,
-    "future": 4,
-    "averageAge": 15.3,
-    "breakdown": [
-      {
-        "type": "Airbus A321",
-        "count": 18
-      },
-      {
-        "type": "Airbus A330",
-        "count": 35
-      },
-      {
-        "type": "Boeing 717",
-        "count": 19
-      },
-      {
-        "type": "Boeing 737",
-        "count": 1
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Iberia",
-    "slug": "iberia",
-    "sourceUrl": "https://www.planespotters.net/airline/Iberia",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 104,
-    "inService": 100,
-    "parked": 4,
-    "future": 14,
-    "averageAge": 9.9,
-    "breakdown": [
-      {
-        "count": 3,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 37,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 21,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 20,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 23,
-        "type": "Airbus A350 XWB"
-      }
-    ],
-    "verified": true,
-    "country": "Spain",
-    "countryCode": "ES",
-    "flag": "🇪🇸"
-  },
-  {
-    "name": "Icelandair",
-    "slug": "icelandair",
-    "sourceUrl": "https://www.planespotters.net/airline/Icelandair",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 46,
-    "inService": 38,
-    "parked": 8,
-    "future": 4,
-    "averageAge": 12.7,
-    "breakdown": [
-      {
-        "count": 2,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 8,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 21,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 757"
-      },
-      {
-        "count": 3,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 6,
-        "type": "De Havilland Canada DHC-8"
-      }
-    ],
-    "verified": true,
-    "country": "Iceland",
-    "countryCode": "IS",
-    "flag": "🇮🇸"
-  },
-  {
-    "name": "IndiGo",
-    "slug": "indigo",
-    "sourceUrl": "https://www.planespotters.net/airline/IndiGo",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 417,
-    "inService": 378,
-    "parked": 39,
-    "future": 32,
-    "averageAge": 4.5,
-    "breakdown": [
-      {
-        "type": "ATR 72/42",
-        "count": 44
-      },
-      {
-        "type": "Airbus A320",
-        "count": 181
-      },
-      {
-        "type": "Airbus A321",
-        "count": 192
-      }
-    ],
-    "verified": true,
-    "country": "India",
-    "countryCode": "IN",
-    "flag": "🇮🇳"
-  },
-  {
-    "name": "Japan Airlines",
-    "slug": "japan-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Japan-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 151,
-    "inService": 145,
-    "parked": 6,
-    "future": 0,
-    "averageAge": 13.1,
-    "breakdown": [
-      {
-        "count": 29,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 42,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 27,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 8,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 45,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "Japan",
-    "countryCode": "JP",
-    "flag": "🇯🇵"
-  },
-  {
-    "name": "Jazeera Airways",
-    "slug": "jazeera-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Jazeera-Airways",
-    "lastUpdated": "2026-12-24",
-    "totalCurrent": 24,
-    "inService": 23,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 9.9,
-    "breakdown": [
-      {
-        "count": 24,
-        "type": "Airbus A320"
-      }
-    ],
-    "verified": true,
-    "country": "Kuwait",
-    "countryCode": "KW",
-    "flag": "🇰🇼"
-  },
-  {
-    "name": "Jeju Air",
-    "slug": "jeju-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Jeju-Air",
-    "lastUpdated": "2026-12-27",
-    "totalCurrent": 44,
-    "inService": 44,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 11.9,
-    "breakdown": [
-      {
-        "count": 44,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "South Korea",
-    "countryCode": "KR",
-    "flag": "🇰🇷"
-  },
-  {
-    "name": "Jet2",
-    "slug": "jet2",
-    "sourceUrl": "https://www.planespotters.net/airline/Jet2",
-    "lastUpdated": "2026-12-27",
-    "totalCurrent": 134,
-    "inService": 122,
-    "parked": 12,
-    "future": 9,
-    "averageAge": 13.4,
-    "breakdown": [
-      {
-        "count": 36,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 98,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧"
-  },
-  {
-    "name": "JetBlue",
-    "slug": "jetblue",
-    "sourceUrl": "https://www.planespotters.net/airline/JetBlue-Airways",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 302,
-    "inService": 289,
-    "parked": 13,
-    "future": 0,
-    "averageAge": 12.5,
-    "breakdown": [
-      {
-        "count": 71,
-        "type": "Airbus A220"
-      },
-      {
-        "count": 129,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 102,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "JSX",
-    "slug": "jsx",
-    "sourceUrl": "https://www.planespotters.net/airline/JSX",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Kenya Airways",
-    "slug": "kenya-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Kenya-Airways",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 34,
-    "inService": 24,
-    "parked": 10,
-    "future": 0,
-    "averageAge": 15.2,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 13
-      },
-      {
-        "type": "Boeing 777",
-        "count": 1
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 9
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 11
-      }
-    ],
-    "verified": true,
-    "country": "Kenya",
-    "countryCode": "KE",
-    "flag": "🇰🇪"
-  },
-  {
-    "name": "KLM",
-    "slug": "klm",
-    "sourceUrl": "https://www.planespotters.net/airline/KLM-Royal-Dutch-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 122,
-    "inService": 117,
-    "parked": 5,
-    "future": 5,
-    "averageAge": 12.8,
-    "breakdown": [
-      {
-        "type": "Airbus A321",
-        "count": 18
-      },
-      {
-        "type": "Airbus A330",
-        "count": 8
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 1
-      },
-      {
-        "type": "Boeing 737",
-        "count": 36
-      },
-      {
-        "type": "Boeing 777",
-        "count": 31
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 28
-      }
-    ],
-    "verified": true,
-    "country": "Netherlands",
-    "countryCode": "NL",
-    "flag": "🇳🇱"
-  },
-  {
-    "name": "Korean Air",
-    "slug": "korean-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Korean-Air",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 234,
-    "inService": 218,
-    "parked": 16,
-    "future": 1,
-    "averageAge": 11.0,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 10
-      },
-      {
-        "type": "Airbus A321",
-        "count": 43
-      },
-      {
-        "type": "Airbus A330",
-        "count": 31
-      },
-      {
-        "type": "Airbus A350",
-        "count": 18
-      },
-      {
-        "type": "Airbus A380",
-        "count": 11
-      },
-      {
-        "type": "Boeing 737",
-        "count": 23
-      },
-      {
-        "type": "Boeing 747",
-        "count": 15
-      },
-      {
-        "type": "Boeing 777",
-        "count": 47
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 33
-      },
-      {
-        "type": "Bombardier BD-700",
-        "count": 1
-      },
-      {
-        "type": "Gulfstream G650",
-        "count": 1
-      },
-      {
-        "type": "Gulfstream G700/G800",
-        "count": 1
-      }
-    ],
-    "verified": true,
-    "country": "South Korea",
-    "countryCode": "KR",
-    "flag": "🇰🇷"
-  },
-  {
-    "name": "Kuwait Airways",
-    "slug": "kuwait-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Kuwait-Airways",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 33,
-    "inService": 29,
-    "parked": 4,
-    "future": 1,
-    "averageAge": 5.6,
-    "breakdown": [
-      {
-        "count": 9,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 4,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 10,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 10,
-        "type": "Boeing 777"
-      }
-    ],
-    "verified": true,
-    "country": "Kuwait",
-    "countryCode": "KW",
-    "flag": "🇰🇼"
-  },
-  {
-    "name": "LATAM Airlines",
-    "slug": "latam-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/LATAM-Airlines-Group",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 403,
-    "inService": 377,
-    "parked": 26,
-    "future": 23,
-    "averageAge": 12.3,
-    "breakdown": [
-      {
-        "count": 39,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 196,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 76,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 29,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 10,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 41,
-        "type": "Boeing 787"
-      },
-      {
-        "count": 12,
-        "type": "Embraer E-Jet E2"
-      }
-    ],
-    "verified": true,
-    "country": "Chile",
-    "countryCode": "CL",
-    "flag": "🇨🇱"
-  },
-  {
-    "name": "Loganair",
-    "slug": "loganair",
-    "sourceUrl": "https://www.planespotters.net/airline/Loganair",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 37,
-    "inService": 33,
-    "parked": 4,
-    "future": 0,
-    "averageAge": 21.5,
-    "breakdown": [
-      {
-        "type": "ATR 42/72",
-        "count": 22
-      },
-      {
-        "type": "Britten-Norman BN-2 Islander",
-        "count": 2
-      },
-      {
-        "type": "De Havilland Canada DHC-6 Twin Otter",
-        "count": 3
-      },
-      {
-        "type": "Embraer ERJ-145",
-        "count": 10
-      }
-    ],
-    "verified": true,
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧"
-  },
-  {
-    "name": "LOT Polish Airlines",
-    "slug": "lot-polish-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/LOT-Polish-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 82,
-    "inService": 74,
-    "parked": 8,
-    "future": 5,
-    "averageAge": 9.6,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 31
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 15
-      },
-      {
-        "type": "Embraer E2",
-        "count": 3
-      },
-      {
-        "type": "Embraer ERJ-170",
-        "count": 11
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 22
-      }
-    ],
-    "verified": true,
-    "country": "Poland",
-    "countryCode": "PL",
-    "flag": "🇵🇱"
-  },
-  {
-    "name": "Lufthansa",
-    "slug": "lufthansa",
-    "sourceUrl": "https://www.planespotters.net/airline/Lufthansa",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 258,
-    "inService": 223,
-    "parked": 35,
-    "future": 26,
-    "averageAge": 13.7,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 20
-      },
-      {
-        "type": "Airbus A320",
-        "count": 70
-      },
-      {
-        "type": "Airbus A321",
-        "count": 68
-      },
-      {
-        "type": "Airbus A330",
-        "count": 3
-      },
-      {
-        "type": "Airbus A340",
-        "count": 11
-      },
-      {
-        "type": "Airbus A350",
-        "count": 32
-      },
-      {
-        "type": "Airbus A380",
-        "count": 8
-      },
-      {
-        "type": "Boeing 747",
-        "count": 23
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 23
-      }
-    ],
-    "verified": true,
-    "country": "Germany",
-    "countryCode": "DE",
-    "flag": "🇩🇪"
-  },
-  {
-    "name": "Malaysia Airlines",
-    "slug": "malaysia-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Malaysia-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 95,
-    "inService": 89,
-    "parked": 6,
-    "future": 3,
-    "averageAge": 9.7,
-    "breakdown": [
-      {
-        "count": 31,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 7,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 57,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Malaysia",
-    "countryCode": "MY",
-    "flag": "🇲🇾"
-  },
-  {
-    "name": "Mesa Airlines",
-    "slug": "mesa-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Mesa-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 60,
-    "inService": 57,
-    "parked": 3,
-    "future": 0,
-    "averageAge": 11.1,
-    "breakdown": [
-      {
-        "count": 60,
-        "type": "Embraer ERJ-170"
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Middle East Airlines",
-    "slug": "middle-east-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/MEA-Middle-East-Airlines",
-    "lastUpdated": "2026-12-25",
-    "totalCurrent": 27,
-    "inService": 25,
-    "parked": 2,
-    "future": 5,
-    "averageAge": 10.5,
-    "breakdown": [
-      {
-        "count": 10,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 11,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 5,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 1,
-        "type": "Embraer EMB-545/550"
-      }
-    ],
-    "verified": true,
-    "country": "Lebanon",
-    "countryCode": "LB",
-    "flag": "🇱🇧"
-  },
-  {
-    "name": "Norwegian",
-    "slug": "norwegian",
-    "sourceUrl": "https://www.planespotters.net/airline/Norwegian",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 149,
-    "inService": 130,
-    "parked": 19,
-    "future": 1,
-    "averageAge": 14.2,
-    "breakdown": [
-      {
-        "count": 99,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 47,
-        "type": "De Havilland Canada DHC-8"
-      },
-      {
-        "count": 3,
-        "type": "Embraer E-Jet E2"
-      }
-    ],
-    "verified": true,
-    "country": "Norway",
-    "countryCode": "NO",
-    "flag": "🇳🇴"
-  },
-  {
-    "name": "Oman Air",
-    "slug": "oman-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Oman-Air",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 32,
-    "inService": 31,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 7.3,
-    "breakdown": [
-      {
-        "count": 20,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 12,
-        "type": "Boeing 787 Dreamliner"
-      }
-    ],
-    "verified": true,
-    "country": "Oman",
-    "countryCode": "OM",
-    "flag": "🇴🇲"
-  },
-  {
-    "name": "Pakistan International Airlines",
-    "slug": "pakistan-international-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Pakistan-International-Airlines",
-    "lastUpdated": "2026-12-25",
-    "totalCurrent": 32,
-    "inService": 17,
-    "parked": 15,
-    "future": 0,
-    "averageAge": 19.1,
-    "breakdown": [
-      {
-        "type": "ATR 42/72",
-        "count": 3
-      },
-      {
-        "type": "Airbus A320",
-        "count": 17
-      },
-      {
-        "type": "Boeing 777",
-        "count": 12
-      }
-    ],
-    "verified": true,
-    "country": "Pakistan",
-    "countryCode": "PK",
-    "flag": "🇵🇰"
-  },
-  {
-    "name": "Pegasus Airlines",
-    "slug": "pegasus-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Pegasus",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 133,
-    "inService": 124,
-    "parked": 9,
-    "future": 2,
-    "averageAge": 5.9,
-    "breakdown": [
-      {
-        "count": 51,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 73,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 9,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Turkey",
-    "countryCode": "TR",
-    "flag": "🇹🇷"
-  },
-  {
-    "name": "Philippine Airlines",
-    "slug": "philippine-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Philippine-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 88,
-    "inService": 80,
-    "parked": 8,
-    "future": 3,
-    "averageAge": 11.6,
-    "breakdown": [
-      {
-        "count": 20,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 31,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 10,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 7,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 10,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 10,
-        "type": "De Havilland Canada DHC-8 Dash 8"
-      }
-    ],
-    "verified": true,
-    "country": "Philippines",
-    "countryCode": "PH",
-    "flag": "🇵🇭"
-  },
-  {
-    "name": "Polaris Airlines",
-    "slug": "polaris-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Polaris-Airlines",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Moldova",
-    "countryCode": "MD",
-    "flag": "🇲🇩"
-  },
-  {
-    "name": "Porter Airlines",
-    "slug": "porter-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Porter-Airlines",
-    "lastUpdated": "2026-12-24",
-    "totalCurrent": 80,
-    "inService": 79,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 6.8,
-    "breakdown": [
-      {
-        "type": "Bombardier DHC-8 Dash 8",
-        "count": 24
-      },
-      {
-        "type": "Embraer E2",
-        "count": 56
-      }
-    ],
-    "verified": true,
-    "country": "Canada",
-    "countryCode": "CA",
-    "flag": "🇨🇦"
-  },
-  {
-    "name": "Qantas",
-    "slug": "qantas",
-    "sourceUrl": "https://www.planespotters.net/airline/Qantas",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 135,
-    "inService": 130,
-    "parked": 5,
-    "future": 11,
-    "averageAge": 16.4,
-    "breakdown": [
-      {
-        "type": "Airbus A321",
-        "count": 7
-      },
-      {
-        "type": "Airbus A330",
-        "count": 28
-      },
-      {
-        "type": "Airbus A380",
-        "count": 10
-      },
-      {
-        "type": "Boeing 737",
-        "count": 76
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 14
-      }
-    ],
-    "verified": true,
-    "country": "Australia",
-    "countryCode": "AU",
-    "flag": "🇦🇺"
-  },
-  {
-    "name": "QantasLink",
-    "slug": "qantaslink",
-    "sourceUrl": "https://www.planespotters.net/airline/QantasLink",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 129,
-    "inService": 120,
-    "parked": 9,
-    "future": 3,
-    "averageAge": 17.1,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 18
-      },
-      {
-        "type": "Airbus A319",
-        "count": 9
-      },
-      {
-        "type": "Airbus A320",
-        "count": 19
-      },
-      {
-        "type": "Bombardier DHC-8 Dash 8",
-        "count": 43
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 31
-      },
-      {
-        "type": "Fokker",
-        "count": 9
-      }
-    ],
-    "verified": true,
-    "country": "Australia",
-    "countryCode": "AU",
-    "flag": "🇦🇺"
-  },
-  {
-    "name": "Qatar Airways",
-    "slug": "qatar-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Qatar-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 256,
-    "inService": 250,
-    "parked": 6,
-    "future": 22,
-    "averageAge": 10.1,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 23
-      },
-      {
-        "type": "Airbus A321",
-        "count": 7
-      },
-      {
-        "type": "Airbus A350",
-        "count": 64
-      },
-      {
-        "type": "Airbus A380",
-        "count": 7
-      },
-      {
-        "type": "Boeing 777",
-        "count": 94
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 61
-      }
-    ],
-    "verified": true,
-    "country": "Qatar",
-    "countryCode": "QA",
-    "flag": "🇶🇦"
-  },
-  {
-    "name": "Republic Airways",
-    "slug": "republic-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Republic-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 223,
-    "inService": 216,
-    "parked": 7,
-    "future": 0,
-    "averageAge": 14.2,
-    "breakdown": [
-      {
-        "count": 223,
-        "type": "Embraer ERJ-170"
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Riyadh Air",
-    "slug": "riyadh-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Riyadh-Air",
-    "lastUpdated": "2026-12-22",
-    "totalCurrent": 12,
-    "inService": 11,
-    "parked": 1,
-    "future": 4,
-    "averageAge": 1.3,
-    "breakdown": [
-      {
-        "type": "Airbus A321",
-        "count": 1
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 11
-      }
-    ],
-    "verified": true,
-    "country": "Saudi Arabia",
-    "countryCode": "SA",
-    "flag": "🇸🇦"
-  },
-  {
-    "name": "Royal Air Maroc",
-    "slug": "royal-air-maroc",
-    "sourceUrl": "https://www.planespotters.net/airline/Royal-Air-Maroc",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 73,
-    "inService": 72,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 11.9,
-    "breakdown": [
-      {
-        "count": 6,
-        "type": "ATR 42 / 72"
-      },
-      {
-        "count": 47,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 1,
-        "type": "Boeing 767"
-      },
-      {
-        "count": 13,
-        "type": "Boeing 787 Dreamliner"
-      },
-      {
-        "count": 6,
-        "type": "Embraer ERJ-190"
-      }
-    ],
-    "verified": true,
-    "country": "Morocco",
-    "countryCode": "MA",
-    "flag": "🇲🇦"
-  },
-  {
-    "name": "Royal Jordanian",
-    "slug": "royal-jordanian",
-    "sourceUrl": "https://www.planespotters.net/airline/Royal-Jordanian",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 40,
-    "inService": 35,
-    "parked": 5,
-    "future": 1,
-    "averageAge": 4.2,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 16
-      },
-      {
-        "type": "Airbus A321",
-        "count": 3
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 9
-      },
-      {
-        "type": "Bombardier BD-700",
-        "count": 3
-      },
-      {
-        "type": "Embraer E2",
-        "count": 9
-      }
-    ],
-    "verified": true,
-    "country": "Jordan",
-    "countryCode": "JO",
-    "flag": "🇯🇴"
-  },
-  {
-    "name": "RwandAir",
-    "slug": "rwandair",
-    "sourceUrl": "https://www.planespotters.net/airline/RwandAir",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 12,
-    "inService": 11,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 14.4,
-    "breakdown": [
-      {
-        "count": 4,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 2,
-        "type": "De Havilland Canada DHC-8 Dash 8"
-      }
-    ],
-    "verified": true,
-    "country": "Rwanda",
-    "countryCode": "RW",
-    "flag": "🇷🇼"
-  },
-  {
-    "name": "Ryanair",
-    "slug": "ryanair",
-    "sourceUrl": "https://www.planespotters.net/airline/Ryanair",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 344,
-    "inService": 328,
-    "parked": 16,
-    "future": 10,
-    "averageAge": 11.3,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 340
-      },
-      {
-        "type": "Bombardier Challenger 300",
-        "count": 4
-      }
-    ],
-    "verified": true,
-    "country": "Ireland",
-    "countryCode": "IE",
-    "flag": "🇮🇪"
-  },
-  {
-    "name": "SAS Scandinavian Airlines",
-    "slug": "sas-scandinavian-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/SAS",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 141,
-    "inService": 131,
-    "parked": 10,
-    "future": 6,
-    "averageAge": 9.4,
-    "breakdown": [
-      {
-        "count": 7,
-        "type": "ATR 42/72"
-      },
-      {
-        "count": 3,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 83,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 3,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 8,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 6,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 1,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 14,
-        "type": "Bombardier CRJ-900"
-      },
-      {
-        "count": 16,
-        "type": "Embraer ERJ-190"
-      }
-    ],
-    "verified": true,
-    "country": "Sweden",
-    "countryCode": "SE",
-    "flag": "🇸🇪"
-  },
-  {
-    "name": "Saudia",
-    "slug": "saudia",
-    "sourceUrl": "https://www.planespotters.net/airline/Saudi-Arabian-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 172,
-    "inService": 161,
-    "parked": 11,
-    "future": 11,
-    "averageAge": 10.5,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 37
-      },
-      {
-        "type": "Airbus A321",
-        "count": 34
-      },
-      {
-        "type": "Airbus A330",
-        "count": 36
-      },
-      {
-        "type": "Boeing 777",
-        "count": 44
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 21
-      }
-    ],
-    "verified": true,
-    "country": "Saudi Arabia",
-    "countryCode": "SA",
-    "flag": "🇸🇦"
-  },
-  {
-    "name": "Scoot",
-    "slug": "scoot",
-    "sourceUrl": "https://www.planespotters.net/airline/Scoot",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 65,
-    "inService": 60,
-    "parked": 5,
-    "future": 3,
-    "averageAge": 6.4,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 18
-      },
-      {
-        "type": "Airbus A321",
-        "count": 14
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 24
-      },
-      {
-        "type": "Embraer E2",
-        "count": 9
-      }
-    ],
-    "verified": true,
-    "country": "Singapore",
-    "countryCode": "SG",
-    "flag": "🇸🇬"
-  },
-  {
-    "name": "Shenzhen Airlines",
-    "slug": "shenzhen-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Shenzhen-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 212,
-    "inService": 194,
-    "parked": 18,
-    "future": 0,
-    "averageAge": 11.4,
-    "breakdown": [
-      {
-        "count": 106,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 11,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 6,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 2,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 87,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "Sichuan Airlines",
-    "slug": "sichuan-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Sichuan-Airlines",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 221,
-    "inService": 198,
-    "parked": 23,
-    "future": 8,
-    "averageAge": 10.2,
-    "breakdown": [
-      {
-        "count": 18,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 102,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 78,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 17,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 6,
-        "type": "Airbus A350 XWB"
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "Singapore Airlines",
-    "slug": "singapore-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Singapore-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 165,
-    "inService": 161,
-    "parked": 4,
-    "future": 15,
-    "averageAge": 9.1,
-    "breakdown": [
-      {
-        "type": "Airbus A350 XWB",
-        "count": 65
-      },
-      {
-        "type": "Airbus A380",
-        "count": 12
-      },
-      {
-        "type": "Boeing 737",
-        "count": 26
-      },
-      {
-        "type": "Boeing 747",
-        "count": 7
-      },
-      {
-        "type": "Boeing 777",
-        "count": 27
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 28
-      }
-    ],
-    "verified": true,
-    "country": "Singapore",
-    "countryCode": "SG",
-    "flag": "🇸🇬"
-  },
-  {
-    "name": "SkyWest Airlines",
-    "slug": "skywest-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/SkyWest-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 604,
-    "inService": 524,
-    "parked": 80,
-    "future": 0,
-    "averageAge": 15.5,
-    "breakdown": [
-      {
-        "count": 130,
-        "type": "Bombardier CRJ-100 Series"
-      },
-      {
-        "count": 139,
-        "type": "Bombardier CRJ-700"
-      },
-      {
-        "count": 44,
-        "type": "Bombardier CRJ-900"
-      },
-      {
-        "count": 291,
-        "type": "Embraer ERJ-170"
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Smartwings",
-    "slug": "smartwings",
-    "sourceUrl": "https://www.planespotters.net/airline/Smartwings",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 39,
-    "inService": 30,
-    "parked": 9,
-    "future": 0,
-    "averageAge": 11.5,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 4
-      },
-      {
-        "type": "Boeing 737",
-        "count": 35
-      }
-    ],
-    "verified": true,
-    "country": "Czech Republic",
-    "countryCode": "CZ",
-    "flag": "🇨🇿"
-  },
-  {
-    "name": "South African Airways",
-    "slug": "south-african-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/South-African-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 19,
-    "inService": 18,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 14.4,
-    "breakdown": [
-      {
-        "count": 15,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 2,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 2,
-        "type": "Airbus A340"
-      }
-    ],
-    "verified": true,
-    "country": "South Africa",
-    "countryCode": "ZA",
-    "flag": "🇿🇦"
-  },
-  {
-    "name": "Southwest Airlines",
-    "slug": "southwest-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Southwest-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 813,
-    "inService": 787,
-    "parked": 26,
-    "future": 44,
-    "averageAge": 10.8,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 813
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Spirit Airlines",
-    "slug": "spirit-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Spirit-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 0,
-    "inService": 0,
-    "parked": 0,
-    "future": 0,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Spring Airlines",
-    "slug": "spring-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Spring-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 140,
-    "inService": 137,
-    "parked": 3,
-    "future": 1,
-    "averageAge": 8.7,
-    "breakdown": [
-      {
-        "count": 128,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 12,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "Sun Country Airlines",
-    "slug": "sun-country-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Sun-Country-Airlines",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 68,
-    "inService": 67,
-    "parked": 1,
-    "future": 2,
-    "averageAge": 19.5,
-    "breakdown": [
-      {
-        "count": 68,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "SunExpress",
-    "slug": "sunexpress",
-    "sourceUrl": "https://www.planespotters.net/airline/SunExpress",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 80,
-    "inService": 75,
-    "parked": 5,
-    "future": 0,
-    "averageAge": 11.0,
-    "breakdown": [
-      {
-        "count": 80,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Turkey",
-    "countryCode": "TR",
-    "flag": "🇹🇷"
-  },
-  {
-    "name": "SWISS",
-    "slug": "swiss",
-    "sourceUrl": "https://www.planespotters.net/airline/Swiss",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 91,
-    "inService": 78,
-    "parked": 13,
-    "future": 3,
-    "averageAge": 10.5,
-    "breakdown": [
-      {
-        "type": "Airbus A220",
-        "count": 28
-      },
-      {
-        "type": "Airbus A320",
-        "count": 18
-      },
-      {
-        "type": "Airbus A321",
-        "count": 12
-      },
-      {
-        "type": "Airbus A330",
-        "count": 14
-      },
-      {
-        "type": "Airbus A340",
-        "count": 3
-      },
-      {
-        "type": "Airbus A350",
-        "count": 4
-      },
-      {
-        "type": "Boeing 777",
-        "count": 12
-      }
-    ],
-    "verified": true,
-    "country": "Switzerland",
-    "countryCode": "CH",
-    "flag": "🇨🇭"
-  },
-  {
-    "name": "TAP Air Portugal",
-    "slug": "tap-air-portugal",
-    "sourceUrl": "https://www.planespotters.net/airline/TAP-Air-Portugal",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 109,
-    "inService": 102,
-    "parked": 7,
-    "future": 2,
-    "averageAge": 10.9,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 3
-      },
-      {
-        "type": "Airbus A320",
-        "count": 35
-      },
-      {
-        "type": "Airbus A321",
-        "count": 29
-      },
-      {
-        "type": "Airbus A330",
-        "count": 23
-      },
-      {
-        "type": "Embraer ERJ-190",
-        "count": 19
-      }
-    ],
-    "verified": true,
-    "country": "Portugal",
-    "countryCode": "PT",
-    "flag": "🇵🇹"
-  },
-  {
-    "name": "Thai Airways",
-    "slug": "thai-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Thai-Airways-International",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 102,
-    "inService": 90,
-    "parked": 12,
-    "future": 3,
-    "averageAge": 9.7,
-    "breakdown": [
-      {
-        "count": 20,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 15,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 6,
-        "type": "Airbus A330"
-      },
-      {
-        "count": 21,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 18,
-        "type": "Boeing 777"
-      },
-      {
-        "count": 22,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "Thailand",
-    "countryCode": "TH",
-    "flag": "🇹🇭"
-  },
-  {
-    "name": "Transavia",
-    "slug": "transavia",
-    "sourceUrl": "https://www.planespotters.net/airline/Transavia",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 50,
-    "inService": 45,
-    "parked": 5,
-    "future": 4,
-    "averageAge": 8.3,
-    "breakdown": [
-      {
-        "count": 21,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 29,
-        "type": "Boeing 737"
-      }
-    ],
-    "verified": true,
-    "country": "Netherlands",
-    "countryCode": "NL",
-    "flag": "🇳🇱"
-  },
-  {
-    "name": "TUI Airways",
-    "slug": "tui-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/TUI-Airways",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 71,
-    "inService": 67,
-    "parked": 4,
-    "future": 0,
-    "averageAge": 9.7,
-    "breakdown": [
-      {
-        "count": 58,
-        "type": "Boeing 737"
-      },
-      {
-        "count": 13,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧"
-  },
-  {
-    "name": "Tunisair",
-    "slug": "tunisair",
-    "sourceUrl": "https://www.planespotters.net/airline/Tunisair",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 18,
-    "inService": 11,
-    "parked": 7,
-    "future": 0,
-    "averageAge": 11.9,
-    "breakdown": [
-      {
-        "count": 1,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 15,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 2,
-        "type": "Airbus A330"
-      }
-    ],
-    "verified": true,
-    "country": "Tunisia",
-    "countryCode": "TN",
-    "flag": "🇹🇳"
-  },
-  {
-    "name": "Turkish Airlines",
-    "slug": "turkish-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Turkish-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 419,
-    "inService": 368,
-    "parked": 51,
-    "future": 8,
-    "averageAge": 9.8,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 6
-      },
-      {
-        "type": "Airbus A320",
-        "count": 19
-      },
-      {
-        "type": "Airbus A321",
-        "count": 142
-      },
-      {
-        "type": "Airbus A330",
-        "count": 57
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 36
-      },
-      {
-        "type": "Boeing 737",
-        "count": 86
-      },
-      {
-        "type": "Boeing 777",
-        "count": 45
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 28
-      }
-    ],
-    "verified": true,
-    "country": "Turkey",
-    "countryCode": "TR",
-    "flag": "🇹🇷"
-  },
-  {
-    "name": "UNI Air",
-    "slug": "uni-air",
-    "sourceUrl": "https://www.planespotters.net/airline/UNI-Airways",
-    "lastUpdated": "2026-12-28",
-    "totalCurrent": 14,
-    "inService": 13,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 12.7,
-    "breakdown": [
-      {
-        "type": "ATR 42/72",
-        "count": 14
-      }
-    ],
-    "verified": true,
-    "country": "Taiwan",
-    "countryCode": "TW",
-    "flag": "🇹🇼"
-  },
-  {
-    "name": "United Airlines",
-    "slug": "united-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/United-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 1169,
-    "inService": 1091,
-    "parked": 78,
-    "future": 84,
-    "averageAge": 14.6,
-    "breakdown": [
-      {
-        "type": "Airbus A319",
-        "count": 63
-      },
-      {
-        "type": "Airbus A320",
-        "count": 59
-      },
-      {
-        "type": "Airbus A321",
-        "count": 88
-      },
-      {
-        "type": "Boeing 737",
-        "count": 650
-      },
-      {
-        "type": "Boeing 757",
-        "count": 61
-      },
-      {
-        "type": "Boeing 767",
-        "count": 53
-      },
-      {
-        "type": "Boeing 777",
-        "count": 96
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 99
-      }
-    ],
-    "verified": true,
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸"
-  },
-  {
-    "name": "Uzbekistan Airways",
-    "slug": "uzbekistan-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Uzbekistan-Airways",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Uzbekistan",
-    "countryCode": "UZ",
-    "flag": "🇺🇿"
-  },
-  {
-    "name": "VietJet Air",
-    "slug": "vietjet-air",
-    "sourceUrl": "https://www.planespotters.net/airline/VietJetAir",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 112,
-    "inService": 76,
-    "parked": 36,
-    "future": 23,
-    "averageAge": 7.8,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 15
-      },
-      {
-        "type": "Airbus A321",
-        "count": 88
-      },
-      {
-        "type": "Airbus A330",
-        "count": 9
-      }
-    ],
-    "verified": true,
-    "country": "Vietnam",
-    "countryCode": "VN",
-    "flag": "🇻🇳"
-  },
-  {
-    "name": "Vietnam Airlines",
-    "slug": "vietnam-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Vietnam-Airlines",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 97,
-    "inService": 86,
-    "parked": 11,
-    "future": 1,
-    "averageAge": 11.2,
-    "breakdown": [
-      {
-        "count": 4,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 62,
-        "type": "Airbus A321"
-      },
-      {
-        "count": 14,
-        "type": "Airbus A350 XWB"
-      },
-      {
-        "count": 17,
-        "type": "Boeing 787"
-      }
-    ],
-    "verified": true,
-    "country": "Vietnam",
-    "countryCode": "VN",
-    "flag": "🇻🇳"
-  },
-  {
-    "name": "Virgin Atlantic",
-    "slug": "virgin-atlantic",
-    "sourceUrl": "https://www.planespotters.net/airline/Virgin-Atlantic",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 43,
-    "inService": 41,
-    "parked": 2,
-    "future": 4,
-    "averageAge": 8.4,
-    "breakdown": [
-      {
-        "type": "Airbus A330",
-        "count": 14
-      },
-      {
-        "type": "Airbus A350 XWB",
-        "count": 12
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 17
-      }
-    ],
-    "verified": true,
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧"
-  },
-  {
-    "name": "Virgin Australia",
-    "slug": "virgin-australia",
-    "sourceUrl": "https://www.planespotters.net/airline/Virgin-Australia",
-    "lastUpdated": "2026-12-24",
-    "totalCurrent": 113,
-    "inService": 112,
-    "parked": 1,
-    "future": 0,
-    "averageAge": 11.0,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 107
-      },
-      {
-        "type": "Embraer E2",
-        "count": 6
-      }
-    ],
-    "verified": true,
-    "country": "Australia",
-    "countryCode": "AU",
-    "flag": "🇦🇺"
-  },
-  {
-    "name": "Volaris",
-    "slug": "volaris",
-    "sourceUrl": "https://www.planespotters.net/airline/Volaris",
-    "lastUpdated": "2026-12-26",
-    "totalCurrent": 143,
-    "inService": 119,
-    "parked": 24,
-    "future": 0,
-    "averageAge": 6.9,
-    "breakdown": [
-      {
-        "count": 93,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 50,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "Mexico",
-    "countryCode": "MX",
-    "flag": "🇲🇽"
-  },
-  {
-    "name": "Vueling",
-    "slug": "vueling",
-    "sourceUrl": "https://www.planespotters.net/airline/Vueling",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 127,
-    "inService": 118,
-    "parked": 9,
-    "future": 3,
-    "averageAge": 13.4,
-    "breakdown": [
-      {
-        "count": 6,
-        "type": "Airbus A319"
-      },
-      {
-        "count": 99,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 22,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "Spain",
-    "countryCode": "ES",
-    "flag": "🇪🇸"
-  },
-  {
-    "name": "WestJet",
-    "slug": "westjet",
-    "sourceUrl": "https://www.planespotters.net/airline/WestJet",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 191,
-    "inService": 185,
-    "parked": 6,
-    "future": 7,
-    "averageAge": 10.1,
-    "breakdown": [
-      {
-        "type": "Boeing 737",
-        "count": 149
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 7
-      },
-      {
-        "type": "De Havilland Canada DHC-8 Dash 8",
-        "count": 35
-      }
-    ],
-    "verified": true,
-    "country": "Canada",
-    "countryCode": "CA",
-    "flag": "🇨🇦"
-  },
-  {
-    "name": "Wizz Air",
-    "slug": "wizz-air",
-    "sourceUrl": "https://www.planespotters.net/airline/Wizz-Air-Hungary",
-    "lastUpdated": "2026-12-30",
-    "totalCurrent": 118,
-    "inService": 106,
-    "parked": 12,
-    "future": 2,
-    "averageAge": 4.9,
-    "breakdown": [
-      {
-        "count": 3,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 115,
-        "type": "Airbus A321"
-      }
-    ],
-    "verified": true,
-    "country": "Hungary",
-    "countryCode": "HU",
-    "flag": "🇭🇺"
-  },
-  {
-    "name": "Xiamen Airlines",
-    "slug": "xiamen-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Xiamen-Airlines",
-    "lastUpdated": "2026-12-29",
-    "totalCurrent": 176,
-    "inService": 169,
-    "parked": 7,
-    "future": 1,
-    "averageAge": 10.1,
-    "breakdown": [
-      {
-        "type": "Airbus A320",
-        "count": 10
-      },
-      {
-        "type": "Airbus A321",
-        "count": 17
-      },
-      {
-        "type": "Boeing 737",
-        "count": 139
-      },
-      {
-        "type": "Boeing 787 Dreamliner",
-        "count": 10
-      }
-    ],
-    "verified": true,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "FlyArystan",
-    "slug": "flyarystan",
-    "sourceUrl": "https://www.planespotters.net/airline/FlyArystan",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Kazakhstan",
-    "countryCode": "KZ",
-    "flag": "🇰🇿"
-  },
-  {
-    "name": "Batik Air Malaysia",
-    "slug": "batik-air-malaysia",
-    "sourceUrl": "https://www.planespotters.net/airline/Batik-Air-Malaysia",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Malaysia",
-    "countryCode": "MY",
-    "flag": "🇲🇾"
-  },
-  {
-    "name": "Edelweiss",
-    "slug": "edelweiss",
-    "sourceUrl": "https://www.planespotters.net/airline/Edelweiss-Air",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Switzerland",
-    "countryCode": "CH",
-    "flag": "🇨🇭"
-  },
-  {
-    "name": "Neos",
-    "slug": "neos",
-    "sourceUrl": "https://www.planespotters.net/airline/Neos",
-    "lastUpdated": "2026-12-31",
-    "totalCurrent": 18,
-    "inService": 18,
-    "parked": 0,
-    "future": 1,
-    "averageAge": 7.7,
-    "breakdown": [
-      {
-        "count": 4,
-        "type": "Boeing 737-800"
-      },
-      {
-        "count": 8,
-        "type": "Boeing 737 MAX 8"
-      },
-      {
-        "count": 6,
-        "type": "Boeing 787-9"
-      }
-    ],
-    "verified": false,
-    "country": "Italy",
-    "countryCode": "IT",
-    "flag": "🇮🇹"
-  },
-  {
-    "name": "Maldivian",
-    "slug": "maldivian",
-    "sourceUrl": "https://www.planespotters.net/airline/Maldivian",
-    "lastUpdated": "2026-12-31",
-    "totalCurrent": 25,
-    "inService": 25,
-    "parked": 0,
-    "future": 2,
-    "averageAge": null,
-    "breakdown": [
-      {
-        "count": 1,
-        "type": "Airbus A320"
-      },
-      {
-        "count": 1,
-        "type": "Airbus A330-200"
-      },
-      {
-        "count": 11,
-        "type": "De Havilland Canada DHC-6 Twin Otter"
-      },
-      {
-        "count": 12,
-        "type": "ATR and Dash 8 turboprops"
-      }
-    ],
-    "verified": false,
-    "country": "Maldives",
-    "countryCode": "MV",
-    "flag": "🇲🇻"
-  },
-  {
-    "name": "Air Premia",
-    "slug": "air-premia",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Premia",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "South Korea",
-    "countryCode": "KR",
-    "flag": "🇰🇷"
-  },
-  {
-    "name": "Biman Bangladesh Airlines",
-    "slug": "biman-bangladesh-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Biman-Bangladesh",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Bangladesh",
-    "countryCode": "BD",
-    "flag": "🇧🇩"
-  },
-  {
-    "name": "SCAT Airlines",
-    "slug": "scat-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/SCAT-Airlines",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Kazakhstan",
-    "countryCode": "KZ",
-    "flag": "🇰🇿"
-  },
-  {
-    "name": "Starlux Airlines",
-    "slug": "starlux-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Starlux-Airlines",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Taiwan",
-    "countryCode": "TW",
-    "flag": "🇹🇼"
-  },
-  {
-    "name": "XEJet",
-    "slug": "xejet",
-    "sourceUrl": "https://www.planespotters.net/airline/XEJet",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Nigeria",
-    "countryCode": "NG",
-    "flag": "🇳🇬"
-  },
-  {
-    "name": "Shandong Airlines",
-    "slug": "shandong-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Shandong-Airlines",
-    "lastUpdated": "2027-01-01",
-    "totalCurrent": 0,
-    "inService": 0,
-    "parked": 0,
-    "future": 0,
-    "averageAge": 0,
-    "breakdown": [],
-    "verified": false,
-    "country": "China",
-    "countryCode": "CN",
-    "flag": "🇨🇳"
-  },
-  {
-    "name": "SpiceJet",
-    "slug": "spicejet",
-    "sourceUrl": "https://www.planespotters.net/airline/SpiceJet",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "India",
-    "countryCode": "IN",
-    "flag": "🇮🇳"
-  },
-  {
-    "name": "Croatia Airlines",
-    "slug": "croatia-airlines",
-    "sourceUrl": "https://www.planespotters.net/airline/Croatia-Airlines",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Croatia",
-    "countryCode": "HR",
-    "flag": "🇭🇷"
-  },
-  {
-    "name": "Trinity Airways",
-    "slug": "trinity-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Trinity-Airways",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "South Korea",
-    "countryCode": "KR",
-    "flag": "🇰🇷"
-  },
-  {
-    "name": "SKY Airline",
-    "slug": "sky-airline",
-    "sourceUrl": "https://www.planespotters.net/airline/SKY-Airline",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Chile",
-    "countryCode": "CL",
-    "flag": "🇨🇱"
-  },
-  {
-    "name": "Chalair",
-    "slug": "chalair",
-    "sourceUrl": "https://www.planespotters.net/airline/Chalair",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "France",
-    "countryCode": "FR",
-    "flag": "🇫🇷"
-  },
-  {
-    "name": "Air Cambodia",
-    "slug": "air-cambodia",
-    "sourceUrl": "https://www.planespotters.net/airline/Air-Cambodia",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Cambodia",
-    "countryCode": "KH",
-    "flag": "🇰🇭"
-  },
-  {
-    "name": "Cyprus Airways",
-    "slug": "cyprus-airways",
-    "sourceUrl": "https://www.planespotters.net/airline/Cyprus-Airways",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Cyprus",
-    "countryCode": "CY",
-    "flag": "🇨🇾"
-  },
-  {
-    "name": "Jetstar",
-    "slug": "jetstar",
-    "sourceUrl": "https://www.planespotters.net/airline/Jetstar-Airways",
-    "lastUpdated": null,
-    "totalCurrent": null,
-    "inService": null,
-    "parked": null,
-    "future": null,
-    "averageAge": null,
-    "breakdown": [],
-    "verified": false,
-    "country": "Australia",
-    "countryCode": "AU",
-    "flag": "🇦🇺"
-  }
+ {
+  "name": "Aegean Airlines",
+  "slug": "aegean-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Aegean-Airlines",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 69,
+  "inService": 55,
+  "parked": 14,
+  "future": 1,
+  "averageAge": 8.2,
+  "breakdown": [
+   {
+    "count": 43,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 26,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "Greece",
+  "countryCode": "GR",
+  "flag": "🇬🇷"
+ },
+ {
+  "name": "Aer Lingus",
+  "slug": "aer-lingus",
+  "sourceUrl": "https://www.planespotters.net/airline/Aer-Lingus",
+  "lastUpdated": "2026-12-27",
+  "totalCurrent": 64,
+  "inService": 57,
+  "parked": 7,
+  "future": 0,
+  "averageAge": 13,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 36
+   },
+   {
+    "type": "Airbus A321",
+    "count": 14
+   },
+   {
+    "type": "Airbus A330",
+    "count": 14
+   }
+  ],
+  "verified": true,
+  "country": "Ireland",
+  "countryCode": "IE",
+  "flag": "🇮🇪"
+ },
+ {
+  "name": "Aeroflot",
+  "slug": "aeroflot",
+  "sourceUrl": "https://www.planespotters.net/airline/Aeroflot-Russian-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 171,
+  "inService": 154,
+  "parked": 17,
+  "future": 0,
+  "averageAge": 10.9,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 58
+   },
+   {
+    "type": "Airbus A321",
+    "count": 35
+   },
+   {
+    "type": "Airbus A330",
+    "count": 12
+   },
+   {
+    "type": "Airbus A350",
+    "count": 7
+   },
+   {
+    "type": "Boeing 737",
+    "count": 37
+   },
+   {
+    "type": "Boeing 777",
+    "count": 22
+   }
+  ],
+  "verified": true,
+  "country": "Russia",
+  "countryCode": "RU",
+  "flag": "🇷🇺"
+ },
+ {
+  "name": "Aeromexico",
+  "slug": "aeromexico",
+  "sourceUrl": "https://www.planespotters.net/airline/Aeromexico",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 137,
+  "inService": 132,
+  "parked": 5,
+  "future": 0,
+  "averageAge": 7.9,
+  "breakdown": [
+   {
+    "count": 112,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 25,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "Mexico",
+  "countryCode": "MX",
+  "flag": "🇲🇽"
+ },
+ {
+  "name": "Air Algérie",
+  "slug": "air-algerie",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Algerie",
+  "lastUpdated": "2026-12-23",
+  "totalCurrent": 67,
+  "inService": 58,
+  "parked": 9,
+  "future": 1,
+  "averageAge": 15.9,
+  "breakdown": [
+   {
+    "type": "ATR 42/72",
+    "count": 15
+   },
+   {
+    "type": "Airbus A330",
+    "count": 14
+   },
+   {
+    "type": "Boeing 737",
+    "count": 38
+   }
+  ],
+  "verified": true,
+  "country": "Algeria",
+  "countryCode": "DZ",
+  "flag": "🇩🇿"
+ },
+ {
+  "name": "Air Arabia",
+  "slug": "air-arabia",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Arabia",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 63,
+  "inService": 61,
+  "parked": 2,
+  "future": 3,
+  "averageAge": 9.4,
+  "breakdown": [
+   {
+    "count": 53,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 10,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
+ },
+ {
+  "name": "Air Austral",
+  "slug": "air-austral",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Austral",
+  "lastUpdated": "2026-12-10",
+  "totalCurrent": 5,
+  "inService": 5,
+  "parked": 0,
+  "future": 1,
+  "averageAge": 11.6,
+  "breakdown": [
+   {
+    "count": 3,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 2,
+    "type": "Boeing 787 Dreamliner"
+   }
+  ],
+  "verified": true,
+  "country": "Réunion",
+  "countryCode": "RE",
+  "flag": "🇷🇪"
+ },
+ {
+  "name": "Air Ayodhya",
+  "slug": "air-ayodhya",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Ayodhya",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "🇮🇳"
+ },
+ {
+  "name": "Air Canada",
+  "slug": "air-canada",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Canada",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 257,
+  "inService": 237,
+  "parked": 20,
+  "future": 11,
+  "averageAge": 11.1,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 56
+   },
+   {
+    "type": "Airbus A320",
+    "count": 16
+   },
+   {
+    "type": "Airbus A321",
+    "count": 38
+   },
+   {
+    "type": "Airbus A330",
+    "count": 20
+   },
+   {
+    "type": "Boeing 737",
+    "count": 52
+   },
+   {
+    "type": "Boeing 767",
+    "count": 8
+   },
+   {
+    "type": "Boeing 777",
+    "count": 25
+   },
+   {
+    "type": "Boeing 787",
+    "count": 42
+   }
+  ],
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
+ },
+ {
+  "name": "Air Europa",
+  "slug": "air-europa",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Europa",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 49,
+  "inService": 49,
+  "parked": 0,
+  "future": 3,
+  "averageAge": 8.0,
+  "breakdown": [
+   {
+    "count": 20,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 29,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "Spain",
+  "countryCode": "ES",
+  "flag": "🇪🇸"
+ },
+ {
+  "name": "Air France",
+  "slug": "air-france",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-France",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 226,
+  "inService": 211,
+  "parked": 15,
+  "future": 3,
+  "averageAge": 11.5,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 60
+   },
+   {
+    "type": "Airbus A318",
+    "count": 4
+   },
+   {
+    "type": "Airbus A319",
+    "count": 1
+   },
+   {
+    "type": "Airbus A320",
+    "count": 34
+   },
+   {
+    "type": "Airbus A321",
+    "count": 4
+   },
+   {
+    "type": "Airbus A330",
+    "count": 5
+   },
+   {
+    "type": "Airbus A350",
+    "count": 45
+   },
+   {
+    "type": "Boeing 777",
+    "count": 63
+   },
+   {
+    "type": "Boeing 787",
+    "count": 10
+   }
+  ],
+  "verified": true,
+  "country": "France",
+  "countryCode": "FR",
+  "flag": "🇫🇷"
+ },
+ {
+  "name": "Air India",
+  "slug": "air-india",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-India",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 171,
+  "inService": 158,
+  "parked": 13,
+  "future": 2,
+  "averageAge": 8.7,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 2
+   },
+   {
+    "type": "Airbus A320",
+    "count": 89
+   },
+   {
+    "type": "Airbus A321",
+    "count": 16
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 8
+   },
+   {
+    "type": "Boeing 777",
+    "count": 19
+   },
+   {
+    "type": "Boeing 787",
+    "count": 37
+   }
+  ],
+  "verified": true,
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "🇮🇳"
+ },
+ {
+  "name": "Air Mauritius",
+  "slug": "air-mauritius",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Mauritius",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 11,
+  "inService": 11,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 11.6,
+  "breakdown": [
+   {
+    "count": 4,
+    "type": "ATR 42 / 72"
+   },
+   {
+    "count": 3,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 4,
+    "type": "Airbus A350 XWB"
+   }
+  ],
+  "verified": true,
+  "country": "Mauritius",
+  "countryCode": "MU",
+  "flag": "🇲🇺"
+ },
+ {
+  "name": "Air New Zealand",
+  "slug": "air-new-zealand",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-New-Zealand",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 114,
+  "inService": 110,
+  "parked": 4,
+  "future": 4,
+  "averageAge": 11.8,
+  "breakdown": [
+   {
+    "type": "ATR 42/72",
+    "count": 31
+   },
+   {
+    "type": "Airbus A320",
+    "count": 21
+   },
+   {
+    "type": "Airbus A321",
+    "count": 14
+   },
+   {
+    "type": "Boeing 777",
+    "count": 9
+   },
+   {
+    "type": "Boeing 787",
+    "count": 16
+   },
+   {
+    "type": "De Havilland Canada DHC-8",
+    "count": 23
+   }
+  ],
+  "verified": true,
+  "country": "New Zealand",
+  "countryCode": "NZ",
+  "flag": "🇳🇿"
+ },
+ {
+  "name": "Air Peace",
+  "slug": "air-peace",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Peace",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 31,
+  "inService": 24,
+  "parked": 7,
+  "future": 3,
+  "averageAge": 19.1,
+  "breakdown": [
+   {
+    "count": 9,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 4,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 5,
+    "type": "Embraer E2"
+   },
+   {
+    "count": 8,
+    "type": "Embraer ERJ-145"
+   },
+   {
+    "count": 1,
+    "type": "Embraer ERJ-170"
+   },
+   {
+    "count": 4,
+    "type": "Embraer ERJ-190"
+   }
+  ],
+  "verified": true,
+  "country": "Nigeria",
+  "countryCode": "NG",
+  "flag": "🇳🇬"
+ },
+ {
+  "name": "Air Serbia",
+  "slug": "air-serbia",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Serbia",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 31,
+  "inService": 30,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 14.9,
+  "breakdown": [
+   {
+    "type": "ATR 42/72",
+    "count": 10
+   },
+   {
+    "type": "Airbus A319",
+    "count": 7
+   },
+   {
+    "type": "Airbus A320",
+    "count": 6
+   },
+   {
+    "type": "Airbus A330",
+    "count": 4
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 4
+   }
+  ],
+  "verified": true,
+  "country": "Serbia",
+  "countryCode": "RS",
+  "flag": "🇷🇸"
+ },
+ {
+  "name": "Air Tahiti Nui",
+  "slug": "air-tahiti-nui",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Tahiti-Nui",
+  "lastUpdated": "2026-09-26",
+  "totalCurrent": 4,
+  "inService": 4,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 7.8,
+  "breakdown": [
+   {
+    "type": "Boeing 787",
+    "count": 4
+   }
+  ],
+  "verified": true,
+  "country": "French Polynesia",
+  "countryCode": "PF",
+  "flag": "🇵🇫"
+ },
+ {
+  "name": "Air Transat",
+  "slug": "air-transat",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Transat",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 41,
+  "inService": 37,
+  "parked": 4,
+  "future": 0,
+  "averageAge": 12.5,
+  "breakdown": [
+   {
+    "count": 26,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 15,
+    "type": "Airbus A330"
+   }
+  ],
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
+ },
+ {
+  "name": "AirAsia",
+  "slug": "airasia",
+  "sourceUrl": "https://www.planespotters.net/airline/AirAsia",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 106,
+  "inService": 91,
+  "parked": 15,
+  "future": 0,
+  "averageAge": 12.0,
+  "breakdown": [
+   {
+    "count": 93,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 13,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
+ },
+ {
+  "name": "AirAsia X",
+  "slug": "airasia-x",
+  "sourceUrl": "https://www.planespotters.net/airline/AirAsia-X",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 16,
+  "inService": 11,
+  "parked": 5,
+  "future": 0,
+  "averageAge": 15.2,
+  "breakdown": [
+   {
+    "count": 16,
+    "type": "Airbus A330"
+   }
+  ],
+  "verified": true,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
+ },
+ {
+  "name": "Aircalin",
+  "slug": "aircalin",
+  "sourceUrl": "https://www.planespotters.net/airline/Aircalin",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 5,
+  "inService": 3,
+  "parked": 2,
+  "future": 0,
+  "averageAge": 4.8,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 2
+   },
+   {
+    "type": "Airbus A330",
+    "count": 2
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 1
+   }
+  ],
+  "verified": true,
+  "country": "New Caledonia",
+  "countryCode": "NC",
+  "flag": "🇳🇨"
+ },
+ {
+  "name": "AirSial",
+  "slug": "airsial",
+  "sourceUrl": "https://www.planespotters.net/airline/AirSial",
+  "lastUpdated": "2026-11-20",
+  "totalCurrent": 12,
+  "inService": 11,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 15.9,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 12
+   }
+  ],
+  "verified": true,
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "flag": "🇵🇰"
+ },
+ {
+  "name": "Alaska Airlines",
+  "slug": "alaska-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Alaska-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 353,
+  "inService": 343,
+  "parked": 10,
+  "future": 8,
+  "averageAge": 9.8,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 254
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 6
+   },
+   {
+    "type": "Embraer ERJ-170",
+    "count": 93
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Allegiant Air",
+  "slug": "allegiant-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Allegiant-Air",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 126,
+  "inService": 122,
+  "parked": 4,
+  "future": 3,
+  "averageAge": 13.8,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 26
+   },
+   {
+    "type": "Airbus A320",
+    "count": 75
+   },
+   {
+    "type": "Boeing 737",
+    "count": 25
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "American Airlines",
+  "slug": "american-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/American-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 1045,
+  "inService": 996,
+  "parked": 49,
+  "future": 16,
+  "averageAge": 14.9,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 132
+   },
+   {
+    "type": "Airbus A320",
+    "count": 48
+   },
+   {
+    "type": "Airbus A321",
+    "count": 322
+   },
+   {
+    "type": "Boeing 737",
+    "count": 406
+   },
+   {
+    "type": "Boeing 777",
+    "count": 67
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 70
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "ANA All Nippon Airways",
+  "slug": "ana-all-nippon-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/All-Nippon-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 245,
+  "inService": 237,
+  "parked": 8,
+  "future": 44,
+  "averageAge": 12.6,
+  "breakdown": [
+   {
+    "count": 11,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 26,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 3,
+    "type": "Airbus A380"
+   },
+   {
+    "count": 39,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 21,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 27,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 92,
+    "type": "Boeing 787"
+   },
+   {
+    "count": 26,
+    "type": "De Havilland Canada DHC-8 Dash 8"
+   }
+  ],
+  "verified": true,
+  "country": "Japan",
+  "countryCode": "JP",
+  "flag": "🇯🇵"
+ },
+ {
+  "name": "Asiana Airlines",
+  "slug": "asiana-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Asiana-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 0,
+  "inService": 0,
+  "parked": 0,
+  "future": 0,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": true,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
+ },
+ {
+  "name": "Austrian Airlines",
+  "slug": "austrian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Austrian-Airlines",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 65,
+  "inService": 56,
+  "parked": 9,
+  "future": 3,
+  "averageAge": 18.6,
+  "breakdown": [
+   {
+    "count": 36,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 6,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 5,
+    "type": "Boeing 787"
+   },
+   {
+    "count": 12,
+    "type": "Embraer ERJ-190"
+   }
+  ],
+  "verified": true,
+  "country": "Austria",
+  "countryCode": "AT",
+  "flag": "🇦🇹"
+ },
+ {
+  "name": "Avelo Airlines",
+  "slug": "avelo-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Avelo-Airlines",
+  "lastUpdated": "2026-12-21",
+  "totalCurrent": 17,
+  "inService": 17,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 17.2,
+  "breakdown": [
+   {
+    "count": 17,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Avianca",
+  "slug": "avianca",
+  "sourceUrl": "https://www.planespotters.net/airline/Avianca",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 130,
+  "inService": 125,
+  "parked": 5,
+  "future": 2,
+  "averageAge": 11.1,
+  "breakdown": [
+   {
+    "count": 7,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 107,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 16,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "Colombia",
+  "countryCode": "CO",
+  "flag": "🇨🇴"
+ },
+ {
+  "name": "Azul",
+  "slug": "azul",
+  "sourceUrl": "https://www.planespotters.net/airline/Azul-Linhas-Aereas-Brasileiras",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 173,
+  "inService": 149,
+  "parked": 24,
+  "future": 11,
+  "averageAge": 8.6,
+  "breakdown": [
+   {
+    "count": 38,
+    "type": "ATR 72"
+   },
+   {
+    "count": 50,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 10,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 8,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 1,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 1,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 48,
+    "type": "Embraer E-Jet E2"
+   },
+   {
+    "count": 17,
+    "type": "Embraer ERJ-190"
+   }
+  ],
+  "verified": true,
+  "country": "Brazil",
+  "countryCode": "BR",
+  "flag": "🇧🇷"
+ },
+ {
+  "name": "Breeze Airways",
+  "slug": "breeze-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Breeze-Airways",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 69,
+  "inService": 63,
+  "parked": 6,
+  "future": 3,
+  "averageAge": 2.8,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 69
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "British Airways",
+  "slug": "british-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/British-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 298,
+  "inService": 274,
+  "parked": 24,
+  "future": 7,
+  "averageAge": 14.7,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 20
+   },
+   {
+    "type": "Airbus A320",
+    "count": 93
+   },
+   {
+    "type": "Airbus A321",
+    "count": 32
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 18
+   },
+   {
+    "type": "Airbus A380",
+    "count": 12
+   },
+   {
+    "type": "Boeing 777",
+    "count": 59
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 44
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 20
+   }
+  ],
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
+ },
+ {
+  "name": "Brussels Airlines",
+  "slug": "brussels-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Brussels-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 46,
+  "inService": 44,
+  "parked": 2,
+  "future": 1,
+  "averageAge": 17.3,
+  "breakdown": [
+   {
+    "count": 11,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 24,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 11,
+    "type": "Airbus A330"
+   }
+  ],
+  "verified": true,
+  "country": "Belgium",
+  "countryCode": "BE",
+  "flag": "🇧🇪"
+ },
+ {
+  "name": "Cathay Pacific",
+  "slug": "cathay-pacific",
+  "sourceUrl": "https://www.planespotters.net/airline/Cathay-Pacific",
+  "lastUpdated": "2026-12-19",
+  "totalCurrent": 181,
+  "inService": 177,
+  "parked": 4,
+  "future": 9,
+  "averageAge": 13.6,
+  "breakdown": [
+   {
+    "count": 19,
+    "type": "Airbus A321neo"
+   },
+   {
+    "count": 42,
+    "type": "Airbus A330-300"
+   },
+   {
+    "count": 30,
+    "type": "Airbus A350-900"
+   },
+   {
+    "count": 18,
+    "type": "Airbus A350-1000"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 747-400"
+   },
+   {
+    "count": 14,
+    "type": "Boeing 747-8"
+   },
+   {
+    "count": 17,
+    "type": "Boeing 777-300"
+   },
+   {
+    "count": 35,
+    "type": "Boeing 777-300ER"
+   }
+  ],
+  "verified": true,
+  "country": "Hong Kong",
+  "countryCode": "HK",
+  "flag": "🇭🇰"
+ },
+ {
+  "name": "Cebu Pacific",
+  "slug": "cebu-pacific",
+  "sourceUrl": "https://www.planespotters.net/airline/CEBU-Pacific-Air",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 100,
+  "inService": 89,
+  "parked": 11,
+  "future": 3,
+  "averageAge": 6.1,
+  "breakdown": [
+   {
+    "count": 18,
+    "type": "ATR 42/72"
+   },
+   {
+    "count": 39,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 28,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 15,
+    "type": "Airbus A330"
+   }
+  ],
+  "verified": true,
+  "country": "Philippines",
+  "countryCode": "PH",
+  "flag": "🇵🇭"
+ },
+ {
+  "name": "China Eastern Airlines",
+  "slug": "china-eastern-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/China-Eastern-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 686,
+  "inService": 659,
+  "parked": 27,
+  "future": 28,
+  "averageAge": 9.5,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 30
+   },
+   {
+    "type": "Airbus A320",
+    "count": 254
+   },
+   {
+    "type": "Airbus A321",
+    "count": 112
+   },
+   {
+    "type": "Airbus A330",
+    "count": 56
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 20
+   },
+   {
+    "type": "Boeing 737",
+    "count": 133
+   },
+   {
+    "type": "Boeing 777",
+    "count": 20
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 9
+   },
+   {
+    "type": "COMAC ARJ21/C909",
+    "count": 32
+   },
+   {
+    "type": "COMAC C919",
+    "count": 20
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "China Southern Airlines",
+  "slug": "china-southern-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/China-Southern-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 705,
+  "inService": 682,
+  "parked": 23,
+  "future": 29,
+  "averageAge": 9.4,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 9
+   },
+   {
+    "type": "Airbus A320",
+    "count": 167
+   },
+   {
+    "type": "Airbus A321",
+    "count": 187
+   },
+   {
+    "type": "Airbus A330",
+    "count": 25
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 20
+   },
+   {
+    "type": "Boeing 737",
+    "count": 206
+   },
+   {
+    "type": "Boeing 777",
+    "count": 20
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 22
+   },
+   {
+    "type": "COMAC ARJ21/C909",
+    "count": 35
+   },
+   {
+    "type": "COMAC C919",
+    "count": 14
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "Copa Airlines",
+  "slug": "copa-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/COPA",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 120,
+  "inService": 119,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 10,
+  "breakdown": [
+   {
+    "count": 120,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Panama",
+  "countryCode": "PA",
+  "flag": "🇵🇦"
+ },
+ {
+  "name": "Corendon Airlines",
+  "slug": "corendon-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Corendon-Airlines",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 13,
+  "inService": 6,
+  "parked": 7,
+  "future": 0,
+  "averageAge": 11.7,
+  "breakdown": [
+   {
+    "count": 13,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
+ },
+ {
+  "name": "Delta Air Lines",
+  "slug": "delta-air-lines",
+  "sourceUrl": "https://www.planespotters.net/airline/Delta-Air-Lines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 1013,
+  "inService": 964,
+  "parked": 49,
+  "future": 12,
+  "averageAge": 14.9,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 99
+   },
+   {
+    "type": "Airbus A319",
+    "count": 57
+   },
+   {
+    "type": "Airbus A320",
+    "count": 38
+   },
+   {
+    "type": "Airbus A321",
+    "count": 239
+   },
+   {
+    "type": "Airbus A330",
+    "count": 81
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 43
+   },
+   {
+    "type": "Boeing 717",
+    "count": 74
+   },
+   {
+    "type": "Boeing 737",
+    "count": 240
+   },
+   {
+    "type": "Boeing 757",
+    "count": 85
+   },
+   {
+    "type": "Boeing 767",
+    "count": 57
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Discover Airlines",
+  "slug": "discover-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Discover-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 33,
+  "inService": 31,
+  "parked": 2,
+  "future": 5,
+  "averageAge": 13.8,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 18
+   },
+   {
+    "type": "Airbus A330",
+    "count": 15
+   }
+  ],
+  "verified": true,
+  "country": "Germany",
+  "countryCode": "DE",
+  "flag": "🇩🇪"
+ },
+ {
+  "name": "Drukair",
+  "slug": "drukair",
+  "sourceUrl": "https://www.planespotters.net/airline/Druk-Air-Royal-Bhutan-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 7,
+  "inService": 7,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 10.3,
+  "breakdown": [
+   {
+    "type": "ATR 72/42",
+    "count": 1
+   },
+   {
+    "type": "Airbus A319",
+    "count": 3
+   },
+   {
+    "type": "Airbus A320",
+    "count": 2
+   },
+   {
+    "type": "Pilatus PC-24",
+    "count": 1
+   }
+  ],
+  "verified": true,
+  "country": "Bhutan",
+  "countryCode": "BT",
+  "flag": "🇧🇹"
+ },
+ {
+  "name": "easyJet",
+  "slug": "easyjet",
+  "sourceUrl": "https://www.planespotters.net/airline/easyJet",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 199,
+  "inService": 184,
+  "parked": 15,
+  "future": 2,
+  "averageAge": 11.6,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 42
+   },
+   {
+    "type": "Airbus A320",
+    "count": 134
+   },
+   {
+    "type": "Airbus A321",
+    "count": 23
+   }
+  ],
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
+ },
+ {
+  "name": "EgyptAir",
+  "slug": "egyptair",
+  "sourceUrl": "https://www.planespotters.net/airline/EgyptAir",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 72,
+  "inService": 66,
+  "parked": 6,
+  "future": 2,
+  "averageAge": 9.9,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 8
+   },
+   {
+    "type": "Airbus A321",
+    "count": 7
+   },
+   {
+    "type": "Airbus A330",
+    "count": 6
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 5
+   },
+   {
+    "type": "Boeing 737",
+    "count": 36
+   },
+   {
+    "type": "Boeing 777",
+    "count": 2
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 8
+   }
+  ],
+  "verified": true,
+  "country": "Egypt",
+  "countryCode": "EG",
+  "flag": "🇪🇬"
+ },
+ {
+  "name": "El Al",
+  "slug": "el-al",
+  "sourceUrl": "https://www.planespotters.net/airline/El-Al-Israel-Airlines",
+  "lastUpdated": "2026-12-27",
+  "totalCurrent": 55,
+  "inService": 52,
+  "parked": 3,
+  "future": 0,
+  "averageAge": 15.2,
+  "breakdown": [
+   {
+    "count": 31,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 18,
+    "type": "Boeing 787 Dreamliner"
+   }
+  ],
+  "verified": true,
+  "country": "Israel",
+  "countryCode": "IL",
+  "flag": "🇮🇱"
+ },
+ {
+  "name": "Emirates",
+  "slug": "emirates",
+  "sourceUrl": "https://www.planespotters.net/airline/Emirates",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 295,
+  "inService": 268,
+  "parked": 27,
+  "future": 24,
+  "averageAge": 11.0,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 1
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 33
+   },
+   {
+    "type": "Airbus A380",
+    "count": 116
+   },
+   {
+    "type": "Boeing 777",
+    "count": 145
+   }
+  ],
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
+ },
+ {
+  "name": "Endeavor Air",
+  "slug": "endeavor-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Endeavor-Air",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 155,
+  "inService": 145,
+  "parked": 10,
+  "future": 10,
+  "averageAge": 16.4,
+  "breakdown": [
+   {
+    "type": "Bombardier CRJ-700",
+    "count": 15
+   },
+   {
+    "type": "Bombardier CRJ-900",
+    "count": 140
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Ethiopian Airlines",
+  "slug": "ethiopian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Ethiopian-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 169,
+  "inService": 163,
+  "parked": 6,
+  "future": 4,
+  "averageAge": 9.4,
+  "breakdown": [
+   {
+    "count": 2,
+    "type": "ATR 42 / 72"
+   },
+   {
+    "count": 26,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 54,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 3,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 22,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 30,
+    "type": "Boeing 787 Dreamliner"
+   },
+   {
+    "count": 1,
+    "type": "De Havilland Canada DHC-6 Twin Otter"
+   },
+   {
+    "count": 31,
+    "type": "De Havilland Canada DHC-8 Dash 8"
+   }
+  ],
+  "verified": true,
+  "country": "Ethiopia",
+  "countryCode": "ET",
+  "flag": "🇪🇹"
+ },
+ {
+  "name": "Etihad Airways",
+  "slug": "etihad-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Etihad-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 139,
+  "inService": 136,
+  "parked": 3,
+  "future": 9,
+  "averageAge": 8.4,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 21
+   },
+   {
+    "type": "Airbus A321",
+    "count": 33
+   },
+   {
+    "type": "Airbus A330",
+    "count": 1
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 13
+   },
+   {
+    "type": "Airbus A380",
+    "count": 9
+   },
+   {
+    "type": "Boeing 777",
+    "count": 15
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 47
+   }
+  ],
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
+ },
+ {
+  "name": "Eurowings",
+  "slug": "eurowings",
+  "sourceUrl": "https://www.planespotters.net/airline/Eurowings",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 69,
+  "inService": 65,
+  "parked": 4,
+  "future": 0,
+  "averageAge": 14.1,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 23
+   },
+   {
+    "type": "Airbus A320",
+    "count": 35
+   },
+   {
+    "type": "Airbus A321",
+    "count": 11
+   }
+  ],
+  "verified": true,
+  "country": "Germany",
+  "countryCode": "DE",
+  "flag": "🇩🇪"
+ },
+ {
+  "name": "EVA Air",
+  "slug": "eva-air",
+  "sourceUrl": "https://www.planespotters.net/airline/EVA-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 89,
+  "inService": 85,
+  "parked": 4,
+  "future": 0,
+  "averageAge": 10.0,
+  "breakdown": [
+   {
+    "type": "Airbus A321",
+    "count": 17
+   },
+   {
+    "type": "Airbus A330",
+    "count": 8
+   },
+   {
+    "type": "Boeing 777",
+    "count": 41
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 23
+   }
+  ],
+  "verified": true,
+  "country": "Taiwan",
+  "countryCode": "TW",
+  "flag": "🇹🇼"
+ },
+ {
+  "name": "Fiji Airways",
+  "slug": "fiji-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Fiji-Airways",
+  "lastUpdated": "2026-12-21",
+  "totalCurrent": 14,
+  "inService": 14,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 9.9,
+  "breakdown": [
+   {
+    "count": 4,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 4,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Fiji",
+  "countryCode": "FJ",
+  "flag": "🇫🇯"
+ },
+ {
+  "name": "Finnair",
+  "slug": "finnair",
+  "sourceUrl": "https://www.planespotters.net/airline/Finnair",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 80,
+  "inService": 74,
+  "parked": 6,
+  "future": 1,
+  "averageAge": 15.9,
+  "breakdown": [
+   {
+    "type": "ATR 72/42",
+    "count": 13
+   },
+   {
+    "type": "Airbus A319",
+    "count": 5
+   },
+   {
+    "type": "Airbus A320",
+    "count": 10
+   },
+   {
+    "type": "Airbus A321",
+    "count": 14
+   },
+   {
+    "type": "Airbus A330",
+    "count": 7
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 19
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 12
+   }
+  ],
+  "verified": true,
+  "country": "Finland",
+  "countryCode": "FI",
+  "flag": "🇫🇮"
+ },
+ {
+  "name": "Flair Airlines",
+  "slug": "flair-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Flair-Airlines",
+  "lastUpdated": "2026-12-21",
+  "totalCurrent": 21,
+  "inService": 21,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 8.3,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 21
+   }
+  ],
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
+ },
+ {
+  "name": "flydubai",
+  "slug": "flydubai",
+  "sourceUrl": "https://www.planespotters.net/airline/flydubai",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 102,
+  "inService": 98,
+  "parked": 4,
+  "future": 1,
+  "averageAge": 5.8,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 102
+   }
+  ],
+  "verified": true,
+  "country": "United Arab Emirates",
+  "countryCode": "AE",
+  "flag": "🇦🇪"
+ },
+ {
+  "name": "Frontier Airlines",
+  "slug": "frontier-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Frontier-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 159,
+  "inService": 157,
+  "parked": 2,
+  "future": 15,
+  "averageAge": 4.8,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 66
+   },
+   {
+    "type": "Airbus A321",
+    "count": 93
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Garuda Indonesia",
+  "slug": "garuda-indonesia",
+  "sourceUrl": "https://www.planespotters.net/airline/Garuda-Indonesia",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 77,
+  "inService": 69,
+  "parked": 8,
+  "future": 2,
+  "averageAge": 13.0,
+  "breakdown": [
+   {
+    "count": 17,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 1,
+    "type": "Airbus A340"
+   },
+   {
+    "count": 51,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 8,
+    "type": "Boeing 777"
+   }
+  ],
+  "verified": true,
+  "country": "Indonesia",
+  "countryCode": "ID",
+  "flag": "🇮🇩"
+ },
+ {
+  "name": "GOL Linhas Aereas",
+  "slug": "gol-linhas-aereas",
+  "sourceUrl": "https://www.planespotters.net/airline/GOL",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 149,
+  "inService": 144,
+  "parked": 5,
+  "future": 14,
+  "averageAge": 12,
+  "breakdown": [
+   {
+    "count": 2,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 147,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Brazil",
+  "countryCode": "BR",
+  "flag": "🇧🇷"
+ },
+ {
+  "name": "Gulf Air",
+  "slug": "gulf-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Gulf-Air",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 43,
+  "inService": 42,
+  "parked": 1,
+  "future": 3,
+  "averageAge": 6.6,
+  "breakdown": [
+   {
+    "count": 16,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 17,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 10,
+    "type": "Boeing 787 Dreamliner"
+   }
+  ],
+  "verified": true,
+  "country": "Bahrain",
+  "countryCode": "BH",
+  "flag": "🇧🇭"
+ },
+ {
+  "name": "Hainan Airlines",
+  "slug": "hainan-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Hainan-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 224,
+  "inService": 197,
+  "parked": 27,
+  "future": 6,
+  "averageAge": 9.5,
+  "breakdown": [
+   {
+    "count": 18,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 6,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 27,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 145,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 28,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "Hawaiian Airlines",
+  "slug": "hawaiian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Hawaiian-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 73,
+  "inService": 69,
+  "parked": 4,
+  "future": 4,
+  "averageAge": 15.3,
+  "breakdown": [
+   {
+    "type": "Airbus A321",
+    "count": 18
+   },
+   {
+    "type": "Airbus A330",
+    "count": 35
+   },
+   {
+    "type": "Boeing 717",
+    "count": 19
+   },
+   {
+    "type": "Boeing 737",
+    "count": 1
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Iberia",
+  "slug": "iberia",
+  "sourceUrl": "https://www.planespotters.net/airline/Iberia",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 104,
+  "inService": 100,
+  "parked": 4,
+  "future": 14,
+  "averageAge": 9.9,
+  "breakdown": [
+   {
+    "count": 3,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 37,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 21,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 20,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 23,
+    "type": "Airbus A350 XWB"
+   }
+  ],
+  "verified": true,
+  "country": "Spain",
+  "countryCode": "ES",
+  "flag": "🇪🇸"
+ },
+ {
+  "name": "Icelandair",
+  "slug": "icelandair",
+  "sourceUrl": "https://www.planespotters.net/airline/Icelandair",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 46,
+  "inService": 38,
+  "parked": 8,
+  "future": 4,
+  "averageAge": 12.7,
+  "breakdown": [
+   {
+    "count": 2,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 8,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 21,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 757"
+   },
+   {
+    "count": 3,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 6,
+    "type": "De Havilland Canada DHC-8"
+   }
+  ],
+  "verified": true,
+  "country": "Iceland",
+  "countryCode": "IS",
+  "flag": "🇮🇸"
+ },
+ {
+  "name": "IndiGo",
+  "slug": "indigo",
+  "sourceUrl": "https://www.planespotters.net/airline/IndiGo",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 417,
+  "inService": 378,
+  "parked": 39,
+  "future": 32,
+  "averageAge": 4.5,
+  "breakdown": [
+   {
+    "type": "ATR 72/42",
+    "count": 44
+   },
+   {
+    "type": "Airbus A320",
+    "count": 181
+   },
+   {
+    "type": "Airbus A321",
+    "count": 192
+   }
+  ],
+  "verified": true,
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "🇮🇳"
+ },
+ {
+  "name": "Japan Airlines",
+  "slug": "japan-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Japan-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 151,
+  "inService": 145,
+  "parked": 6,
+  "future": 0,
+  "averageAge": 13.1,
+  "breakdown": [
+   {
+    "count": 29,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 42,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 27,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 8,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 45,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "Japan",
+  "countryCode": "JP",
+  "flag": "🇯🇵"
+ },
+ {
+  "name": "Jazeera Airways",
+  "slug": "jazeera-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Jazeera-Airways",
+  "lastUpdated": "2026-12-24",
+  "totalCurrent": 24,
+  "inService": 23,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 9.9,
+  "breakdown": [
+   {
+    "count": 24,
+    "type": "Airbus A320"
+   }
+  ],
+  "verified": true,
+  "country": "Kuwait",
+  "countryCode": "KW",
+  "flag": "🇰🇼"
+ },
+ {
+  "name": "Jeju Air",
+  "slug": "jeju-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Jeju-Air",
+  "lastUpdated": "2026-12-27",
+  "totalCurrent": 44,
+  "inService": 44,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 11.9,
+  "breakdown": [
+   {
+    "count": 44,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
+ },
+ {
+  "name": "Jet2",
+  "slug": "jet2",
+  "sourceUrl": "https://www.planespotters.net/airline/Jet2",
+  "lastUpdated": "2026-12-27",
+  "totalCurrent": 134,
+  "inService": 122,
+  "parked": 12,
+  "future": 9,
+  "averageAge": 13.4,
+  "breakdown": [
+   {
+    "count": 36,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 98,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
+ },
+ {
+  "name": "JetBlue",
+  "slug": "jetblue",
+  "sourceUrl": "https://www.planespotters.net/airline/JetBlue-Airways",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 302,
+  "inService": 289,
+  "parked": 13,
+  "future": 0,
+  "averageAge": 12.5,
+  "breakdown": [
+   {
+    "count": 71,
+    "type": "Airbus A220"
+   },
+   {
+    "count": 129,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 102,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "JSX",
+  "slug": "jsx",
+  "sourceUrl": "https://www.planespotters.net/airline/JSX",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Kenya Airways",
+  "slug": "kenya-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Kenya-Airways",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 34,
+  "inService": 24,
+  "parked": 10,
+  "future": 0,
+  "averageAge": 15.2,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 13
+   },
+   {
+    "type": "Boeing 777",
+    "count": 1
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 9
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 11
+   }
+  ],
+  "verified": true,
+  "country": "Kenya",
+  "countryCode": "KE",
+  "flag": "🇰🇪"
+ },
+ {
+  "name": "KLM",
+  "slug": "klm",
+  "sourceUrl": "https://www.planespotters.net/airline/KLM-Royal-Dutch-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 122,
+  "inService": 117,
+  "parked": 5,
+  "future": 5,
+  "averageAge": 12.8,
+  "breakdown": [
+   {
+    "type": "Airbus A321",
+    "count": 18
+   },
+   {
+    "type": "Airbus A330",
+    "count": 8
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 1
+   },
+   {
+    "type": "Boeing 737",
+    "count": 36
+   },
+   {
+    "type": "Boeing 777",
+    "count": 31
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 28
+   }
+  ],
+  "verified": true,
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "flag": "🇳🇱"
+ },
+ {
+  "name": "Korean Air",
+  "slug": "korean-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Korean-Air",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 234,
+  "inService": 218,
+  "parked": 16,
+  "future": 1,
+  "averageAge": 11.0,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 10
+   },
+   {
+    "type": "Airbus A321",
+    "count": 43
+   },
+   {
+    "type": "Airbus A330",
+    "count": 31
+   },
+   {
+    "type": "Airbus A350",
+    "count": 18
+   },
+   {
+    "type": "Airbus A380",
+    "count": 11
+   },
+   {
+    "type": "Boeing 737",
+    "count": 23
+   },
+   {
+    "type": "Boeing 747",
+    "count": 15
+   },
+   {
+    "type": "Boeing 777",
+    "count": 47
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 33
+   },
+   {
+    "type": "Bombardier BD-700",
+    "count": 1
+   },
+   {
+    "type": "Gulfstream G650",
+    "count": 1
+   },
+   {
+    "type": "Gulfstream G700/G800",
+    "count": 1
+   }
+  ],
+  "verified": true,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
+ },
+ {
+  "name": "Kuwait Airways",
+  "slug": "kuwait-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Kuwait-Airways",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 33,
+  "inService": 29,
+  "parked": 4,
+  "future": 1,
+  "averageAge": 5.6,
+  "breakdown": [
+   {
+    "count": 9,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 4,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 10,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 10,
+    "type": "Boeing 777"
+   }
+  ],
+  "verified": true,
+  "country": "Kuwait",
+  "countryCode": "KW",
+  "flag": "🇰🇼"
+ },
+ {
+  "name": "LATAM Airlines",
+  "slug": "latam-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/LATAM-Airlines-Group",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 403,
+  "inService": 377,
+  "parked": 26,
+  "future": 23,
+  "averageAge": 12.3,
+  "breakdown": [
+   {
+    "count": 39,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 196,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 76,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 29,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 10,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 41,
+    "type": "Boeing 787"
+   },
+   {
+    "count": 12,
+    "type": "Embraer E-Jet E2"
+   }
+  ],
+  "verified": true,
+  "country": "Chile",
+  "countryCode": "CL",
+  "flag": "🇨🇱"
+ },
+ {
+  "name": "Loganair",
+  "slug": "loganair",
+  "sourceUrl": "https://www.planespotters.net/airline/Loganair",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 37,
+  "inService": 33,
+  "parked": 4,
+  "future": 0,
+  "averageAge": 21.5,
+  "breakdown": [
+   {
+    "type": "ATR 42/72",
+    "count": 22
+   },
+   {
+    "type": "Britten-Norman BN-2 Islander",
+    "count": 2
+   },
+   {
+    "type": "De Havilland Canada DHC-6 Twin Otter",
+    "count": 3
+   },
+   {
+    "type": "Embraer ERJ-145",
+    "count": 10
+   }
+  ],
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
+ },
+ {
+  "name": "LOT Polish Airlines",
+  "slug": "lot-polish-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/LOT-Polish-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 82,
+  "inService": 74,
+  "parked": 8,
+  "future": 5,
+  "averageAge": 9.6,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 31
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 15
+   },
+   {
+    "type": "Embraer E2",
+    "count": 3
+   },
+   {
+    "type": "Embraer ERJ-170",
+    "count": 11
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 22
+   }
+  ],
+  "verified": true,
+  "country": "Poland",
+  "countryCode": "PL",
+  "flag": "🇵🇱"
+ },
+ {
+  "name": "Lufthansa",
+  "slug": "lufthansa",
+  "sourceUrl": "https://www.planespotters.net/airline/Lufthansa",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 258,
+  "inService": 223,
+  "parked": 35,
+  "future": 26,
+  "averageAge": 13.7,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 20
+   },
+   {
+    "type": "Airbus A320",
+    "count": 70
+   },
+   {
+    "type": "Airbus A321",
+    "count": 68
+   },
+   {
+    "type": "Airbus A330",
+    "count": 3
+   },
+   {
+    "type": "Airbus A340",
+    "count": 11
+   },
+   {
+    "type": "Airbus A350",
+    "count": 32
+   },
+   {
+    "type": "Airbus A380",
+    "count": 8
+   },
+   {
+    "type": "Boeing 747",
+    "count": 23
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 23
+   }
+  ],
+  "verified": true,
+  "country": "Germany",
+  "countryCode": "DE",
+  "flag": "🇩🇪"
+ },
+ {
+  "name": "Malaysia Airlines",
+  "slug": "malaysia-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Malaysia-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 95,
+  "inService": 89,
+  "parked": 6,
+  "future": 3,
+  "averageAge": 9.7,
+  "breakdown": [
+   {
+    "count": 31,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 7,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 57,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
+ },
+ {
+  "name": "Mesa Airlines",
+  "slug": "mesa-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Mesa-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 60,
+  "inService": 57,
+  "parked": 3,
+  "future": 0,
+  "averageAge": 11.1,
+  "breakdown": [
+   {
+    "count": 60,
+    "type": "Embraer ERJ-170"
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Middle East Airlines",
+  "slug": "middle-east-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/MEA-Middle-East-Airlines",
+  "lastUpdated": "2026-12-25",
+  "totalCurrent": 27,
+  "inService": 25,
+  "parked": 2,
+  "future": 5,
+  "averageAge": 10.5,
+  "breakdown": [
+   {
+    "count": 10,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 11,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 5,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 1,
+    "type": "Embraer EMB-545/550"
+   }
+  ],
+  "verified": true,
+  "country": "Lebanon",
+  "countryCode": "LB",
+  "flag": "🇱🇧"
+ },
+ {
+  "name": "Norwegian",
+  "slug": "norwegian",
+  "sourceUrl": "https://www.planespotters.net/airline/Norwegian",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 149,
+  "inService": 130,
+  "parked": 19,
+  "future": 1,
+  "averageAge": 14.2,
+  "breakdown": [
+   {
+    "count": 99,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 47,
+    "type": "De Havilland Canada DHC-8"
+   },
+   {
+    "count": 3,
+    "type": "Embraer E-Jet E2"
+   }
+  ],
+  "verified": true,
+  "country": "Norway",
+  "countryCode": "NO",
+  "flag": "🇳🇴"
+ },
+ {
+  "name": "Oman Air",
+  "slug": "oman-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Oman-Air",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 32,
+  "inService": 31,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 7.3,
+  "breakdown": [
+   {
+    "count": 20,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 12,
+    "type": "Boeing 787 Dreamliner"
+   }
+  ],
+  "verified": true,
+  "country": "Oman",
+  "countryCode": "OM",
+  "flag": "🇴🇲"
+ },
+ {
+  "name": "Pakistan International Airlines",
+  "slug": "pakistan-international-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Pakistan-International-Airlines",
+  "lastUpdated": "2026-12-25",
+  "totalCurrent": 32,
+  "inService": 17,
+  "parked": 15,
+  "future": 0,
+  "averageAge": 19.1,
+  "breakdown": [
+   {
+    "type": "ATR 42/72",
+    "count": 3
+   },
+   {
+    "type": "Airbus A320",
+    "count": 17
+   },
+   {
+    "type": "Boeing 777",
+    "count": 12
+   }
+  ],
+  "verified": true,
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "flag": "🇵🇰"
+ },
+ {
+  "name": "Pegasus Airlines",
+  "slug": "pegasus-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Pegasus",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 133,
+  "inService": 124,
+  "parked": 9,
+  "future": 2,
+  "averageAge": 5.9,
+  "breakdown": [
+   {
+    "count": 51,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 73,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 9,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
+ },
+ {
+  "name": "Philippine Airlines",
+  "slug": "philippine-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Philippine-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 88,
+  "inService": 80,
+  "parked": 8,
+  "future": 3,
+  "averageAge": 11.6,
+  "breakdown": [
+   {
+    "count": 20,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 31,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 10,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 7,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 10,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 10,
+    "type": "De Havilland Canada DHC-8 Dash 8"
+   }
+  ],
+  "verified": true,
+  "country": "Philippines",
+  "countryCode": "PH",
+  "flag": "🇵🇭"
+ },
+ {
+  "name": "Polaris Airlines",
+  "slug": "polaris-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Polaris-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Moldova",
+  "countryCode": "MD",
+  "flag": "🇲🇩"
+ },
+ {
+  "name": "Porter Airlines",
+  "slug": "porter-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Porter-Airlines",
+  "lastUpdated": "2026-12-24",
+  "totalCurrent": 80,
+  "inService": 79,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 6.8,
+  "breakdown": [
+   {
+    "type": "Bombardier DHC-8 Dash 8",
+    "count": 24
+   },
+   {
+    "type": "Embraer E2",
+    "count": 56
+   }
+  ],
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
+ },
+ {
+  "name": "Qantas",
+  "slug": "qantas",
+  "sourceUrl": "https://www.planespotters.net/airline/Qantas",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 135,
+  "inService": 130,
+  "parked": 5,
+  "future": 11,
+  "averageAge": 16.4,
+  "breakdown": [
+   {
+    "type": "Airbus A321",
+    "count": 7
+   },
+   {
+    "type": "Airbus A330",
+    "count": 28
+   },
+   {
+    "type": "Airbus A380",
+    "count": 10
+   },
+   {
+    "type": "Boeing 737",
+    "count": 76
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 14
+   }
+  ],
+  "verified": true,
+  "country": "Australia",
+  "countryCode": "AU",
+  "flag": "🇦🇺"
+ },
+ {
+  "name": "QantasLink",
+  "slug": "qantaslink",
+  "sourceUrl": "https://www.planespotters.net/airline/QantasLink",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 129,
+  "inService": 120,
+  "parked": 9,
+  "future": 3,
+  "averageAge": 17.1,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 18
+   },
+   {
+    "type": "Airbus A319",
+    "count": 9
+   },
+   {
+    "type": "Airbus A320",
+    "count": 19
+   },
+   {
+    "type": "Bombardier DHC-8 Dash 8",
+    "count": 43
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 31
+   },
+   {
+    "type": "Fokker",
+    "count": 9
+   }
+  ],
+  "verified": true,
+  "country": "Australia",
+  "countryCode": "AU",
+  "flag": "🇦🇺"
+ },
+ {
+  "name": "Qatar Airways",
+  "slug": "qatar-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Qatar-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 256,
+  "inService": 250,
+  "parked": 6,
+  "future": 22,
+  "averageAge": 10.1,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 23
+   },
+   {
+    "type": "Airbus A321",
+    "count": 7
+   },
+   {
+    "type": "Airbus A350",
+    "count": 64
+   },
+   {
+    "type": "Airbus A380",
+    "count": 7
+   },
+   {
+    "type": "Boeing 777",
+    "count": 94
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 61
+   }
+  ],
+  "verified": true,
+  "country": "Qatar",
+  "countryCode": "QA",
+  "flag": "🇶🇦"
+ },
+ {
+  "name": "Republic Airways",
+  "slug": "republic-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Republic-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 223,
+  "inService": 216,
+  "parked": 7,
+  "future": 0,
+  "averageAge": 14.2,
+  "breakdown": [
+   {
+    "count": 223,
+    "type": "Embraer ERJ-170"
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Riyadh Air",
+  "slug": "riyadh-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Riyadh-Air",
+  "lastUpdated": "2026-12-22",
+  "totalCurrent": 12,
+  "inService": 11,
+  "parked": 1,
+  "future": 4,
+  "averageAge": 1.3,
+  "breakdown": [
+   {
+    "type": "Airbus A321",
+    "count": 1
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 11
+   }
+  ],
+  "verified": true,
+  "country": "Saudi Arabia",
+  "countryCode": "SA",
+  "flag": "🇸🇦"
+ },
+ {
+  "name": "Royal Air Maroc",
+  "slug": "royal-air-maroc",
+  "sourceUrl": "https://www.planespotters.net/airline/Royal-Air-Maroc",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 73,
+  "inService": 72,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 11.9,
+  "breakdown": [
+   {
+    "count": 6,
+    "type": "ATR 42 / 72"
+   },
+   {
+    "count": 47,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 1,
+    "type": "Boeing 767"
+   },
+   {
+    "count": 13,
+    "type": "Boeing 787 Dreamliner"
+   },
+   {
+    "count": 6,
+    "type": "Embraer ERJ-190"
+   }
+  ],
+  "verified": true,
+  "country": "Morocco",
+  "countryCode": "MA",
+  "flag": "🇲🇦"
+ },
+ {
+  "name": "Royal Jordanian",
+  "slug": "royal-jordanian",
+  "sourceUrl": "https://www.planespotters.net/airline/Royal-Jordanian",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 40,
+  "inService": 35,
+  "parked": 5,
+  "future": 1,
+  "averageAge": 4.2,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 16
+   },
+   {
+    "type": "Airbus A321",
+    "count": 3
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 9
+   },
+   {
+    "type": "Bombardier BD-700",
+    "count": 3
+   },
+   {
+    "type": "Embraer E2",
+    "count": 9
+   }
+  ],
+  "verified": true,
+  "country": "Jordan",
+  "countryCode": "JO",
+  "flag": "🇯🇴"
+ },
+ {
+  "name": "RwandAir",
+  "slug": "rwandair",
+  "sourceUrl": "https://www.planespotters.net/airline/RwandAir",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 12,
+  "inService": 11,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 14.4,
+  "breakdown": [
+   {
+    "count": 4,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 2,
+    "type": "De Havilland Canada DHC-8 Dash 8"
+   }
+  ],
+  "verified": true,
+  "country": "Rwanda",
+  "countryCode": "RW",
+  "flag": "🇷🇼"
+ },
+ {
+  "name": "Ryanair",
+  "slug": "ryanair",
+  "sourceUrl": "https://www.planespotters.net/airline/Ryanair",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 344,
+  "inService": 328,
+  "parked": 16,
+  "future": 10,
+  "averageAge": 11.3,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 340
+   },
+   {
+    "type": "Bombardier Challenger 300",
+    "count": 4
+   }
+  ],
+  "verified": true,
+  "country": "Ireland",
+  "countryCode": "IE",
+  "flag": "🇮🇪"
+ },
+ {
+  "name": "SAS Scandinavian Airlines",
+  "slug": "sas-scandinavian-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/SAS",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 141,
+  "inService": 131,
+  "parked": 10,
+  "future": 6,
+  "averageAge": 9.4,
+  "breakdown": [
+   {
+    "count": 7,
+    "type": "ATR 42/72"
+   },
+   {
+    "count": 3,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 83,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 3,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 8,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 6,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 1,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 14,
+    "type": "Bombardier CRJ-900"
+   },
+   {
+    "count": 16,
+    "type": "Embraer ERJ-190"
+   }
+  ],
+  "verified": true,
+  "country": "Sweden",
+  "countryCode": "SE",
+  "flag": "🇸🇪"
+ },
+ {
+  "name": "Saudia",
+  "slug": "saudia",
+  "sourceUrl": "https://www.planespotters.net/airline/Saudi-Arabian-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 172,
+  "inService": 161,
+  "parked": 11,
+  "future": 11,
+  "averageAge": 10.5,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 37
+   },
+   {
+    "type": "Airbus A321",
+    "count": 34
+   },
+   {
+    "type": "Airbus A330",
+    "count": 36
+   },
+   {
+    "type": "Boeing 777",
+    "count": 44
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 21
+   }
+  ],
+  "verified": true,
+  "country": "Saudi Arabia",
+  "countryCode": "SA",
+  "flag": "🇸🇦"
+ },
+ {
+  "name": "Scoot",
+  "slug": "scoot",
+  "sourceUrl": "https://www.planespotters.net/airline/Scoot",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 65,
+  "inService": 60,
+  "parked": 5,
+  "future": 3,
+  "averageAge": 6.4,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 18
+   },
+   {
+    "type": "Airbus A321",
+    "count": 14
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 24
+   },
+   {
+    "type": "Embraer E2",
+    "count": 9
+   }
+  ],
+  "verified": true,
+  "country": "Singapore",
+  "countryCode": "SG",
+  "flag": "🇸🇬"
+ },
+ {
+  "name": "Shenzhen Airlines",
+  "slug": "shenzhen-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Shenzhen-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 212,
+  "inService": 194,
+  "parked": 18,
+  "future": 0,
+  "averageAge": 11.4,
+  "breakdown": [
+   {
+    "count": 106,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 11,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 6,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 2,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 87,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "Sichuan Airlines",
+  "slug": "sichuan-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Sichuan-Airlines",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 221,
+  "inService": 198,
+  "parked": 23,
+  "future": 8,
+  "averageAge": 10.2,
+  "breakdown": [
+   {
+    "count": 18,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 102,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 78,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 17,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 6,
+    "type": "Airbus A350 XWB"
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "Singapore Airlines",
+  "slug": "singapore-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Singapore-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 165,
+  "inService": 161,
+  "parked": 4,
+  "future": 15,
+  "averageAge": 9.1,
+  "breakdown": [
+   {
+    "type": "Airbus A350 XWB",
+    "count": 65
+   },
+   {
+    "type": "Airbus A380",
+    "count": 12
+   },
+   {
+    "type": "Boeing 737",
+    "count": 26
+   },
+   {
+    "type": "Boeing 747",
+    "count": 7
+   },
+   {
+    "type": "Boeing 777",
+    "count": 27
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 28
+   }
+  ],
+  "verified": true,
+  "country": "Singapore",
+  "countryCode": "SG",
+  "flag": "🇸🇬"
+ },
+ {
+  "name": "SkyWest Airlines",
+  "slug": "skywest-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/SkyWest-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 604,
+  "inService": 524,
+  "parked": 80,
+  "future": 0,
+  "averageAge": 15.5,
+  "breakdown": [
+   {
+    "count": 130,
+    "type": "Bombardier CRJ-100 Series"
+   },
+   {
+    "count": 139,
+    "type": "Bombardier CRJ-700"
+   },
+   {
+    "count": 44,
+    "type": "Bombardier CRJ-900"
+   },
+   {
+    "count": 291,
+    "type": "Embraer ERJ-170"
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Smartwings",
+  "slug": "smartwings",
+  "sourceUrl": "https://www.planespotters.net/airline/Smartwings",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 39,
+  "inService": 30,
+  "parked": 9,
+  "future": 0,
+  "averageAge": 11.5,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 4
+   },
+   {
+    "type": "Boeing 737",
+    "count": 35
+   }
+  ],
+  "verified": true,
+  "country": "Czech Republic",
+  "countryCode": "CZ",
+  "flag": "🇨🇿"
+ },
+ {
+  "name": "South African Airways",
+  "slug": "south-african-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/South-African-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 19,
+  "inService": 18,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 14.4,
+  "breakdown": [
+   {
+    "count": 15,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 2,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 2,
+    "type": "Airbus A340"
+   }
+  ],
+  "verified": true,
+  "country": "South Africa",
+  "countryCode": "ZA",
+  "flag": "🇿🇦"
+ },
+ {
+  "name": "Southwest Airlines",
+  "slug": "southwest-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Southwest-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 813,
+  "inService": 787,
+  "parked": 26,
+  "future": 44,
+  "averageAge": 10.8,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 813
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Spirit Airlines",
+  "slug": "spirit-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Spirit-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 0,
+  "inService": 0,
+  "parked": 0,
+  "future": 0,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Spring Airlines",
+  "slug": "spring-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Spring-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 140,
+  "inService": 137,
+  "parked": 3,
+  "future": 1,
+  "averageAge": 8.7,
+  "breakdown": [
+   {
+    "count": 128,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 12,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "Sun Country Airlines",
+  "slug": "sun-country-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Sun-Country-Airlines",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 68,
+  "inService": 67,
+  "parked": 1,
+  "future": 2,
+  "averageAge": 19.5,
+  "breakdown": [
+   {
+    "count": 68,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "SunExpress",
+  "slug": "sunexpress",
+  "sourceUrl": "https://www.planespotters.net/airline/SunExpress",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 80,
+  "inService": 75,
+  "parked": 5,
+  "future": 0,
+  "averageAge": 11.0,
+  "breakdown": [
+   {
+    "count": 80,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
+ },
+ {
+  "name": "SWISS",
+  "slug": "swiss",
+  "sourceUrl": "https://www.planespotters.net/airline/Swiss",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 91,
+  "inService": 78,
+  "parked": 13,
+  "future": 3,
+  "averageAge": 10.5,
+  "breakdown": [
+   {
+    "type": "Airbus A220",
+    "count": 28
+   },
+   {
+    "type": "Airbus A320",
+    "count": 18
+   },
+   {
+    "type": "Airbus A321",
+    "count": 12
+   },
+   {
+    "type": "Airbus A330",
+    "count": 14
+   },
+   {
+    "type": "Airbus A340",
+    "count": 3
+   },
+   {
+    "type": "Airbus A350",
+    "count": 4
+   },
+   {
+    "type": "Boeing 777",
+    "count": 12
+   }
+  ],
+  "verified": true,
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "flag": "🇨🇭"
+ },
+ {
+  "name": "TAP Air Portugal",
+  "slug": "tap-air-portugal",
+  "sourceUrl": "https://www.planespotters.net/airline/TAP-Air-Portugal",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 109,
+  "inService": 102,
+  "parked": 7,
+  "future": 2,
+  "averageAge": 10.9,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 3
+   },
+   {
+    "type": "Airbus A320",
+    "count": 35
+   },
+   {
+    "type": "Airbus A321",
+    "count": 29
+   },
+   {
+    "type": "Airbus A330",
+    "count": 23
+   },
+   {
+    "type": "Embraer ERJ-190",
+    "count": 19
+   }
+  ],
+  "verified": true,
+  "country": "Portugal",
+  "countryCode": "PT",
+  "flag": "🇵🇹"
+ },
+ {
+  "name": "Thai Airways",
+  "slug": "thai-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Thai-Airways-International",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 102,
+  "inService": 90,
+  "parked": 12,
+  "future": 3,
+  "averageAge": 9.7,
+  "breakdown": [
+   {
+    "count": 20,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 15,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 6,
+    "type": "Airbus A330"
+   },
+   {
+    "count": 21,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 18,
+    "type": "Boeing 777"
+   },
+   {
+    "count": 22,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "Thailand",
+  "countryCode": "TH",
+  "flag": "🇹🇭"
+ },
+ {
+  "name": "Transavia",
+  "slug": "transavia",
+  "sourceUrl": "https://www.planespotters.net/airline/Transavia",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 50,
+  "inService": 45,
+  "parked": 5,
+  "future": 4,
+  "averageAge": 8.3,
+  "breakdown": [
+   {
+    "count": 21,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 29,
+    "type": "Boeing 737"
+   }
+  ],
+  "verified": true,
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "flag": "🇳🇱"
+ },
+ {
+  "name": "TUI Airways",
+  "slug": "tui-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/TUI-Airways",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 71,
+  "inService": 67,
+  "parked": 4,
+  "future": 0,
+  "averageAge": 9.7,
+  "breakdown": [
+   {
+    "count": 58,
+    "type": "Boeing 737"
+   },
+   {
+    "count": 13,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
+ },
+ {
+  "name": "Tunisair",
+  "slug": "tunisair",
+  "sourceUrl": "https://www.planespotters.net/airline/Tunisair",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 18,
+  "inService": 11,
+  "parked": 7,
+  "future": 0,
+  "averageAge": 11.9,
+  "breakdown": [
+   {
+    "count": 1,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 15,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 2,
+    "type": "Airbus A330"
+   }
+  ],
+  "verified": true,
+  "country": "Tunisia",
+  "countryCode": "TN",
+  "flag": "🇹🇳"
+ },
+ {
+  "name": "Turkish Airlines",
+  "slug": "turkish-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Turkish-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 419,
+  "inService": 368,
+  "parked": 51,
+  "future": 8,
+  "averageAge": 9.8,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 6
+   },
+   {
+    "type": "Airbus A320",
+    "count": 19
+   },
+   {
+    "type": "Airbus A321",
+    "count": 142
+   },
+   {
+    "type": "Airbus A330",
+    "count": 57
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 36
+   },
+   {
+    "type": "Boeing 737",
+    "count": 86
+   },
+   {
+    "type": "Boeing 777",
+    "count": 45
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 28
+   }
+  ],
+  "verified": true,
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "🇹🇷"
+ },
+ {
+  "name": "UNI Air",
+  "slug": "uni-air",
+  "sourceUrl": "https://www.planespotters.net/airline/UNI-Airways",
+  "lastUpdated": "2026-12-28",
+  "totalCurrent": 14,
+  "inService": 13,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 12.7,
+  "breakdown": [
+   {
+    "type": "ATR 42/72",
+    "count": 14
+   }
+  ],
+  "verified": true,
+  "country": "Taiwan",
+  "countryCode": "TW",
+  "flag": "🇹🇼"
+ },
+ {
+  "name": "United Airlines",
+  "slug": "united-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/United-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 1169,
+  "inService": 1091,
+  "parked": 78,
+  "future": 84,
+  "averageAge": 14.6,
+  "breakdown": [
+   {
+    "type": "Airbus A319",
+    "count": 63
+   },
+   {
+    "type": "Airbus A320",
+    "count": 59
+   },
+   {
+    "type": "Airbus A321",
+    "count": 88
+   },
+   {
+    "type": "Boeing 737",
+    "count": 650
+   },
+   {
+    "type": "Boeing 757",
+    "count": 61
+   },
+   {
+    "type": "Boeing 767",
+    "count": 53
+   },
+   {
+    "type": "Boeing 777",
+    "count": 96
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 99
+   }
+  ],
+  "verified": true,
+  "country": "United States",
+  "countryCode": "US",
+  "flag": "🇺🇸"
+ },
+ {
+  "name": "Uzbekistan Airways",
+  "slug": "uzbekistan-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Uzbekistan-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Uzbekistan",
+  "countryCode": "UZ",
+  "flag": "🇺🇿"
+ },
+ {
+  "name": "VietJet Air",
+  "slug": "vietjet-air",
+  "sourceUrl": "https://www.planespotters.net/airline/VietJetAir",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 112,
+  "inService": 76,
+  "parked": 36,
+  "future": 23,
+  "averageAge": 7.8,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 15
+   },
+   {
+    "type": "Airbus A321",
+    "count": 88
+   },
+   {
+    "type": "Airbus A330",
+    "count": 9
+   }
+  ],
+  "verified": true,
+  "country": "Vietnam",
+  "countryCode": "VN",
+  "flag": "🇻🇳"
+ },
+ {
+  "name": "Vietnam Airlines",
+  "slug": "vietnam-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Vietnam-Airlines",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 97,
+  "inService": 86,
+  "parked": 11,
+  "future": 1,
+  "averageAge": 11.2,
+  "breakdown": [
+   {
+    "count": 4,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 62,
+    "type": "Airbus A321"
+   },
+   {
+    "count": 14,
+    "type": "Airbus A350 XWB"
+   },
+   {
+    "count": 17,
+    "type": "Boeing 787"
+   }
+  ],
+  "verified": true,
+  "country": "Vietnam",
+  "countryCode": "VN",
+  "flag": "🇻🇳"
+ },
+ {
+  "name": "Virgin Atlantic",
+  "slug": "virgin-atlantic",
+  "sourceUrl": "https://www.planespotters.net/airline/Virgin-Atlantic",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 43,
+  "inService": 41,
+  "parked": 2,
+  "future": 4,
+  "averageAge": 8.4,
+  "breakdown": [
+   {
+    "type": "Airbus A330",
+    "count": 14
+   },
+   {
+    "type": "Airbus A350 XWB",
+    "count": 12
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 17
+   }
+  ],
+  "verified": true,
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "🇬🇧"
+ },
+ {
+  "name": "Virgin Australia",
+  "slug": "virgin-australia",
+  "sourceUrl": "https://www.planespotters.net/airline/Virgin-Australia",
+  "lastUpdated": "2026-12-24",
+  "totalCurrent": 113,
+  "inService": 112,
+  "parked": 1,
+  "future": 0,
+  "averageAge": 11.0,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 107
+   },
+   {
+    "type": "Embraer E2",
+    "count": 6
+   }
+  ],
+  "verified": true,
+  "country": "Australia",
+  "countryCode": "AU",
+  "flag": "🇦🇺"
+ },
+ {
+  "name": "Volaris",
+  "slug": "volaris",
+  "sourceUrl": "https://www.planespotters.net/airline/Volaris",
+  "lastUpdated": "2026-12-26",
+  "totalCurrent": 143,
+  "inService": 119,
+  "parked": 24,
+  "future": 0,
+  "averageAge": 6.9,
+  "breakdown": [
+   {
+    "count": 93,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 50,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "Mexico",
+  "countryCode": "MX",
+  "flag": "🇲🇽"
+ },
+ {
+  "name": "Vueling",
+  "slug": "vueling",
+  "sourceUrl": "https://www.planespotters.net/airline/Vueling",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 127,
+  "inService": 118,
+  "parked": 9,
+  "future": 3,
+  "averageAge": 13.4,
+  "breakdown": [
+   {
+    "count": 6,
+    "type": "Airbus A319"
+   },
+   {
+    "count": 99,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 22,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "Spain",
+  "countryCode": "ES",
+  "flag": "🇪🇸"
+ },
+ {
+  "name": "WestJet",
+  "slug": "westjet",
+  "sourceUrl": "https://www.planespotters.net/airline/WestJet",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 191,
+  "inService": 185,
+  "parked": 6,
+  "future": 7,
+  "averageAge": 10.1,
+  "breakdown": [
+   {
+    "type": "Boeing 737",
+    "count": 149
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 7
+   },
+   {
+    "type": "De Havilland Canada DHC-8 Dash 8",
+    "count": 35
+   }
+  ],
+  "verified": true,
+  "country": "Canada",
+  "countryCode": "CA",
+  "flag": "🇨🇦"
+ },
+ {
+  "name": "Wizz Air",
+  "slug": "wizz-air",
+  "sourceUrl": "https://www.planespotters.net/airline/Wizz-Air-Hungary",
+  "lastUpdated": "2026-12-30",
+  "totalCurrent": 118,
+  "inService": 106,
+  "parked": 12,
+  "future": 2,
+  "averageAge": 4.9,
+  "breakdown": [
+   {
+    "count": 3,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 115,
+    "type": "Airbus A321"
+   }
+  ],
+  "verified": true,
+  "country": "Hungary",
+  "countryCode": "HU",
+  "flag": "🇭🇺"
+ },
+ {
+  "name": "Xiamen Airlines",
+  "slug": "xiamen-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Xiamen-Airlines",
+  "lastUpdated": "2026-12-29",
+  "totalCurrent": 176,
+  "inService": 169,
+  "parked": 7,
+  "future": 1,
+  "averageAge": 10.1,
+  "breakdown": [
+   {
+    "type": "Airbus A320",
+    "count": 10
+   },
+   {
+    "type": "Airbus A321",
+    "count": 17
+   },
+   {
+    "type": "Boeing 737",
+    "count": 139
+   },
+   {
+    "type": "Boeing 787 Dreamliner",
+    "count": 10
+   }
+  ],
+  "verified": true,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "FlyArystan",
+  "slug": "flyarystan",
+  "sourceUrl": "https://www.planespotters.net/airline/FlyArystan",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Kazakhstan",
+  "countryCode": "KZ",
+  "flag": "🇰🇿"
+ },
+ {
+  "name": "Batik Air Malaysia",
+  "slug": "batik-air-malaysia",
+  "sourceUrl": "https://www.planespotters.net/airline/Batik-Air-Malaysia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Malaysia",
+  "countryCode": "MY",
+  "flag": "🇲🇾"
+ },
+ {
+  "name": "Edelweiss",
+  "slug": "edelweiss",
+  "sourceUrl": "https://www.planespotters.net/airline/Edelweiss-Air",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "flag": "🇨🇭"
+ },
+ {
+  "name": "Neos",
+  "slug": "neos",
+  "sourceUrl": "https://www.planespotters.net/airline/Neos",
+  "lastUpdated": "2026-12-31",
+  "totalCurrent": 18,
+  "inService": 18,
+  "parked": 0,
+  "future": 1,
+  "averageAge": 7.7,
+  "breakdown": [
+   {
+    "count": 4,
+    "type": "Boeing 737-800"
+   },
+   {
+    "count": 8,
+    "type": "Boeing 737 MAX 8"
+   },
+   {
+    "count": 6,
+    "type": "Boeing 787-9"
+   }
+  ],
+  "verified": false,
+  "country": "Italy",
+  "countryCode": "IT",
+  "flag": "🇮🇹"
+ },
+ {
+  "name": "Maldivian",
+  "slug": "maldivian",
+  "sourceUrl": "https://www.planespotters.net/airline/Maldivian",
+  "lastUpdated": "2026-12-31",
+  "totalCurrent": 25,
+  "inService": 25,
+  "parked": 0,
+  "future": 2,
+  "averageAge": null,
+  "breakdown": [
+   {
+    "count": 1,
+    "type": "Airbus A320"
+   },
+   {
+    "count": 1,
+    "type": "Airbus A330-200"
+   },
+   {
+    "count": 11,
+    "type": "De Havilland Canada DHC-6 Twin Otter"
+   },
+   {
+    "count": 12,
+    "type": "ATR and Dash 8 turboprops"
+   }
+  ],
+  "verified": false,
+  "country": "Maldives",
+  "countryCode": "MV",
+  "flag": "🇲🇻"
+ },
+ {
+  "name": "Air Premia",
+  "slug": "air-premia",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Premia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
+ },
+ {
+  "name": "Biman Bangladesh Airlines",
+  "slug": "biman-bangladesh-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Biman-Bangladesh",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Bangladesh",
+  "countryCode": "BD",
+  "flag": "🇧🇩"
+ },
+ {
+  "name": "SCAT Airlines",
+  "slug": "scat-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/SCAT-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Kazakhstan",
+  "countryCode": "KZ",
+  "flag": "🇰🇿"
+ },
+ {
+  "name": "Starlux Airlines",
+  "slug": "starlux-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Starlux-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Taiwan",
+  "countryCode": "TW",
+  "flag": "🇹🇼"
+ },
+ {
+  "name": "XEJet",
+  "slug": "xejet",
+  "sourceUrl": "https://www.planespotters.net/airline/XEJet",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Nigeria",
+  "countryCode": "NG",
+  "flag": "🇳🇬"
+ },
+ {
+  "name": "Shandong Airlines",
+  "slug": "shandong-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Shandong-Airlines",
+  "lastUpdated": "2027-01-01",
+  "totalCurrent": 0,
+  "inService": 0,
+  "parked": 0,
+  "future": 0,
+  "averageAge": 0,
+  "breakdown": [],
+  "verified": false,
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "🇨🇳"
+ },
+ {
+  "name": "SpiceJet",
+  "slug": "spicejet",
+  "sourceUrl": "https://www.planespotters.net/airline/SpiceJet",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "🇮🇳"
+ },
+ {
+  "name": "Croatia Airlines",
+  "slug": "croatia-airlines",
+  "sourceUrl": "https://www.planespotters.net/airline/Croatia-Airlines",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Croatia",
+  "countryCode": "HR",
+  "flag": "🇭🇷"
+ },
+ {
+  "name": "Trinity Airways",
+  "slug": "trinity-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Trinity-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
+ },
+ {
+  "name": "SKY Airline",
+  "slug": "sky-airline",
+  "sourceUrl": "https://www.planespotters.net/airline/SKY-Airline",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Chile",
+  "countryCode": "CL",
+  "flag": "🇨🇱"
+ },
+ {
+  "name": "Chalair",
+  "slug": "chalair",
+  "sourceUrl": "https://www.planespotters.net/airline/Chalair",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "France",
+  "countryCode": "FR",
+  "flag": "🇫🇷"
+ },
+ {
+  "name": "Air Cambodia",
+  "slug": "air-cambodia",
+  "sourceUrl": "https://www.planespotters.net/airline/Air-Cambodia",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Cambodia",
+  "countryCode": "KH",
+  "flag": "🇰🇭"
+ },
+ {
+  "name": "Cyprus Airways",
+  "slug": "cyprus-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Cyprus-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Cyprus",
+  "countryCode": "CY",
+  "flag": "🇨🇾"
+ },
+ {
+  "name": "Sun PhuQuoc Airways",
+  "slug": "sun-phuquoc-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Sun-PhuQuoc-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "Vietnam",
+  "countryCode": "VN",
+  "flag": "🇻🇳"
+ }
 ]
