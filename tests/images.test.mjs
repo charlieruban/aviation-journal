@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { responsiveImage, wikimediaVariant, isWikimediaThumb } from '../src/lib/images.mjs';
+import { responsiveImage, wikimediaVariant, isWikimediaThumb, socialImageFallback } from '../src/lib/images.mjs';
 
 const hero = 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Airliners_Adelaide_2024_%2801%29.jpg/500px-Airliners_Adelaide_2024_%2801%29.jpg';
 
@@ -42,4 +42,11 @@ test('literal commas are encoded so srcset cannot split inside a URL', () => {
   const { srcSet } = responsiveImage(comma, [500, 960], 500);
   assert.doesNotMatch(srcSet, /Aer_Lingus,/);
   assert.match(srcSet, /Aer_Lingus%2C/);
+});
+
+test('broken card images fall back to the own-domain social image', () => {
+  const handler = socialImageFallback('indigo-kannur-dubai');
+  assert.match(handler, /this\.onerror=null/);
+  assert.match(handler, /removeAttribute\('srcset'\)/);
+  assert.match(handler, /\/social\/indigo-kannur-dubai\.jpg/);
 });

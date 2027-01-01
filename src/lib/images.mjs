@@ -45,3 +45,9 @@ export const INLINE_SIZES = '(max-width: 560px) calc(100vw - 56px), 696px';
 export const CARD_SIZES = '(max-width: 560px) calc(100vw - 56px), (max-width: 1023px) 46vw, 380px';
 export const FEATURED_CARD_SIZES = '(max-width: 560px) calc(100vw - 56px), (max-width: 1023px) 92vw, 760px';
 export const TREND_LEAD_SIZES = '(max-width: 900px) calc(100vw - 32px), 620px';
+
+/** Inline onerror handler: fall back to the article's own-domain social image. */
+export function socialImageFallback(slug) {
+  const safe = String(slug || '').replace(/[^a-z0-9-]/gi, '');
+  return `this.onerror=null;this.removeAttribute('srcset');this.src='/social/${safe}.jpg'`;
+}

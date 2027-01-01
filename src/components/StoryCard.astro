@@ -3,7 +3,7 @@ import type { Article } from '../lib/articles';
 import { articlePath, tagHref } from '../lib/articles';
 import { relativeTime, formatDateTime } from '../lib/format';
 import { slugify, withBase } from '../lib/site';
-import { responsiveImage, CARD_SIZES, FEATURED_CARD_SIZES } from '../lib/images.mjs';
+import { responsiveImage, socialImageFallback, CARD_SIZES, FEATURED_CARD_SIZES } from '../lib/images.mjs';
 interface Props { article: Article; featured?: boolean; hideStandfirst?: boolean }
 const { article, featured = false, hideStandfirst = false } = Astro.props;
 const d = article.data;
@@ -13,7 +13,7 @@ const rawImageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : wi
 const cardImage = featured ? responsiveImage(rawImageSrc, [500, 960, 1280], 960) : responsiveImage(rawImageSrc, [500, 960], 500);
 ---
 <article class:list={['card', 'glass', { featured }]} data-story-card>
-  {d.image && <a class="card-image" href={href} aria-label={d.title}><img src={cardImage.src} srcset={cardImage.srcSet} sizes={cardImage.srcSet ? (featured ? FEATURED_CARD_SIZES : CARD_SIZES) : undefined} alt={d.image.alt} width="1200" height="675" loading="lazy" decoding="async" /></a>}
+  {d.image && <a class="card-image" href={href} aria-label={d.title}><img src={cardImage.src} srcset={cardImage.srcSet} sizes={cardImage.srcSet ? (featured ? FEATURED_CARD_SIZES : CARD_SIZES) : undefined} alt={d.image.alt} width="1200" height="675" loading="lazy" decoding="async" onerror={socialImageFallback(d.slug)} /></a>}
   <div class="meta" style="margin:0;padding:0">
     <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
     {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}

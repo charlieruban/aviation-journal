@@ -1,4 +1,4 @@
-import { readdir, readFile } from 'node:fs/promises';
+import { readdir, readFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
@@ -114,6 +114,10 @@ for (const file of files) {
       if (!String(data.image[field] || '').trim()) fail(file, `image is missing ${field}`);
     }
     if (data.image.ratio !== undefined && !['3:2','3:4'].includes(data.image.ratio)) fail(file, `image ratio must be 3:2 (default) or 3:4 (portrait, only when Ventus asks), got ${data.image.ratio}`);
+    if (String(data.image.src || '').startsWith('/')) {
+      try { await access(path.join(root, 'public', String(data.image.src).replace(/^\//, ''))); }
+      catch { fail(file, `local image file is missing from public/: ${data.image.src} (push the image file with the article)`); }
+    }
     if (data.image.focus !== undefined && !/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/.test(String(data.image.focus))) fail(file, `image focus must be a CSS object-position such as "center 30%", got ${data.image.focus}`);
   }
   const copy = [data.title, data.standfirst, data.summary, data.whyItMatters, ...(data.keyFacts || []), body].join(' ');

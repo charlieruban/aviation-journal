@@ -11,3 +11,4 @@ export function responsiveImage(
   widths?: number[],
   preferredWidth?: number
 ): { src: string | undefined; srcSet: string | undefined };
+export function socialImageFallback(slug: string): string;
