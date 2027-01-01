@@ -4409,5 +4409,53 @@
   "sourceUrls": [
    "https://landingchina.com/news/chengdu-new-flights-bangkok-chiang-mai-phuket-dubai-2027"
   ]
+ },
+ {
+  "name": "Wizz Air",
+  "slug": "wizz-air",
+  "type": "airline",
+  "aliases": [
+   "Wizz Air"
+  ],
+  "founded": "2003",
+  "headquarters": "Budapest, Hungary",
+  "ceo": "Jozsef Varadi",
+  "employees": "Not disclosed",
+  "fleet": "Airbus A320 and Airbus A321 family aircraft, including the Airbus A321neo",
+  "locations": "Bases across Europe, including Budapest, Warsaw, Bucharest and London Luton Airport",
+  "paragraphs": [
+   "Wizz Air is a Hungarian ultra-low-cost airline group headquartered in Budapest, founded in 2003 by Jozsef Varadi, who remains its chief executive. The airline grew quickly across central and eastern Europe after those countries joined the European Union, linking cities such as Budapest, Warsaw, Bucharest, Sofia and Vilnius with western Europe at low fares. For many passengers in the region, Wizz Air was the first airline to make flying to London, Milan or Barcelona cheaper than a long coach journey, and that change reshaped how families, students and workers move around Europe.",
+   "The group operates through several airlines, including Wizz Air Hungary, Wizz Air UK based at London Luton Airport, Wizz Air Malta and Wizz Air Abu Dhabi, each holding its own operating licence while sharing the same brand, website and fleet planning. This structure lets Wizz Air base aircraft and crews in many countries and respond to local rules, including the United Kingdom after Brexit. Its route map stretches across Europe and into North Africa, the Middle East and Central Asia, with a strong focus on direct flights between smaller and medium-sized cities rather than connections through big hubs.",
+   "Wizz Air flies only Airbus aircraft from the A320 family, and it is the world's largest operator of the Airbus A321neo. The type carries up to 239 passengers in a single cabin, which spreads the cost of each flight across more seats and supports the airline's low fares. Newer Airbus A321neo and Airbus A321XLR aircraft also burn less fuel per seat than the older Airbus A320s they replace, an important advantage when oil prices are high. Passengers should expect a simple product, with bags, seat selection and food sold as extras, and airports that are sometimes smaller or further from the city centre than those used by full-service airlines.",
+   "Growth has not been smooth. Wizz Air has faced engine problems affecting Airbus A320neo family aircraft across the industry, airport charges disputes, and difficult decisions about routes that no longer pay, including cuts in the United Kingdom and the closure of some bases. Competition is intense, with Ryanair and easyJet fighting for the same passengers on many European routes, and fares can be extremely low outside peak season. Even so, Wizz Air carried tens of millions of passengers a year by the mid-2020s and remained one of Europe's largest low-cost groups, behind Ryanair and easyJet.",
+   "For travellers, Wizz Air is often the airline that makes a direct route possible where none existed before, such as links between Spanish holiday airports and cities in Romania, Poland or Hungary. The trade-off is flexibility, because many routes operate only a few times a week, so a cancelled flight can mean a long wait for the next departure. Checking the days of operation, the exact airport used and the cost of bags before booking is essential. When those details work, Wizz Air offers some of the cheapest ways to cross Europe, and its expanding Airbus A321neo fleet means its pink and purple aircraft will be a familiar sight at European airports for years to come."
+  ],
+  "sourceUrls": [
+   "https://alicanteairportnews.com/news/wizz-air-alicante-targu-mures-flights-2027/"
+  ]
+ },
+ {
+  "name": "Shannon Airport",
+  "slug": "shannon-airport",
+  "type": "airport",
+  "aliases": [
+   "Shannon Airport"
+  ],
+  "founded": "1939",
+  "headquarters": "Shannon, County Clare, Ireland",
+  "ceo": "Not disclosed",
+  "employees": "Not disclosed",
+  "fleet": "Not applicable",
+  "locations": "County Clare in the west of Ireland, near Limerick and Ennis",
+  "paragraphs": [
+   "Shannon Airport is an international airport in County Clare in the west of Ireland, serving Limerick, Ennis and the wider Atlantic coast region. Its position on the edge of Europe gave it a special role in the early decades of transatlantic flying, when aircraft crossing the Atlantic Ocean needed a refuelling stop and Shannon was the first landfall in Europe for flights from North America. Generations of passengers passed through its terminal on journeys between Ireland, the United Kingdom and the United States, and the airport remains closely tied to Ireland's links with the Irish diaspora abroad.",
+   "The airport is also famous in retail history. In 1947 Shannon became home to the world's first duty-free shop, an idea that spread to airports everywhere and changed how travellers shop. The Shannon Free Zone beside the airport later attracted factories and offices, helping to build a town and an industrial base in a largely rural part of County Clare. That mix of aviation, industry and tourism still shapes the area, and the airport's fortunes matter greatly to jobs across the mid-west of Ireland.",
+   "Today Shannon Airport offers flights to destinations in the United Kingdom and mainland Europe, along with transatlantic services to the United States. It is one of the few airports outside the Americas with United States preclearance, where passengers complete immigration and customs checks before departure and arrive in the United States like domestic travellers. That facility is a strong selling point for airlines and passengers alike, saving time on arrival and making connections in American hub airports easier. The current terminal, opened in 2000, has check-in desks, baggage carousels and boarding gates sized for a regional international airport rather than a large hub.",
+   "Shannon Airport has faced hard years as well as good ones. The end of compulsory stopovers, the growth of Dublin Airport and the loss of some routes reduced passenger numbers from their peak, and the airport was separated from the Dublin airport authority in 2012 to operate independently within the Shannon Group. Since then it has worked to rebuild its route network with low-cost airlines, charter flights and transatlantic services, while also handling cargo, maintenance and general aviation. Events such as the Ryder Cup at nearby Adare Manor in County Limerick bring extra flights and attention, showing how closely the airport is linked to tourism in the west of Ireland.",
+   "For passengers, Shannon Airport offers a calmer alternative to larger airports, with shorter walks, easier parking and direct access to the Wild Atlantic Way, the Cliffs of Moher, Galway and Limerick. Its runway can handle large widebody aircraft, which keeps transatlantic ambitions alive even though daily long-haul services are limited. The challenge for the airport is to turn special-event flights and seasonal routes into year-round services that local people and visitors can rely on. Its history suggests resilience: few airports of its size have played such a large part in the story of international travel."
+  ],
+  "sourceUrls": [
+   "https://9to5aviation.com/american-airlines-philadelphia-shannon-ryder-cup-2027/"
+  ]
  }
 ]
