@@ -1140,3 +1140,18 @@ main>.comments+.split-signup{margin-top:28px}
 /* Auto-fit safety net adds this class to the img itself when its natural
    aspect is wider than the frame (unknown dimensions at build time). */
 img.image-fit-contain{object-fit:contain!important;background:var(--surface-soft)}
+
+/* Short readable paragraphs (Ventus, 2027-01-01): body paragraphs are at
+   most 2 to 3 sentences (renderer splits longer ones, validator enforces
+   for new articles) with a clear gap between paragraphs and comfortable
+   line height, so articles never read as a wall of text. */
+.article-body{font-size:1.13rem;line-height:1.8}
+.article-body p{margin:0 0 1.55em}
+.article-body p:last-child{margin-bottom:0}
+.article-standfirst{line-height:1.55;margin:0 0 1.1em}
+.long-form-body ul,.long-form-body blockquote{margin:0 0 1.55em}
+.why p{line-height:1.75;margin:0 0 1.2em}
+@media (max-width:560px){
+  .article-body{font-size:1.06rem;line-height:1.75}
+  .article-body p{margin:0 0 1.45em}
+}

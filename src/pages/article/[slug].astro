@@ -14,7 +14,7 @@ import { getVisibleArticles, articlePath, relatedArticles, tagHref } from '../..
 import { formatDateTime, relativeTime } from '../../lib/format';
 import { SITE, absoluteUrl, slugify, withBase } from '../../lib/site';
 import { linkify, ENTITIES, entityPath, entityMentionedIn } from '../../lib/entities';
-import { countWords, isLongFormArticle } from '../../lib/editorial.mjs';
+import { countWords, isLongFormArticle, splitParagraph } from '../../lib/editorial.mjs';
 import { parseArticleBody } from '../../lib/articleBody';
 import { responsiveImage, HERO_SIZES, socialImageFallback, imageFit } from '../../lib/images.mjs';
 
@@ -97,8 +97,7 @@ const bodyWordCount = isLongForm ? countWords(article.body || '') : 0;
 const readingMinutes = isLongForm ? Math.max(1, Math.round(bodyWordCount / 200)) : d.readingMinutes;
 const linkedParagraphs = isLongForm ? [] : summaryParagraphs.map((paragraph) => linkify(paragraph, linkedEntities));
 const linkedKeyFacts = isLongForm ? linkedKeyFactsLong : d.keyFacts.map((fact) => linkify(fact, linkedEntities));
-const linkedWhy = linkify(d.whyItMatters, linkedEntities);
-const linkedWhyLong = linkedWhy;
+const linkedWhyParagraphs = splitParagraph(d.whyItMatters).map((paragraph) => linkify(paragraph, linkedEntities));
 const teaserParagraphs = linkedParagraphs.slice(0, 2);
 const midBlockIndex = Math.min(4, Math.max(2, Math.floor(bodyBlocks.length / 3)));
 // Newsletter box after about half the body paragraphs (never after the last block).
@@ -207,7 +206,7 @@ const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2)
 
     <section class="why" aria-labelledby="why-heading">
       <h2 id="why-heading">Why it matters</h2>
-      <p set:html={linkedWhyLong}></p>
+      {linkedWhyParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
     </section>
     {d.correctionNote && (
       <section class="correction" aria-labelledby="correction-heading">
@@ -239,7 +238,7 @@ const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2)
 
     <section class="why" aria-labelledby="why-heading">
       <h2 id="why-heading">Why it matters</h2>
-      <p set:html={linkedWhy}></p>
+      {linkedWhyParagraphs.map((paragraph) => <p set:html={paragraph}></p>)}
     </section>
     {d.correctionNote && (
       <section class="correction" aria-labelledby="correction-heading">

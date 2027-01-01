@@ -10,3 +10,8 @@ export function countWords(value?: string): number;
 export function isLongFormArticle(data?: Record<string, unknown>): boolean;
 export function validateSummaryLength(data?: Record<string, unknown>): string[];
 export function validateArticleLength(data?: Record<string, unknown>, body?: string): string[];
+export const SHORT_PARAGRAPHS_CUTOFF: string;
+export const MAX_SENTENCES_PER_PARAGRAPH: number;
+export function splitSentences(value?: string): string[];
+export function splitParagraph(value?: string, maxSentences?: number): string[];
+export function longParagraphs(body?: string): number[];

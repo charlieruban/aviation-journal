@@ -98,7 +98,13 @@ Every article has 4 or 5 tags. Category tags open category pages. Country tags o
 3. Write an original title and one sentence standfirst.
 4. Write a concise 60 to 160 word summary introduction in clear UK English.
 5. Write the long-form body below the frontmatter: 500 to 800 words as
-   flowing paragraphs with clear gaps between them and images in between.
+   flowing SHORT paragraphs with clear gaps between them and images in
+   between: at most 3 sentences per paragraph, ideally 2 (Ventus,
+   2027-01-01, after the Mexico City charges article read as a wall of
+   text). Never write a long paragraph; break it up so readers can breathe.
+   The renderer splits any longer paragraph automatically and the
+   validator rejects paragraphs over 3 sentences in articles published
+   from 2 January 2027.
    No section headings in 500 to 800 word articles; headings are only for
    truly long pieces over 800 words, reports and reviews. Cover what
    happened, background and context, what it means for passengers and what
@@ -116,7 +122,8 @@ Every article has 4 or 5 tags. Category tags open category pages. Country tags o
 Editorial rules:
 
 - Standard news articles published from 31 December 2026 are long-form
-  (500 to 800 word body, flowing paragraphs, no section headings; headings
+  (500 to 800 word body, flowing short paragraphs of at most 3 sentences,
+  ideally 2, with clear gaps, no section headings; headings
   only over 800 words, reports and reviews). Earlier articles keep
   their original summary format and are exempt. Reviews, reports and Premium
   supplied pieces are exempt from the body length rule. The validator

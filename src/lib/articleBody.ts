@@ -1,4 +1,5 @@
 import { linkify } from './entities';
+import { splitParagraph } from './editorial.mjs';
 
 export interface ArticleBlock {
   type: 'heading' | 'subheading' | 'paragraph' | 'list' | 'quote' | 'image';
@@ -124,7 +125,12 @@ export function parseArticleBody(body: string, used: Set<string>): ArticleBlock[
     } else if (text.startsWith('> ')) {
       blocks.push({ type: 'quote', html: inline(text.replace(/^>\s?/gm, '').replace(/\n/g, ' '), used) });
     } else {
-      blocks.push({ type: 'paragraph', html: inline(text.replace(/\n/g, ' '), used) });
+      // Short paragraphs (Ventus, 2027-01-01): never render a wall of text.
+      // Split any paragraph over 3 sentences into 2 to 3 sentence
+      // paragraphs with clear gaps, for current and future articles alike.
+      for (const paragraph of splitParagraph(text.replace(/\n/g, ' '))) {
+        blocks.push({ type: 'paragraph', html: inline(paragraph, used) });
+      }
     }
   }
   return blocks;

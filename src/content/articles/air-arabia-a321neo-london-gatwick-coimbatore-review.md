@@ -125,7 +125,9 @@ Another issue was the constant queue outside the toilets. If you are travelling 
   <figcaption>The lavatory was clean, but queues formed often during the long first leg. Photo: Airways Record.</figcaption>
 </figure>
 
-There was also an issue with the cabin announcements. They simply were not loud enough. It might sound like a minor problem, but passengers should be able to hear the captain clearly. Most of the time, all I could hear was engine noise.
+There was also an issue with the cabin announcements. They simply were not loud enough.
+
+It might sound like a minor problem, but passengers should be able to hear the captain clearly. Most of the time, all I could hear was engine noise.
 
 Apart from these issues, I did not have any major complaints about the first leg. The seven-hour flight went surprisingly smoothly.
 

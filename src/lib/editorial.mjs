@@ -13,6 +13,60 @@ export const SUMMARY_MIN_WORDS = 60;
 export const SUMMARY_MAX_WORDS = 160;
 export const LEGACY_SUMMARY_MIN_WORDS = 130;
 export const LEGACY_SUMMARY_MAX_WORDS = 180;
+// Short paragraphs (Ventus, 2027-01-01): article paragraphs were too long
+// and hard to read (Mexico City charges article). Every body paragraph is
+// at most 3 sentences, ideally 2, with clear gaps between paragraphs. The
+// renderer splits longer paragraphs automatically as a safety net, and the
+// validator enforces the rule for articles published from this cutoff.
+export const SHORT_PARAGRAPHS_CUTOFF = '2027-01-02T00:00:00Z';
+export const MAX_SENTENCES_PER_PARAGRAPH = 3;
+
+const SENTENCE_PROTECT = '\u0001';
+export function splitSentences(value = '') {
+  let text = String(value).replace(/\s+/g, ' ').trim();
+  if (!text) return [];
+  const protect = (match) => match.replace(/\./g, SENTENCE_PROTECT);
+  text = text
+    .replace(/\]\([^)]*\)/g, protect) // markdown link destinations
+    .replace(/https?:\/\/[^\s)]+/g, protect) // bare URLs
+    .replace(/(\d)\.(\d)/g, `$1${SENTENCE_PROTECT}$2`) // decimals 36.81
+    .replace(/\.\.\./g, `${SENTENCE_PROTECT}${SENTENCE_PROTECT}${SENTENCE_PROTECT}`)
+    .replace(/\b(?:Mr|Mrs|Ms|Dr|St|vs|approx|etc|No|Fig|Capt|Lt|Col|Gen|Sen|Rep|Gov)\./g, protect)
+    .replace(/\b(?:e\.g|i\.e|U\.S|U\.K|U\.S\.A)\./g, protect)
+    .replace(/\b[A-Z]\./g, protect); // initials
+  const parts = text.match(/[^.!?]+[.!?]+["'\u201d\u2019)\]*]*(?=\s|$)|[^.!?]+$/g) || [text];
+  return parts.map((part) => part.trim().split(SENTENCE_PROTECT).join('.')).filter(Boolean);
+}
+
+/** Split one long paragraph into short paragraphs of 2 to 3 sentences. */
+export function splitParagraph(value = '', maxSentences = MAX_SENTENCES_PER_PARAGRAPH) {
+  const sentences = splitSentences(value);
+  if (sentences.length <= maxSentences) return sentences.length ? [sentences.join(' ')] : [];
+  const paragraphs = [];
+  let index = 0;
+  while (sentences.length - index > maxSentences) {
+    paragraphs.push(sentences.slice(index, index + 2).join(' '));
+    index += 2;
+  }
+  paragraphs.push(sentences.slice(index).join(' '));
+  return paragraphs;
+}
+
+/** Body paragraphs that break the short-paragraph rule (sentence counts). */
+export function longParagraphs(body = '') {
+  return String(body).split(/\n\s*\n/)
+    .map((chunk) => chunk.trim())
+    .filter((chunk) => chunk
+      && !chunk.startsWith('#')
+      && !chunk.startsWith('>')
+      && !chunk.startsWith('<figure')
+      && !chunk.startsWith('<img')
+      && !/^!\[/.test(chunk)
+      && !/^[-*]\s/.test(chunk)
+      && !/^\*[^*]+\*$/.test(chunk))
+    .map((chunk) => splitSentences(chunk.replace(/\n/g, ' ')).length)
+    .filter((count) => count > MAX_SENTENCES_PER_PARAGRAPH);
+}
 
 export function countWords(value = '') {
   const text = String(value)
@@ -57,6 +111,12 @@ export function validateArticleLength(data = {}, body = '') {
     const headings = String(body).match(/^#{1,6}\s+\S/gm) || [];
     if (Date.parse(data.publishedAt) >= Date.parse(NO_HEADINGS_CUTOFF) && headings.length > 0) {
       errors.push('500 to 800 word articles must not use section headings; write flowing paragraphs with clear gaps and images in between (headings only for pieces over 800 words, reports and reviews)');
+    }
+    if (Date.parse(data.publishedAt) >= Date.parse(SHORT_PARAGRAPHS_CUTOFF)) {
+      const long = longParagraphs(body);
+      if (long.length > 0) {
+        errors.push(`article paragraphs must be short, at most ${MAX_SENTENCES_PER_PARAGRAPH} sentences each (ideally 2) with clear gaps between them; found ${long.length} paragraph(s) with up to ${Math.max(...long)} sentences, split them`);
+      }
     }
     const normalise = (value) => String(value).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     if (data.summary && normalise(body).includes(normalise(data.summary))) {
