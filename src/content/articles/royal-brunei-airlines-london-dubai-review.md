@@ -2,9 +2,9 @@
 title: "Royal Brunei Airlines review: London to Dubai on the Boeing 787"
 slug: "royal-brunei-airlines-london-dubai-review"
 standfirst: "Generous legroom, good food and excellent cabin crew made Royal Brunei Airlines a pleasant surprise between London Heathrow and Dubai."
-summary: "I recently travelled from London Heathrow to Dubai with Royal Brunei Airlines, an airline I knew little about until a few years ago. The flight uses the Dubai stop on the airline's London to Brunei service, which passengers can now book under Fifth Freedom traffic rights. Heathrow's Underground lifts were a disappointment, but onboard the experience was much better. My aisle seat had generous legroom, both neighbouring seats were empty, food and drinks were good, and the cabin crew were attentive throughout. The older entertainment screens were the main weakness, so I watched films on my own tablet. Overall, Royal Brunei left a good impression and I would happily fly with them again."
+summary: "I travelled from London Heathrow to Dubai with Royal Brunei Airlines back in 2024, an airline I knew little about until a few years ago. The flight uses the Dubai stop on the airline's London to Brunei service, which passengers can now book under Fifth Freedom traffic rights. Heathrow's Underground lifts were a disappointment, but onboard the experience was much better. My aisle seat had generous legroom, both neighbouring seats were empty, food and drinks were good, and the cabin crew were attentive throughout. The older entertainment screens were the main weakness, so I watched films on my own tablet. Overall, Royal Brunei left a good impression and I would happily fly with them again."
 keyFacts:
-  - "Route: London Heathrow to Dubai, continuing to Brunei"
+  - "Route: London Heathrow to Dubai, continuing to Brunei, travelled in 2024"
   - "Aircraft: Boeing 787, originally delivered in 2014"
   - "Seat pitch: around 33 inches in economy"
   - "Verdict: would fly again, mainly for the legroom and cabin crew"
@@ -29,7 +29,7 @@ image:
   licence: "Airways Record photo"
 ---
 
-I recently travelled from London to Dubai with Royal Brunei Airlines. It was an opportunity to try an airline that I had not known much about until a few years ago.
+I travelled from London to Dubai with Royal Brunei Airlines back in 2024. It was an opportunity to try an airline that I had not known much about until a few years ago.
 
 In this review, I will share my experience, covering everything from getting to London Heathrow Airport to the onboard service, seating, food, entertainment and overall comfort.
 
