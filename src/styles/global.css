@@ -1145,13 +1145,20 @@ img.image-fit-contain{object-fit:contain!important;background:var(--surface-soft
    most 2 to 3 sentences (renderer splits longer ones, validator enforces
    for new articles) with a clear gap between paragraphs and comfortable
    line height, so articles never read as a wall of text. */
-.article-body{font-size:1.13rem;line-height:1.8}
-.article-body p{margin:0 0 1.55em}
-.article-body p:last-child{margin-bottom:0}
-.article-standfirst{line-height:1.55;margin:0 0 1.1em}
-.long-form-body ul,.long-form-body blockquote{margin:0 0 1.55em}
-.why p{line-height:1.75;margin:0 0 1.2em}
+.article-body{font-size:1.13rem;line-height:1.85}
+.article-body p{margin:0 0 1.85em}
+/* The body is split into several .article-body blocks around the mid
+   article ad/newsletter slots, so the last paragraph of a block must keep
+   its bottom margin: zeroing it glued the paragraphs either side of the
+   seam together with no visible space (Ventus, 2027-01-01). */
+.article-body p:last-child{margin-bottom:1.85em}
+.article-body+.article-body{margin-top:0}
+.article-standfirst{line-height:1.6;margin:0 0 1.25em}
+.long-form-body ul,.long-form-body blockquote{margin:0 0 1.85em}
+.why p{line-height:1.8;margin:0 0 1.5em}
+.why p:last-child{margin-bottom:0}
 @media (max-width:560px){
-  .article-body{font-size:1.06rem;line-height:1.75}
-  .article-body p{margin:0 0 1.45em}
+  .article-body{font-size:1.06rem;line-height:1.8}
+  .article-body p,.article-body p:last-child{margin:0 0 1.7em}
+  .long-form-body ul,.long-form-body blockquote{margin:0 0 1.7em}
 }
