@@ -23,10 +23,10 @@ featured: false
 access: "free"
 sponsored: false
 image:
-  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cyprus_airways_5B-DEC_A220-300.jpg/500px-Cyprus_airways_5B-DEC_A220-300.jpg"
-  alt: "A Cyprus Airways Airbus A220-300 aircraft, one of the types Cyprus Airways will use on daily London Stansted Airport to Larnaca flights from 23 April 2027"
-  credit: "Zima Savolainen via Wikimedia Commons"
-  licence: "CC BY-SA 4.0"
+  src: "/images/articles/cyprus-airways-stansted-larnaca/crew-aircraft.svg"
+  alt: "Four Cyprus Airways cabin crew in green uniforms standing in front of a Cyprus Airways aircraft tail"
+  credit: "Supplied to Airways Record"
+  licence: "Supplied for publication"
 ---
 
 Cyprus Airways is adding London Stansted Airport to its network with daily year-round flights to Larnaca in Cyprus from 23 April 2027. The service will use Airbus A220 and Airbus A320 aircraft, the two types at the heart of the small Cypriot carrier's fleet, and it puts the Cyprus flag carrier back on a London route at a time when demand for travel between the United Kingdom and Cyprus remains strong through the year, not only in the summer.
