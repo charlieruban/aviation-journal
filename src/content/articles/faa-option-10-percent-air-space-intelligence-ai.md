@@ -23,10 +23,10 @@ featured: false
 access: "free"
 sponsored: false
 image:
-  src: "/images/library/airports/controllers-inside-air-traffic-control-tower/controllers-inside-air-traffic-control-tower-68.svg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Air_traffic_controllers_at_the_Washington_ARTCC.jpg/500px-Air_traffic_controllers_at_the_Washington_ARTCC.jpg"
   alt: "Air traffic controllers inside a control tower, the work that Air Space Intelligence artificial intelligence software is designed to support in the United States"
-  credit: "Photo: Airways Record"
-  licence: "Ventus supplied to Airways Record"
+  credit: "United States Federal Government via Wikimedia Commons"
+  licence: "Public domain"
 ---
 
 The Federal Aviation Administration has taken an unusual step for an aviation regulator, securing a warrant that gives the United States government the option to buy up to 10 per cent of Air Space Intelligence, the Boston company whose artificial intelligence software helps manage air traffic. The agency announced the agreement on 31 December 2026, the last day of the year, and stressed two points for taxpayers: the warrant cost nothing upfront, and the Federal Aviation Administration is under no obligation to use it.
