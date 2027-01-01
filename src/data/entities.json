@@ -4683,5 +4683,79 @@
   "sourceUrls": [
    "https://moroccodailynews.com/casablanca-mohammed-v-airport-hits-12-million-passenger-mark"
   ]
+ },
+ {
+  "name": "All Nippon Airways",
+  "slug": "all-nippon-airways",
+  "type": "airline",
+  "aliases": [
+   "All Nippon Airways",
+   "ANA"
+  ],
+  "founded": "1952",
+  "headquarters": "Tokyo, Japan",
+  "ceo": "Shinichi Inoue",
+  "employees": "Not disclosed",
+  "fleet": "Boeing 787, Boeing 777, Boeing 767, Boeing 737, Airbus A320 family, Airbus A380 and Bombardier Dash 8 aircraft",
+  "locations": "Tokyo Haneda Airport, Tokyo Narita Airport, Osaka Itami Airport and airports across Japan",
+  "paragraphs": [
+   "All Nippon Airways, widely known as ANA, is one of the two largest airlines in Japan and a member of the Star Alliance. The airline traces its history to 1952, when it began as a small helicopter operator in the years after the Second World War, and it grew into a major domestic carrier before expanding strongly on international routes from the 1980s onwards. Its home city is Tokyo, with operations split between Tokyo Haneda Airport, close to the city centre, and Tokyo Narita Airport, which handles many long-haul services. For passengers inside Japan, All Nippon Airways links the main islands with a dense domestic network that is essential in a country where mountainous terrain makes some journeys slow by road.",
+   "The airline is famous in aviation for its relationship with the Boeing 787 Dreamliner. All Nippon Airways was the launch customer for the Boeing 787 and took delivery of the first aircraft in 2011, putting it into service between Tokyo and Hong Kong. The type became the backbone of its long-haul and medium-haul network, flying to Europe, North America, Asia and Oceania, because its fuel efficiency suits routes that are too thin for larger aircraft. The fleet also includes Boeing 777 and Boeing 767 aircraft, Airbus A320 family aircraft for shorter routes, Boeing 737 aircraft on domestic services, Bombardier Dash 8 turboprops for regional airports, and three Airbus A380 aircraft used on the popular Tokyo to Honolulu route in Hawaii.",
+   "Service quality is central to the All Nippon Airways brand. The airline has repeatedly won international awards for cabin service, cleanliness and airport service, and its premium cabins are marketed strongly to business travellers between Japan and the United States and Europe. At the same time, the group operates lower-cost brands, including Peach Aviation, which serves price-sensitive leisure passengers in Japan and nearby Asia. This mix lets the group compete with Japan Airlines at the premium end of the market while also fighting low-cost rivals on holiday routes. Codeshare partnerships, especially with United Airlines across the Pacific, extend the network far beyond the destinations All Nippon Airways serves with its own aircraft.",
+   "Winter weather is a regular operational challenge for All Nippon Airways, particularly in Hokkaido and northern Honshu. Sapporo New Chitose Airport is one of the busiest domestic airports in Japan and also one of the snowiest major airports in the world, so snow clearing, de-icing and low visibility procedures are part of normal winter planning. Even with that experience, severe snow can force cancellations, as happened on 1 January 2027 when All Nippon Airways cancelled 29 flights by midday. Because New Year is a peak travel period in Japan, spare seats are limited and rebooking can take longer than passengers expect.",
+   "For international travellers, All Nippon Airways is often the first choice for reaching Japan from Europe and North America, with connections at Tokyo Haneda Airport onto domestic flights across the country. Passengers should check which Tokyo airport their flight uses, because Haneda and Narita are far apart and transfers between them take significant time. The airline also operates a large cargo business and has invested in sustainable aviation fuel and new aircraft to cut emissions. Its long-term challenge is balancing growth in international tourism to Japan with high costs, a competitive home market, and the need to renew its fleet while aircraft deliveries across the industry remain slower than airlines would like."
+  ],
+  "sourceUrls": [
+   "https://www.ana.co.jp/en/jp/"
+  ]
+ },
+ {
+  "name": "Japan Airlines",
+  "slug": "japan-airlines",
+  "type": "airline",
+  "aliases": [
+   "Japan Airlines",
+   "JAL"
+  ],
+  "founded": "1951",
+  "headquarters": "Tokyo, Japan",
+  "ceo": "Mitsuko Tottori",
+  "employees": "Not disclosed",
+  "fleet": "Airbus A350, Boeing 787, Boeing 777, Boeing 767 and Boeing 737 aircraft",
+  "locations": "Tokyo Haneda Airport, Tokyo Narita Airport, Osaka Kansai Airport and airports across Japan",
+  "paragraphs": [
+   "Japan Airlines, known as JAL, is the flag carrier of Japan and one of the two dominant airlines in the Japanese market, alongside All Nippon Airways. Founded in 1951, the airline became a symbol of post-war Japan and built a global network linking Tokyo with Europe, North America, Asia and Oceania. For many years it was state controlled, then privatised, and its history includes both glamorous growth and a painful bankruptcy in 2010, after which the airline was rebuilt with a smaller network, a younger fleet and a sharper focus on profitability. That recovery is one of the best known turnaround stories in world aviation.",
+   "The modern Japan Airlines fleet is built around the Airbus A350 and Boeing 787 families. The Airbus A350-900 serves busy domestic trunk routes such as Tokyo Haneda Airport to Sapporo New Chitose Airport and Tokyo to Fukuoka, replacing older Boeing 777 aircraft, while the Airbus A350-1000 is the flagship for long-haul routes to the United States and Europe. Boeing 787 aircraft fly many international services, Boeing 767 aircraft remain on regional and domestic routes, and Boeing 737 aircraft serve smaller domestic airports. The airline is a member of the oneworld alliance and works closely with American Airlines across the Pacific, giving passengers connections deep into the United States.",
+   "Japan Airlines places heavy emphasis on safety culture and service. The loss of Japan Airlines flight 123 in 1985, the deadliest single-aircraft accident in history, shaped the airline and Japanese aviation for decades, and safety education remains a visible part of company life. In the cabin, the airline is known for attentive service, Japanese meals on international routes, and premium cabins that compete directly with All Nippon Airways. The group also includes low-cost and regional operations, including ZIPAIR Tokyo for long-haul leisure routes and J-Air for regional domestic flying, allowing it to serve different kinds of passengers under different brands.",
+   "Domestically, Japan Airlines is vital for Hokkaido, Okinawa and regional cities where flights save many hours compared with trains and roads. Sapporo New Chitose Airport, Hakodate Airport and Kushiro Airport are among the Hokkaido airports the airline serves, all exposed to heavy winter snow. On 1 January 2027, Japan Airlines cancelled 22 flights by midday as snow disrupted New Year travel, and flagged nine Hokkaido airports in its advisory. Such disruption is not unusual in a Japanese winter, but the timing, during the New Year holiday return rush, made rebooking especially difficult for affected passengers.",
+   "For visitors to Japan, Japan Airlines offers strong connections through Tokyo Haneda Airport, which many travellers prefer for its closeness to central Tokyo, as well as Tokyo Narita Airport for long-haul services. Passengers should always confirm which Tokyo airport applies to each flight in an itinerary, because the two airports are on opposite sides of the city. The airline continues to invest in new Airbus A350 aircraft, cabin products and sustainable aviation fuel, while managing the same pressures facing rivals: high costs, aircraft delivery delays, and intense competition from All Nippon Airways and foreign carriers. Its crane logo remains one of the most recognised airline symbols in Asia."
+  ],
+  "sourceUrls": [
+   "https://www.jal.co.jp/en/"
+  ]
+ },
+ {
+  "name": "Podgorica Airport",
+  "slug": "podgorica-airport",
+  "type": "airport",
+  "aliases": [
+   "Podgorica Airport"
+  ],
+  "founded": "1961",
+  "headquarters": "Podgorica, Montenegro",
+  "ceo": "Not disclosed",
+  "employees": "Not disclosed",
+  "fleet": "Not applicable",
+  "locations": "Golubovci, south of Podgorica, Montenegro",
+  "paragraphs": [
+   "Podgorica Airport is the main international airport of Montenegro, serving the capital city of Podgorica from a site near Golubovci, about 11 kilometres south of the city centre. The airport opened in 1961, when Montenegro was part of Yugoslavia, and it handled mainly domestic Yugoslav traffic in its early decades. After Montenegro became independent in 2006, Podgorica Airport took on a new role as the gateway to a small country building its identity around tourism, business travel and links with the European Union. Together with Tivat Airport on the coast, it forms the two-airport system of Montenegro, with Podgorica handling most year-round traffic and Tivat handling heavy summer holiday demand.",
+   "The airport has a single runway and a compact terminal that has been expanded and modernised in stages as passenger numbers grew. Air Montenegro, the national airline, is based at Podgorica Airport and links the capital with cities across Europe. Low-cost airlines have become increasingly important, above all Wizz Air, which built a base at Podgorica and added many direct routes to European cities, and Ryanair, which also serves the airport. These airlines changed travel habits in Montenegro, giving residents direct flights that once required a connection through Belgrade, Vienna or Istanbul, and bringing in visitors who might previously have flown to Dubrovnik in Croatia or Tirana in Albania instead.",
+   "Growth has been rapid in recent years. Scheduled seat capacity at Podgorica Airport rose strongly through 2026 as Wizz Air expanded its base, and the airport recorded some of the fastest growth among capital city airports in the former Yugoslavia. That growth brings pressure as well as pride: terminal space, security queues, baggage handling and apron capacity must keep pace with extra flights, especially in summer when leisure demand peaks. Airport managers have also been open about route performance, saying they were in talks with Wizz Air over replacing underperforming routes from the Montenegrin capital, a sign that not every new destination succeeds even in a growing market.",
+   "Route changes in winter 2027 illustrate that balance. Wizz Air announced it would end Podgorica to Catania flights on 23 January 2027 and pause services to Budapest, Baden-Baden and Cologne until March 2027, while also adding a new twice-weekly Podgorica to Kosice service from 6 June 2027. For passengers, such changes mean checking bookings carefully in the quiet winter months, when frequencies are lower and alternatives are fewer. For the airport, the task is to keep a broad network through the year rather than only in summer, because year-round connectivity matters for business, students and families as well as tourists.",
+   "Reaching Podgorica Airport is straightforward by road, with taxis and buses linking the terminal to the capital, and the railway station at Aerodrom is a short walk from the terminal on the Belgrade to Bar line. Travellers heading to the Montenegrin coast can continue by road to Budva, Kotor and other resorts, although summer traffic can be slow. The airport's future depends on Montenegro's tourism growth, the health of its based airlines, and competition from nearby airports in Croatia, Albania and Bosnia and Herzegovina. If low-cost growth continues, Podgorica Airport will need further investment to remain comfortable for passengers, but its position as the capital gateway of Montenegro is secure."
+  ],
+  "sourceUrls": [
+   "https://www.montenegroairports.com/"
+  ]
  }
 ]
