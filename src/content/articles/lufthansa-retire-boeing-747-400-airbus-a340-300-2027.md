@@ -33,7 +33,7 @@ Lufthansa will retire two of its best-known four-engined aircraft types during 2
 
 The Boeing 747-400 has been a familiar sight at Frankfurt Airport for decades, carrying hundreds of passengers on busy long-haul routes. Lufthansa accelerated its withdrawal as part of a fleet review, announcing in April 2026 that two of its remaining Boeing 747-400s would be grounded from the start of the winter 2026 and 2027 schedule, with final retirement planned for the following year. Chief executive Carsten Spohr said the airline would initially withdraw two to four aircraft for the winter before deciding whether any would return for the summer 2027 schedule. Lufthansa later confirmed that the type is planned to leave after the summer 2027 timetable, and it has said a final farewell is planned, although dates for any farewell flights have not been made public.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lufthansa_Airbus_A340-300_%28D-AIFD%29_at_Frankfurt_Airport.jpg/500px-Lufthansa_Airbus_A340-300_%28D-AIFD%29_at_Frankfurt_Airport.jpg" alt="A Lufthansa Airbus A340-300 aircraft at Frankfurt Airport in Germany, one of the four-engined types Lufthansa plans to retire during 2027" loading="lazy" decoding="async" />
   <figcaption>A Lufthansa Airbus A340-300 at Frankfurt Airport in Germany. Photo: tjdarmstadt via Wikimedia Commons, CC BY 2.0.</figcaption>
 </figure>

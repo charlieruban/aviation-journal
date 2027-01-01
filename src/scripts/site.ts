@@ -130,3 +130,25 @@ document.querySelectorAll<HTMLElement>('[data-load-more-list]').forEach((list) =
     observer.observe(sentinel);
   }
 });
+
+// Full-frame alignment safety net (Ventus, 2027-01-01): templates already
+// auto-contain images with known dimensions, but an image whose natural
+// aspect is wider than its frame must never stay cover-cropped, because
+// the crop slices off an aircraft nose/tail at the photo edge. This runs
+// for every article/card image, including review/Premium markdown images
+// and future sources with unknown dimensions.
+function autoFitImage(img: HTMLImageElement) {
+  if (!img.naturalWidth || !img.naturalHeight) return;
+  const frame = img.closest('.card-image, .trend-image') ? 16 / 9 : 1.5;
+  if (img.closest('.image-portrait')) return;
+  if (img.naturalWidth / img.naturalHeight > frame + 0.05) {
+    img.classList.add('image-fit-contain');
+    img.closest('figure, a')?.classList.add('image-fit-contain');
+  }
+}
+document.querySelectorAll<HTMLImageElement>(
+  '.article-image img, .article-inline-image img, .review-body figure img, .premium-full-body figure img, .article-body p > img, .card-image img, .trend-image img'
+).forEach((img) => {
+  if (img.complete) autoFitImage(img);
+  else img.addEventListener('load', () => autoFitImage(img), { once: true });
+});

@@ -33,7 +33,7 @@ Syria is preparing to restart domestic passenger flights between the capital and
 
 The two routes are being treated differently, and that difference matters. Deir ez-Zor, in eastern Syria, is due to receive a regular direct link from the start. Qamishli, in north eastern Syria, will begin with a single trial flight. After that test, officials will assess technical and operational readiness at Qamishli Airport before setting an official opening date and announcing regular services. Passengers should therefore not assume that a Qamishli timetable will follow immediately after 5 January 2027.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airports/check-in-counter-with-passengers/philippine-airlines-check-in-counter-with-passengers-153.svg" alt="Passengers waiting at an airport check-in counter" loading="lazy" decoding="async" />
   <figcaption>Passengers at an airport check-in counter. Syria says domestic flights should make travel between provinces faster and more predictable. Photo: Airways Record.</figcaption>
 </figure>

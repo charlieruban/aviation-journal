@@ -5,6 +5,40 @@ import { parse } from 'yaml';
 import countriesData from '../src/data/countries.json' with { type: 'json' };
 import sourcesData from '../src/data/sources.json' with { type: 'json' };
 import { validateArticleLength } from '../src/lib/editorial.mjs';
+import imageDimensions from '../src/data/image-dimensions.json' with { type: 'json' };
+
+// Full-frame alignment enforcement (Ventus, 2027-01-01): a wide image
+// cover-cropped into the 3:2 article frame loses its sides, cutting off
+// aircraft noses/tails (Japan Airlines A350-1000, Emirates 777-300ER).
+// Wide images must be contain/full-frame. Templates auto-contain from
+// known dimensions; this validator fails explicit cover on a wide image
+// and requires dimensions for new images so the template can decide.
+const ARTICLE_FRAME_RATIO = 1.5;
+const FIT_MARGIN = 0.05;
+const DIMENSIONS_REQUIRED_FROM = Date.parse('2027-01-01T20:00:00Z');
+async function localDimensions(src) {
+  if (imageDimensions[src]) return imageDimensions[src];
+  try {
+    const head = (await readFile(path.join(root, 'public', src.replace(/^\//, '')), 'utf8')).slice(0, 2000);
+    const m = head.match(/viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/);
+    if (m) return [Number(m[1]), Number(m[2])];
+  } catch {}
+  return undefined;
+}
+async function checkImageFit(file, label, src, fit, width, height, publishedAt, portrait) {
+  if (portrait) return;
+  const dims = width && height ? [width, height] : imageDimensions[src] || (String(src).startsWith('/') ? await localDimensions(src) : undefined);
+  if (!dims) {
+    if (fit !== 'contain' && Date.parse(publishedAt) >= DIMENSIONS_REQUIRED_FROM) {
+      fail(file, `${label} image dimensions are unknown: add image width/height (hero) or data-width/data-height (inline), or set fit contain, so a wide aircraft is never cover-cropped nose/tail off. Rendered 3:2 crop check is mandatory before publishing.`);
+    }
+    return;
+  }
+  const ratio = dims[0] / dims[1];
+  if (ratio > ARTICLE_FRAME_RATIO + FIT_MARGIN && fit === 'cover') {
+    fail(file, `${label} image is wide (${dims[0]}x${dims[1]}, ${ratio.toFixed(2)}:1) and fit is cover: the 3:2 crop would cut off the sides (aircraft nose/tail). Use fit contain/full-frame.`);
+  }
+}
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const articlesDir = path.join(root, 'src/content/articles');
@@ -119,7 +153,18 @@ for (const file of files) {
       catch { fail(file, `local image file is missing from public/: ${data.image.src} (push the image file with the article)`); }
     }
     if (data.image.fit !== undefined && !['cover','contain'].includes(data.image.fit)) fail(file, `image fit must be cover (default) or contain (wide aircraft nose-to-tail fully framed), got ${data.image.fit}`);
+    await checkImageFit(file, 'hero', data.image.src, data.image.fit, data.image.width, data.image.height, data.publishedAt, data.image.ratio === '3:4');
     if (data.image.focus !== undefined && !/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/.test(String(data.image.focus))) fail(file, `image focus must be a CSS object-position such as "center 30%", got ${data.image.focus}`);
+  }
+  for (const fig of body.matchAll(/<figure([^>]*)>\s*<img[^>]*src="([^"]+)"([^>]*)>/g)) {
+    const attrs = `${fig[1]} ${fig[3]}`;
+    const fit = /data-fit="contain"|image-fit-contain/.test(attrs) ? 'contain' : /data-fit="cover"/.test(attrs) ? 'cover' : undefined;
+    const w = Number((attrs.match(/data-width="(\d+)"/) || [])[1]) || undefined;
+    const h = Number((attrs.match(/data-height="(\d+)"/) || [])[1]) || undefined;
+    await checkImageFit(file, 'inline', fig[2], fit, w, h, data.publishedAt, /image-portrait/.test(attrs));
+  }
+  for (const md of body.matchAll(/!\[[^\]]*\]\((https?:\/\/[^)]+)\)/g)) {
+    await checkImageFit(file, 'inline', md[1], undefined, undefined, undefined, data.publishedAt, false);
   }
   const copy = [data.title, data.standfirst, data.summary, data.whyItMatters, ...(data.keyFacts || []), body].join(' ');
   if (copy.includes('\u2014')) fail(file, 'article copy must not contain em dashes');

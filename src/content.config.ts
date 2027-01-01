@@ -48,7 +48,12 @@ const articles = defineCollection({
       focus: z.string().regex(/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/).optional(),
       // Wide aircraft spanning edge to edge: contain keeps nose and tail
       // fully framed inside the 3:2 frame instead of cropping them off.
-      fit: z.enum(['cover', 'contain']).default('cover')
+      fit: z.enum(['cover', 'contain']).optional(),
+      // Natural pixel dimensions. Required by the validator for new
+      // articles so templates can auto-contain wide aircraft instead of
+      // cropping nose/tail off (Ventus, 2027-01-01).
+      width: z.number().int().positive().optional(),
+      height: z.number().int().positive().optional()
     }).optional(),
     correctionNote: z.string().optional(),
     access: z.enum(['free', 'registered', 'premium', 'corporate']).default('free'),

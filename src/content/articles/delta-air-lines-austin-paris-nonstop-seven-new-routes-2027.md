@@ -24,6 +24,7 @@ access: "free"
 sponsored: false
 image:
   src: "/images/library/airlines/delta-air-lines/delta-air-lines-airbus-a330-900neo-in-flight-through-clouds-456.svg"
+  fit: "contain"
   alt: "A Delta Air Lines Airbus A330-900neo aircraft in flight, the aircraft type planned for Austin to Paris Charles de Gaulle Airport flights from 27 March 2027"
   credit: "Photo: Airways Record"
   licence: "Ventus supplied to Airways Record"

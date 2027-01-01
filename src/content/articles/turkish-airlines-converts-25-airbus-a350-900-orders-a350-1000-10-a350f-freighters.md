@@ -24,6 +24,7 @@ access: "free"
 sponsored: false
 image:
   src: "/images/library/airlines/turkish-airlines/turkish-airlines-airbus-a350-900-turkish-airlines-airbus-a350-900-land-658.svg"
+  fit: "contain"
   alt: "A Turkish Airlines Airbus A350-900 aircraft landing, as Turkish Airlines converts 25 Airbus A350-900 orders to Airbus A350-1000 aircraft"
   credit: "Photo: Airways Record"
   licence: "Ventus supplied to Airways Record"
@@ -33,7 +34,7 @@ Turkish Airlines has reshaped a large part of its future Airbus fleet in one dec
 
 The passenger change is clear. Turkish Airlines converted 25 Airbus A350-900 orders to the Airbus A350-1000 model. The Airbus A350-1000 is the larger member of the Airbus A350 family, with more seats and more cargo space in the hold than the Airbus A350-900. For an airline that sells connections through Istanbul Airport between Europe, Asia, Africa, the Middle East and the Americas, larger aircraft can add capacity on busy routes without needing extra take-off and landing slots. The trade-off is that a larger aircraft must be filled on quieter days as well, so route planning and pricing become even more important.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airlines/turkish-airlines/turkish-airlines-airbus-a350-900-turkish-airlines-airbus-a350-900-taxi-659.svg" alt="A Turkish Airlines Airbus A350-900 aircraft taxiing on an airfield" loading="lazy" decoding="async" />
   <figcaption>A Turkish Airlines Airbus A350-900 aircraft. Turkish Airlines is converting 25 Airbus A350-900 orders to the larger Airbus A350-1000. Photo: Airways Record.</figcaption>
 </figure>

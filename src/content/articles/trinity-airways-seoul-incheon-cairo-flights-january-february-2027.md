@@ -33,7 +33,7 @@ Trinity Airways will add Egypt to its long-haul map this winter, with nonstop fl
 
 The timing suits organised tours, which are a major part of South Korean travel to Egypt. A Monday afternoon departure from Seoul Incheon lands in Cairo late in the evening, allowing a full first day of sightseeing on Tuesday, and the early-hours return departure from Cairo gives passengers a final evening in the Egyptian capital before flying home. Because the aircraft turns around in Cairo in about two hours, Trinity Airways can operate the route with a single Airbus A330-200 rotation each week without basing an aircraft or crew in Egypt for long periods.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Cairo_International_Airport.JPG/500px-Cairo_International_Airport.JPG" alt="Cairo International Airport in Egypt, which Trinity Airways will serve nonstop from Seoul Incheon from 4 January 2027" loading="lazy" decoding="async" />
   <figcaption>Cairo International Airport in Egypt. Trinity Airways starts Seoul Incheon to Cairo flights on 4 January 2027. Photo: Ad Meskens, CC BY-SA 3.0, via Wikimedia Commons.</figcaption>
 </figure>

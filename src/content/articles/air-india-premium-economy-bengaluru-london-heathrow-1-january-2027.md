@@ -33,7 +33,7 @@ Air India passengers flying between Bengaluru in India and London Heathrow Airpo
 
 The refitted Boeing 787-8 carries 250 passengers in three cabins. Business Class has 20 suites in a one-two-one layout with flat beds, Premium Economy has 25 seats in a two-three-two layout, and Economy has 205 seats in a three-three-three layout. For Bengaluru travellers, the important change is the middle cabin. Premium Economy sits between Business Class and Economy on price and space, giving passengers more legroom and a wider seat than Economy without paying for a full Business Class suite.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/crew/air-india/air-india-cabin-crew-posing-in-cabin-10.svg" alt="Air India cabin crew posing inside an aircraft cabin" loading="lazy" decoding="async" />
   <figcaption>Air India cabin crew inside an aircraft cabin. Premium Economy is new on the Bengaluru to London Heathrow route from 1 January 2027. Photo: Airways Record.</figcaption>
 </figure>

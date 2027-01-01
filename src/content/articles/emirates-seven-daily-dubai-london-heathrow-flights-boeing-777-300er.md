@@ -33,7 +33,7 @@ Emirates passengers travelling between Dubai International Airport in the United
 
 The return service leaves London Heathrow Airport at 8pm local time and arrives at Dubai International Airport at 7.05am local time the next day. That evening departure is useful for passengers who want a full day in London before travelling, and the morning arrival in Dubai International Airport can connect with onward Emirates flights across Asia, Africa, Australia and the Middle East. Emirates flights at London Heathrow Airport use Terminal 3, so passengers should allow time for check in, security and the walk to the departure gate.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airlines/emirates/emirates-boeing-777-300er-aircraft-exterior-46.svg" alt="An Emirates Boeing 777-300ER aircraft, the aircraft type used on the restored seventh daily Dubai to London Heathrow Airport service" loading="lazy" decoding="async" />
   <figcaption>An Emirates Boeing 777-300ER aircraft. The restored seventh daily Dubai International Airport to London Heathrow Airport service uses this aircraft type. Photo: Striteczky László via Planespotters.net.</figcaption>
 </figure>

@@ -33,7 +33,7 @@ British Airways is bringing back one of its longest nonstop routes. From 28 Marc
 
 The timetable shows how the route will work. The outbound British Airways flight is scheduled to leave London Heathrow Airport at 19:25 in the evening and arrive in Buenos Aires at 05:25 the following morning. The return British Airways service is scheduled to leave Buenos Aires at 15:10 and arrive at London Heathrow Airport at 08:30 the next day, a journey of 13 hours and 20 minutes. An evening departure from London and an early morning arrival in Argentina suits business travellers and holidaymakers who want a full first day after landing.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/crew/british-airways/british-airways-crew-greeting-passenger-on-board-119.svg" alt="British Airways crew greeting a passenger on board a British Airways aircraft" loading="lazy" decoding="async" />
   <figcaption>British Airways crew welcome a passenger on board. Photo: Airways Record.</figcaption>
 </figure>

@@ -35,7 +35,7 @@ The Alicante decision ends a short-lived return. Austrian Airlines resumed Vienn
 
 Palermo is a different kind of loss. The Sicilian capital was one of 12 Italian destinations in the Austrian Airlines summer 2026 network, and three weekly flights gave Vienna a direct link with western Sicily for both holiday traffic and visiting friends and relatives. Removing the route means passengers travelling between Vienna and Palermo in summer 2027 will need to connect through another hub, such as Munich, Frankfurt, Zurich or Rome, unless another airline adds direct flights. Indirect journeys add hours to a trip that a direct flight covers in about two hours, which matters for short breaks.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Aeroporto_di_Palermo-Punta_Raisi_ingresso.jpg/500px-Aeroporto_di_Palermo-Punta_Raisi_ingresso.jpg" alt="The entrance to Palermo Falcone Borsellino Airport in Sicily, Italy" loading="lazy" decoding="async" />
   <figcaption>Palermo Falcone Borsellino Airport in Sicily. Austrian Airlines has removed planned Vienna to Palermo flights from its summer 2027 schedule. Photo: Carlo Dani, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

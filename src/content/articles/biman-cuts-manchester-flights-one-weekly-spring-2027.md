@@ -40,7 +40,7 @@ From 7 April to 20 June 2027, Biman will continue to operate between Dhaka and M
 
 Until this schedule update was filed in the last few days, Manchester flights in the second quarter of 2027 were not available for reservations. Opening bookings at a lower frequency is therefore better news than a continued blank in the timetable, but it still halves the choice on a route that many passengers use to visit family in the Sylhet region, which has deep ties to Bangladeshi communities across northern England.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Aeroplane_waiting_at_gate._Manchester_Airport_Terminal_2_-_geograph.org.uk_-_7725194.jpg/500px-Aeroplane_waiting_at_gate._Manchester_Airport_Terminal_2_-_geograph.org.uk_-_7725194.jpg" alt="An aircraft waiting at a gate at Manchester Airport Terminal 2" loading="lazy" decoding="async" />
   <figcaption>Manchester Airport is Biman's gateway to northern England. Photo: Anthony Parkes, CC BY-SA 2.0, via Wikimedia Commons.</figcaption>
 </figure>

@@ -35,7 +35,7 @@ The programme began in public on 8 October 2026, when the first aircraft, regist
 
 Commercial flying started quickly as well. LATAM put the E195-E2 into service on 30 November 2026 between São Paulo Guarulhos International Airport and Vitória, the capital of Espírito Santo state. Each aircraft seats 136 passengers, including up to 20 in Premium Economy, which gives LATAM a cabin product that matches the front of its Airbus fleet while using a much smaller aircraft. That matters on routes where business demand exists but total passenger numbers are modest, because the airline no longer has to choose between an oversized aircraft and no service at all.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/PT-MXN_LATAM_Airlines_Brasil_Airbus_A321-200%2C_Guarulhos_International_Airport.jpg/500px-PT-MXN_LATAM_Airlines_Brasil_Airbus_A321-200%2C_Guarulhos_International_Airport.jpg" alt="A LATAM Airlines Brasil Airbus A321 aircraft at São Paulo Guarulhos International Airport in Brazil" loading="lazy" decoding="async" />
   <figcaption>LATAM Airlines Brasil at São Paulo Guarulhos International Airport, the main base for its new Embraer E195-E2 routes. Photo: Wilfredo Rodríguez, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

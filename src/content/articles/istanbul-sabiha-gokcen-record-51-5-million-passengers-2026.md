@@ -33,7 +33,7 @@ Istanbul Sabiha Gökçen International Airport is expected to finish 2026 with m
 
 The expected total compares with 48,415,068 passengers and 275,320 flights in 2025, so growth of more than three million passengers has been added in a single year. HEAŞ general manager Faruk Kacır described 2026 as the airport's best year, while noting that the full-year figures remain a forecast until the final counts are published. Even allowing for that caution, the direction is clear: demand at the airport continues to rise faster than at many larger European hubs.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hamburg_Airport_Pegasus_Airlines_Airbus_A321-251NX_TC-RDM_%28DSC04720%29.jpg/500px-Hamburg_Airport_Pegasus_Airlines_Airbus_A321-251NX_TC-RDM_%28DSC04720%29.jpg" alt="A Pegasus Airlines Airbus A321neo on approach after departing Istanbul Sabiha Gökçen" loading="lazy" decoding="async" />
   <figcaption>Pegasus Airlines is the largest carrier at Istanbul Sabiha Gökçen International Airport. Photo: MarcelX42, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

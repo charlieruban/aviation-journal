@@ -33,7 +33,7 @@ XEJet has suspended all of its scheduled flights after the crash of one of its E
 
 Four of the crew died in the crash. They were named by the aviation minister, Festus Keyamo, as the captain, Ukrainian national Sergiy Sharayevskyy, flight engineer Okousun Erie-Queensley Okweriata, and cabin crew members Amina Abu and Goodness Victoria Uzowuihe. The first officer, Benita Ndoms, was rescued from the wreckage and taken to the Federal Medical Centre in Owerri, where she was treated in intensive care. She died at about 2am on 30 December, the minister said, taking the death toll to five and leaving no survivors.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/American_Eagle_%28Envoy%29_Embraer_ERJ-145_N696AE_departing_Boston_April_2025.jpg/500px-American_Eagle_%28Envoy%29_Embraer_ERJ-145_N696AE_departing_Boston_April_2025.jpg" alt="An Embraer ERJ-145 aircraft climbing away after take-off" loading="lazy" decoding="async" />
   <figcaption>The Embraer ERJ-145 is a 50-seat regional aircraft used on short domestic routes. Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons.</figcaption>
 </figure>

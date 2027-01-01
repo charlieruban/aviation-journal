@@ -35,7 +35,7 @@ The figures behind the celebration show steady growth rather than a single busy 
 
 Marrakech is Morocco's second busiest airport, behind Casablanca Mohammed V International Airport, which crossed 12 million passengers in a single year during the same period. Together the two airports account for the largest share of Moroccan air traffic, which reached 36.09 million passengers across the national network in the first 11 months of 2026, up 8.71 per cent year on year. Europe remains by far the largest market, with more than 26.67 million passengers travelling between Morocco and European airports in that period, and routes from France, the United Kingdom, Ireland, Spain and Germany shape the Marrakech timetable.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ryanair-737_at_Dublin.jpg/500px-Ryanair-737_at_Dublin.jpg" alt="A Ryanair Boeing 737 aircraft at Dublin Airport in Ireland" loading="lazy" decoding="async" />
   <figcaption>A Ryanair aircraft at Dublin Airport. The 11 millionth passenger at Marrakech Menara International Airport in 2026 arrived on a Ryanair flight from Dublin. Photo: Tonkie, CC BY-SA 3.0, via Wikimedia Commons.</figcaption>
 </figure>

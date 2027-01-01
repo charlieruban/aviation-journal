@@ -568,13 +568,21 @@ article: set frontmatter `image.ratio: "3:4"` for the hero, or use
 frame with frontmatter `image.focus: "center 30%"` (hero) or
 `data-focus="center 30%"` on the inline figure; the default focus is centre.
 Never stretch an image to fit the ratio. Alignment rule (Ventus, 2027-01-01,
-after a Japan Airlines A350-1000 nose was cut off): check the rendered 3:2
-crop before publishing, not just the original photo. A wide aircraft spanning
-the photo edge to edge cannot keep nose and tail in a cover crop, so set
-frontmatter `image.fit: "contain"` (hero, also cards) or
-`<figure data-fit="contain">` (inline) to show the whole aircraft centred
-inside the same 3:2 frame. Use focus/crop only when nose, tail and wingtips
-remain fully framed; when in doubt for a full side-on aircraft, contain.
+after Japan Airlines A350-1000 and Emirates 777-300ER noses were cut off):
+this is enforced, not left to memory. Any image wider than its frame
+(article 3:2, cards 16:9) is contain/full-frame by default in the
+templates (`imageFit` in `src/lib/images.mjs`, dimensions in
+`src/data/image-dimensions.json`), even if `fit: "cover"` was written, and
+a browser auto-fit safety net catches images with unknown dimensions.
+The validator fails an explicit cover on a wide image and, for articles
+published from 2027-01-01 20:00 GMT, requires natural dimensions
+(frontmatter `image.width`/`image.height`, inline
+`data-width`/`data-height`) or `fit: "contain"` when dimensions are not
+already known. Authors must still check the rendered 3:2 crop before
+publishing, not just the original photo: nose, tail and wingtips fully
+framed, every hero and inline image, no exceptions. Use focus/crop only
+when the subject remains fully framed; when in doubt for a full side-on
+aircraft, contain.
 
 Hero, inline, card and homepage images use responsive `srcset` derived at
 render time in `src/lib/images.mjs`. Stored Wikimedia URLs stay at the

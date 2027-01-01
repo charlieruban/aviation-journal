@@ -35,7 +35,7 @@ Greece takes the largest share of the cuts, with four destinations losing their 
 
 The removals do not mean SWISS is retreating from Geneva altogether. The airline has announced three new destinations from the airport for summer 2027, with Brest in Brittany, France, and Venice in Italy starting on 29 March 2027, and Figari in southern Corsica following on 1 May 2027. Brest will operate twice a week until 28 October 2027 and makes SWISS the first Lufthansa Group airline to serve the Breton port city. Venice will run up to three times a week, and Figari opens up southern Corsica for Geneva travellers.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Hamburg_Airport_Swiss_Airbus_A320-271N_HB-JDC_%28DSC01042%29.jpg/500px-Hamburg_Airport_Swiss_Airbus_A320-271N_HB-JDC_%28DSC01042%29.jpg" alt="A SWISS Airbus A320neo aircraft at Hamburg Airport in Germany" loading="lazy" decoding="async" />
   <figcaption>SWISS will base two Airbus A320 aircraft at Geneva Airport for summer 2027. Photo: MarcelX42, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

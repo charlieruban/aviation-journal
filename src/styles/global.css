@@ -1137,3 +1137,6 @@ main>.comments+.split-signup{margin-top:28px}
 .card-image.image-fit-contain img,
 .trend-image.image-fit-contain img{object-fit:contain!important;background:var(--surface-soft)}
 .card-image.image-fit-contain,.trend-image.image-fit-contain{background:var(--surface-soft)}
+/* Auto-fit safety net adds this class to the img itself when its natural
+   aspect is wider than the frame (unknown dimensions at build time). */
+img.image-fit-contain{object-fit:contain!important;background:var(--surface-soft)}

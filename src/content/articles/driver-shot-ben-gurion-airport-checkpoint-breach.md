@@ -40,7 +40,7 @@ The Israel Airports Authority said the driver, an Israeli citizen, breached the 
 
 Israeli media reports said the incident took place at the Meir Gate on the airport's internal road and that guards first fired warning shots before shooting the driver in the legs. Israel Police said a report had been received of a suspect who arrived by vehicle on the internal road and apparently attempted to breach one of the checkpoints, and that security personnel at the scene fired at the suspect. Police said the circumstances of the incident were under investigation.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/El_Al_B787-9_%284X-EDH%29_%40_SFO%2C_Nov_2019.jpg/500px-El_Al_B787-9_%284X-EDH%29_%40_SFO%2C_Nov_2019.jpg" alt="An El Al Boeing 787-9 aircraft at San Francisco International Airport" loading="lazy" decoding="async" />
   <figcaption>El Al is the largest airline at Ben Gurion Airport. Photo: JacobAviation, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

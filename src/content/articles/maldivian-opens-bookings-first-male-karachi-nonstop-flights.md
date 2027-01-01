@@ -38,7 +38,7 @@ Maldivian has put tickets on sale for a route that does not yet exist on any dep
 
 The airline will operate two flights a week with an Airbus A320, its single-aisle aircraft used on international routes. The published timings make it an overnight operation in both directions. Maldivian flight Q2796 is scheduled to leave Malé at 21:30 and arrive at Jinnah International Airport in Karachi at 01:25 the following morning, a flying time of just under four hours. The return, Maldivian flight Q2797, leaves Karachi at 02:25 and lands back at Velana International Airport in Malé at 06:25. Passengers booking the return leg will need to take care with dates, because a departure in the small hours belongs to the calendar day after the evening they travel to the airport.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/PK_Karachi_Airport_asv2020-01.jpg/500px-PK_Karachi_Airport_asv2020-01.jpg" alt="The terminal at Jinnah International Airport in Karachi, Pakistan" loading="lazy" decoding="async" />
   <figcaption>The terminal at Jinnah International Airport in Karachi, the Pakistani end of the new route. Photo: A.Savin, Free Art License, via Wikimedia Commons.</figcaption>
 </figure>

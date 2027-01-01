@@ -37,7 +37,7 @@ There was a practical reason for the unusual arrival. Taipei International Airpo
 
 That distinction matters because Taipei Songshan Airport is a constrained airport. It sits inside the city, has a strict night curfew, and has limited operating slots and aircraft stands. Starlux Airlines said at its 2024 annual shareholders meeting that a possible Taipei Songshan Airport to Tokyo Haneda Airport service would still need separate traffic rights negotiations. Nothing in the 1 January 2027 delivery changes that position, and passengers should not expect Starlux Airlines tickets from Taipei Songshan Airport because of this test.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airlines/starlux-airlines/starlux-airlines-airbus-a350-1000-taking-off-226.svg" alt="A Starlux Airlines Airbus A350-1000 aircraft taking off" loading="lazy" decoding="async" />
   <figcaption>A Starlux Airlines Airbus A350-1000 aircraft. The airline flies an all Airbus fleet, with Airbus A330-900neo aircraft on busy regional routes and Airbus A350 aircraft on longer services. Photo: Airways Record.</figcaption>
 </figure>

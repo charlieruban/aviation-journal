@@ -35,7 +35,7 @@ According to the complaint, Linda Levine regularly arranged travel for the coupl
 
 The Miami case follows a first proposed class action filed in Atlanta on 1 December 2026 by eight Delta Air Lines customers. That 172-page complaint also names Fetcherr and Sabre and alleges that personal information collected through the airline's website and mobile application was shared with outside companies to generate individualised fares. The second lawsuit goes further by adding a federal antitrust claim. It alleges that, since at least November 2024, Delta Air Lines, American Airlines, United Airlines and JetBlue exchanged nonpublic shopping and fare information through the Airline Tariff Publishing Company, known as ATPCO, and its subsidiary 3Victors, and that Delta Air Lines fed that competitive intelligence into its Fetcherr pricing system.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Delta_Airbus_A350-900_N501DN.jpg/500px-Delta_Airbus_A350-900_N501DN.jpg" alt="A Delta Air Lines Airbus A350-900 aircraft in flight" loading="lazy" decoding="async" />
   <figcaption>A Delta Air Lines Airbus A350-900. The airline denies using personal data to set individualised fares. Photo: N509FZ, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

@@ -41,7 +41,7 @@ The centrepiece of the law is a deadline for better traffic awareness in the coc
 
 That distinction matters because broadcasting alone does not help a crew that cannot see the broadcast. In busy airspace, especially where helicopters, military flights and airliners operate close together, a cockpit display of nearby traffic gives pilots an extra chance to spot a conflict early, alongside instructions from controllers and the collision avoidance systems already fitted to larger aircraft. The long deadline to the end of 2031 reflects the scale of fitting equipment across a national fleet, from airliners to smaller aircraft that fly in the busiest airspace, and the rulemaking the Federal Aviation Administration must complete first.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Southwest_737s_parked_at_Terminal_A_at_DCA_%2839815401742%29.jpg/500px-Southwest_737s_parked_at_Terminal_A_at_DCA_%2839815401742%29.jpg" alt="Aircraft parked at Ronald Reagan Washington National Airport" loading="lazy" decoding="async" />
   <figcaption>Ronald Reagan Washington National Airport sits beside the Potomac River, in some of the most tightly managed airspace in the United States. Photo: airbus777 from Washington, DC, USA via Wikimedia Commons, CC BY 2.0.</figcaption>
 </figure>

@@ -35,7 +35,7 @@ The next step is larger than the usual annual increase. Air Serbia normally aims
 
 Network growth is the visible part of the plan. For the summer 2027 season Air Serbia has announced six new destinations: Yerevan in Armenia, Helsinki in Finland, Miami in the United States, Cluj in Romania, Chisinau in Moldova and Menorca in Spain. Miami is the most significant addition because it becomes the third Air Serbia destination in the United States, giving passengers another long-haul option from Belgrade without a change of aircraft in western Europe. The other five destinations widen the European and regional map that feeds transfer traffic through Belgrade.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Belgrade_Nikola_Tesla_Airport_2023.jpg/500px-Belgrade_Nikola_Tesla_Airport_2023.jpg" alt="Belgrade Nikola Tesla Airport in Serbia, the home hub of Air Serbia" loading="lazy" decoding="async" />
   <figcaption>Belgrade Nikola Tesla Airport in Serbia. Air Serbia plans about 15 per cent growth in 2027. Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

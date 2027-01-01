@@ -24,6 +24,7 @@ access: "free"
 sponsored: false
 image:
   src: "/images/articles/etihad-cognac-glass/cognac-glass.svg"
+  fit: "contain"
   alt: "An Etihad Airways stemless cognac glass tilted on a table beside aircraft windows, with a champagne flute and water glass nearby"
   credit: "Etihad Airways"
   licence: "Supplied image"

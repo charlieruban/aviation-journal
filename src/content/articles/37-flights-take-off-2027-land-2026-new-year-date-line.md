@@ -33,7 +33,7 @@ Passengers on at least 37 flights had the rare chance to celebrate New Year twic
 
 Hong Kong gave the clearest example. Three Cathay Pacific flights left Hong Kong International Airport in the first hour of 2027, heading for Los Angeles and San Francisco in the United States and Vancouver in Canada. The Los Angeles flight departed at 12.26am on 1 January 2027 and was scheduled to arrive at 9.05pm on 31 December 2026. The San Francisco flight left at 12.56am and was due at 9.15pm local time on 31 December, while the Vancouver flight left at 12.58am and was due at 9.35pm on 31 December. Passengers could watch fireworks over Victoria Harbour, board an aircraft, and still reach North America before midnight.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airlines/all-nippon-airways/all-nippon-airways-boeing-787-9-taking-off-370.svg" alt="An All Nippon Airways Boeing 787-9 aircraft taking off" loading="lazy" decoding="async" />
   <figcaption>An All Nippon Airways aircraft. Its Tokyo to Los Angeles service was among the flights leaving in 2027 and landing in 2026. Photo: Airways Record.</figcaption>
 </figure>

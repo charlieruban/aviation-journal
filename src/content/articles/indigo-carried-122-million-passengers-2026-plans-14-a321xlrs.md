@@ -40,7 +40,7 @@ The international network now covers more than 150 routes to over 40 destination
 
 The most symbolic change was the arrival of India's first Airbus A321XLR. The long-range single-aisle aircraft opened direct flights between Delhi and Mumbai and Athens, making IndiGo the first Indian airline to link India and Greece without a stop. Its second and third A321XLRs have been put on flights between India and Istanbul, and the fourth on the Mumbai to Amsterdam route. IndiGo expects to have 14 of the type by the end of 2027, followed by its first Airbus A350 in 2028, giving it a step-by-step path from regional flying to longer routes without relying on leased widebody aircraft.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Athens_-_view_of_Acropolis_05.jpg/500px-Athens_-_view_of_Acropolis_05.jpg" alt="The Acropolis above Athens" loading="lazy" decoding="async" />
   <figcaption>Athens became IndiGo's first direct link between India and Greece, flown with the Airbus A321XLR. Photo: Paweł Szubert via Wikimedia Commons, CC BY-SA 3.0.</figcaption>
 </figure>

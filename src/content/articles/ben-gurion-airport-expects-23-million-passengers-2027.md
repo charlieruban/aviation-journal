@@ -40,7 +40,7 @@ The decline was driven by war. Attacks on Iran led by the United States and Isra
 
 Israeli airlines carried much of the traffic that remained. El Al, Israir and Arkia together accounted for 58 per cent of all passengers at Ben Gurion in 2026, with flag carrier El Al alone responsible for 37 per cent. That concentration underlines how exposed the airport is to the decisions of foreign carriers: when they suspend services, the home airlines become the main link to the outside world, and when they return, competition on price and schedule returns with them. The forecast for 2027 assumes that return continues rather than reversing.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/El_Al_B787-9_%284X-EDH%29_%40_SFO%2C_Nov_2019.jpg/500px-El_Al_B787-9_%284X-EDH%29_%40_SFO%2C_Nov_2019.jpg" alt="An El Al Boeing 787-9 aircraft at San Francisco International Airport" loading="lazy" decoding="async" />
   <figcaption>El Al carried 37 per cent of Ben Gurion passengers in 2026. Photo: JacobAviation, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

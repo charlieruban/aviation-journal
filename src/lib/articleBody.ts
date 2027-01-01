@@ -10,6 +10,8 @@ export interface ArticleBlock {
   portrait?: boolean;
   focus?: string;
   fit?: 'cover' | 'contain';
+  width?: number;
+  height?: number;
 }
 
 function escapeHtml(text: string): string {
@@ -57,7 +59,9 @@ function parseImageBlock(text: string): ArticleBlock | null {
   // stays framed inside 3:2 instead of the crop cutting nose/tail off.
   const fitRaw = attr(figureTag, 'data-fit') || attr(img, 'data-fit');
   const fit = fitRaw === 'contain' || /\bimage-fit-contain\b/.test(classes) ? 'contain' : undefined;
-  return { type: 'image', src, alt: escapeHtml(attr(img, 'alt')), caption: caption ? escapeHtml(caption) : undefined, portrait, focus, fit };
+  const width = Number(attr(figureTag, 'data-width') || attr(img, 'data-width')) || undefined;
+  const height = Number(attr(figureTag, 'data-height') || attr(img, 'data-height')) || undefined;
+  return { type: 'image', src, alt: escapeHtml(attr(img, 'alt')), caption: caption ? escapeHtml(caption) : undefined, portrait, focus, fit, width, height };
 }
 
 function inline(text: string, used: Set<string>): string {

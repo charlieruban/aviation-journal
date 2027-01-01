@@ -33,7 +33,7 @@ Rio de Janeiro Galeao International Airport has reached 19 million passengers in
 
 International flying is doing much of the heavy lifting. Between January and November 2026, Galeao handled approximately 5.9 million international passenger movements, already above the 5.7 million recorded during the whole of 2025, with December still to count. That means the airport beat its previous full-year international total with a month to spare. Rio de Janeiro is one of the best-known visitor cities in the world, and the figures suggest airlines are finding it easier to fill seats to and from the city than they did in the weaker years after the pandemic.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Vista_externa_do_Aeroporto_Internacional_do_Rio_de_Janeiro_-_Gale%C3%A3o.jpg/500px-Vista_externa_do_Aeroporto_Internacional_do_Rio_de_Janeiro_-_Gale%C3%A3o.jpg" alt="The terminal building at Rio de Janeiro Galeao International Airport in Brazil, where summer 2026 to 2027 services plan more than 6.6 million seats" loading="lazy" decoding="async" />
   <figcaption>Rio de Janeiro Galeao International Airport in Brazil. Photo: Igortelles via Wikimedia Commons, CC BY-SA 4.0.</figcaption>
 </figure>

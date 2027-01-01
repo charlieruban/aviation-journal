@@ -35,7 +35,7 @@ During 2026 the airlines opened routes between Seattle and London, Rome and Reyk
 
 Four more Seattle routes follow in 2027. Athens in Greece starts on 12 May 2027, Osaka in Japan on 14 May, Paris in France on 25 May and Papeete in Tahiti on 11 June, taking the Seattle long-haul programme to a scale that rivals established gateways. Athens and Paris are seasonal European services, while Osaka and Papeete run year-round, which helps balance the network across the calendar. The airlines have also filed an application for an Atlantic Joint Business, a step towards closer cooperation with partners across the Atlantic.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/N378HA_Hawaiian_Airlines_2015_Airbus_A330-243_-_cn_1615_%22Kaukamalama%22_%2836159048652%29.jpg/500px-N378HA_Hawaiian_Airlines_2015_Airbus_A330-243_-_cn_1615_%22Kaukamalama%22_%2836159048652%29.jpg" alt="A Hawaiian Airlines Airbus A330-200 aircraft at Las Vegas airport in the United States" loading="lazy" decoding="async" />
   <figcaption>Hawaiian Airlines widebody aircraft now support the combined group's Seattle long-haul growth. Photo: Tomás Del Coro, CC BY-SA 2.0, via Wikimedia Commons.</figcaption>
 </figure>

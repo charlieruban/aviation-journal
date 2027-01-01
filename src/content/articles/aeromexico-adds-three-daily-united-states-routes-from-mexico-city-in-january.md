@@ -33,7 +33,7 @@ Aeromexico will begin 2027 with a concentrated push into the United States, laun
 
 The three destinations serve different kinds of traffic. Orange County gives Aeromexico a presence in southern California beyond Los Angeles, reaching a wealthy catchment that values a closer airport. Fort Lauderdale adds a Florida gateway alongside Miami, with strong leisure and visiting friends and relatives traffic between Mexico and the south-east of the United States. Portland is the longest of the three routes and opens the Pacific north-west, a market where Mexican carriers have historically had little presence. In each case, Aeromexico expects to be the only airline flying nonstop to Mexico City when the routes begin.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Aeromexico_Boeing_737-8_MAX_N110JS_IAD_VA3.jpg/500px-Aeromexico_Boeing_737-8_MAX_N110JS_IAD_VA3.jpg" alt="An Aeromexico Boeing 737 MAX aircraft at an airport in the United States" loading="lazy" decoding="async" />
   <figcaption>Aeromexico will use its Boeing 737 MAX 8 fleet on all three new United States routes. Photo: Acroterion, CC BY-SA 4.0, via Wikimedia Commons.</figcaption>
 </figure>

@@ -35,7 +35,7 @@ The inbound pattern comes first. United Airlines services leaves Tokyo Narita at
 
 The return pattern is the more unusual part. United Airlines services leaves Las Vegas at 10:25 on 9, 10 and 11 January 2027 and arrives at Tokyo Narita at 15:30 the following day, after a scheduled journey of 12 hours and five minutes across about 5,500 miles, or 8,850 kilometres. Those flights use the new premium-heavy Boeing 787-9 Dreamliner layout with only 222 seats. The cabin includes eight studio suites, 56 other business class seats, 35 premium economy seats, 39 Economy Plus seats and 84 standard economy seats, so about 45 per cent of the aircraft is given to business class and premium economy.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Las_Vegas%2C_Nevada_-_Harry_Reid_International_Airport%2C_inside_hall.jpg/500px-Las_Vegas%2C_Nevada_-_Harry_Reid_International_Airport%2C_inside_hall.jpg" alt="Inside Harry Reid International Airport in Las Vegas, Nevada, in the United States" loading="lazy" decoding="async" />
   <figcaption>Inside Harry Reid International Airport in Las Vegas. United Airlines flies from Las Vegas to Tokyo Narita on 9, 10 and 11 January 2027. Photo: Alexis Jazz, CC BY 4.0, via Wikimedia Commons.</figcaption>
 </figure>

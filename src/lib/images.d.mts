@@ -12,3 +12,7 @@ export function responsiveImage(
   preferredWidth?: number
 ): { src: string | undefined; srcSet: string | undefined };
 export function socialImageFallback(slug: string): string;
+export const ARTICLE_FRAME_RATIO: number;
+export const CARD_FRAME_RATIO: number;
+export function knownImageDimensions(src: string | undefined, width?: number, height?: number): [number, number] | undefined;
+export function imageFit(src: string | undefined, explicitFit?: 'cover' | 'contain', frameRatio?: number, width?: number, height?: number): 'cover' | 'contain';

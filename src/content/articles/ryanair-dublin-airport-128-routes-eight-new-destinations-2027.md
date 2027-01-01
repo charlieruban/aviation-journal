@@ -24,6 +24,7 @@ access: "free"
 sponsored: false
 image:
   src: "/images/library/airlines/ryanair/ryanair-boeing-737-max-8-aircraft-exterior-196.svg"
+  fit: "contain"
   alt: "A Ryanair Boeing 737 MAX aircraft, as Ryanair plans 128 routes from Dublin Airport in Ireland in 2027"
   credit: "Photo: Airways Record"
   licence: "Ventus supplied to Airways Record"

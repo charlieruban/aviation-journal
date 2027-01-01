@@ -41,7 +41,7 @@ What was taken varies from booking to booking, which is why the email each custo
 
 TUI says it has blocked the access and that the supplier has confirmed the intruder no longer has entry to the system. Independent cyber security specialists have been brought in, and data protection authorities have been notified. What the airline has not done is put a number on the problem. It has not said how many passengers are affected, which routes or travel dates are involved, or which supplier was used to reach the reservation system. It has also not explained when the intrusion was discovered, a gap that matters because customers were told at the end of December about access that ended on 11 December.
 
-<figure>
+<figure data-fit="contain">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Aeroplane_waiting_at_gate._Manchester_Airport_Terminal_2_-_geograph.org.uk_-_7725194.jpg/500px-Aeroplane_waiting_at_gate._Manchester_Airport_Terminal_2_-_geograph.org.uk_-_7725194.jpg" alt="An aircraft waiting at a gate at Manchester Airport Terminal 2" loading="lazy" decoding="async" />
   <figcaption>TUI Airways flies holidaymakers from airports across the United Kingdom, including Manchester. Photo: Anthony Parkes via Wikimedia Commons, CC BY-SA 2.0.</figcaption>
 </figure>
