@@ -583,7 +583,13 @@ widths 500, 960 and 1280 (640, 800 and 1024 return HTTP 400). Article
 heroes and inline images offer all three with a 960px fallback, ordinary
 cards offer 500/960 so listings stay efficient, and the homepage lead and
 featured cards offer all three. Local supplied photos and press images pass
-through unchanged. Do not use Planespotters or JetPhotos photographs:
-photographer credit is not permission. Use licence-free images, press
-photos supplied for media use, or photographer photos after written
-permission, always with credit and licence shown.
+through unchanged. Do not use Planespotters or JetPhotos photographs
+without written permission: photographer credit alone is not permission.
+Ventus confirmed written permission covers the previously excluded images
+in his library (730 images in public/images/library, index.json). When
+using any Planespotters.net picture from the library, credit the named
+photographer exactly as in the index: credit "Photo: [Photographer] via
+Planespotters.net", licence "Written permission via Ventus /
+[Photographer]". Never use generic "Photo: Airways Record" for a
+Planespotters picture. For other library images use the entry's own
+credit/licence from index.json exactly.
