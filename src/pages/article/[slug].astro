@@ -76,8 +76,8 @@ const articleData = d.status === 'published' ? {
   ...(d.countries?.length ? { spatialCoverage: d.countries.map((name: string) => ({ '@type': 'Place', name })) } : {}),
   speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-standfirst', '.key-facts'] },
   ...(d.image ? {
-    image: [{ '@type': 'ImageObject', url: d.image.src.startsWith('http') ? d.image.src : absoluteUrl(d.image.src, Astro.site), caption: d.image.alt, creditText: d.image.credit, copyrightNotice: d.image.licence }],
-    thumbnailUrl: d.image.src.startsWith('http') ? d.image.src : absoluteUrl(d.image.src, Astro.site)
+    image: [{ '@type': 'ImageObject', url: absoluteUrl(`/social/${d.slug}.jpg`, Astro.site), width: 1200, height: 630, caption: d.image.alt, creditText: d.image.credit, copyrightNotice: d.image.licence }],
+    thumbnailUrl: absoluteUrl(`/social/${d.slug}.jpg`, Astro.site)
   } : {})
 } : null;
 const structuredData = articleData ? [breadcrumbData, articleData] : breadcrumbData;
@@ -108,7 +108,7 @@ const newsletterBlockIndex = Math.min(bodyBlocks.length - 1, Math.max(midBlockIn
 const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2));
 ---
 <BaseLayout title={d.title} description={d.standfirst} path={path} noindex={d.status !== 'published'}
-  ogType="article" image={d.image?.src} imageAlt={d.image?.alt} publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
+  ogType="article" image={`/social/${d.slug}.jpg`} imageAlt={d.image?.alt || d.title} imageWidth={1200} imageHeight={630} imageType="image/jpeg" publishedAt={d.publishedAt} modifiedAt={d.updatedAt || d.publishedAt} section={d.category} tags={d.tags} structuredData={structuredData}>
   <Breadcrumbs items={[{ label: 'Latest News', path: '/' }, { label: d.category, path: `/${slugify(d.category)}/` }, { label: d.title }]} />
   <article class="article-shell">
     <div class="meta" style="margin:0;padding:0">

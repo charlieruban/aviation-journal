@@ -14,20 +14,23 @@ interface Props {
   ogType?: 'website' | 'article';
   image?: string;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  imageType?: string;
   publishedAt?: Date;
   modifiedAt?: Date;
   section?: string;
   tags?: string[];
   structuredData?: Record<string, unknown> | Record<string, unknown>[];
 }
-const { title, description, path = Astro.url.pathname, noindex = false, ogType = 'website', image, imageAlt, publishedAt, modifiedAt, section, tags = [], structuredData } = Astro.props;
+const { title, description, path = Astro.url.pathname, noindex = false, ogType = 'website', image, imageAlt, imageWidth = 1200, imageHeight = 630, imageType = 'image/jpeg', publishedAt, modifiedAt, section, tags = [], structuredData } = Astro.props;
 const fullTitle = title === SITE.name ? `${SITE.name} | ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const baseUrl = import.meta.env.BASE_URL || '/';
 const pathWithoutBase = baseUrl !== '/' && path.startsWith(baseUrl)
   ? `/${path.slice(baseUrl.length)}`
   : path;
 const canonical = path.startsWith('http') ? path : absoluteUrl(pathWithoutBase, Astro.site);
-const ogImage = image ? (image.startsWith('http') ? image : absoluteUrl(image, Astro.site)) : absoluteUrl('/og-default.svg', Astro.site);
+const ogImage = image ? (image.startsWith('http') ? image : absoluteUrl(image, Astro.site)) : absoluteUrl('/og-default.jpg', Astro.site);
 const gaId = SITE.gaMeasurementId.trim();
 const siteSchema = [
   { '@context': 'https://schema.org', '@type': 'Organization', '@id': `${absoluteUrl('/', Astro.site)}#organization`, name: SITE.name, url: absoluteUrl('/', Astro.site), logo: absoluteUrl('/android-chrome-512x512.png', Astro.site), description: SITE.description, ...(SITE.facebookUrl ? { sameAs: [SITE.facebookUrl] } : {}) },
@@ -54,6 +57,10 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:secure_url" content={ogImage} />
+    <meta property="og:image:type" content={imageType} />
+    <meta property="og:image:width" content={String(imageWidth)} />
+    <meta property="og:image:height" content={String(imageHeight)} />
     <meta property="og:image:alt" content={imageAlt || fullTitle} />
     {publishedAt && <meta property="article:published_time" content={publishedAt.toISOString()} />}
     {modifiedAt && <meta property="article:modified_time" content={modifiedAt.toISOString()} />}
@@ -61,6 +68,7 @@ const allStructuredData = [...siteSchema, ...(structuredData ? (Array.isArray(st
     {tags.map((tag) => <meta property="article:tag" content={tag} />)}
     <meta property="og:type" content={ogType} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@airwaysrecord" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
