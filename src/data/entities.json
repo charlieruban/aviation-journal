@@ -4961,5 +4961,50 @@
     "sourceUrls": [
       "https://www.sectorsyncdaily.com/news/Aero_Systems/Composite_Airframes/STARLUX_Airlines_Receives_Final_A330_900neo_in_11_Aircraft_Order.html"
     ]
+  },
+  {
+    "name": "Brussels Airport",
+    "slug": "brussels-airport",
+    "type": "airport",
+    "aliases": [
+      "Brussels Airport",
+      "Brussels Airport Zaventem"
+    ],
+    "founded": "1958",
+    "headquarters": "Zaventem, Belgium",
+    "ceo": "Not disclosed",
+    "employees": "Not disclosed",
+    "fleet": "Not applicable",
+    "locations": "Zaventem, north east of Brussels, Belgium",
+    "paragraphs": [
+      "Brussels Airport is the main international airport of Belgium, located at Zaventem north east of Brussels, the capital of Belgium and the seat of the main institutions of the European Union. The airport opened in its modern form in 1958, the year Brussels hosted a world exhibition, replacing earlier airfields closer to the city. Its position beside the capital of Europe gives Brussels Airport a traffic mix that few airports of its size can match, combining government and diplomatic travel, business passengers from across the continent, and holiday traffic from Belgium and neighbouring parts of the Netherlands, Germany and France.",
+      "Brussels Airport is the home hub of Brussels Airlines, the Belgian national carrier, and a focus for Star Alliance partners that connect Belgium with North America, Africa and Asia. Long haul services link Brussels with cities in the United States and Canada, while African routes reflect the historical ties between Belgium and central Africa. European services connect Brussels with capitals and regional cities across the continent, and the airport also handles a large cargo operation, with freighters and belly hold cargo moving through dedicated facilities on the airport site.",
+      "Passengers reach Brussels Airport by train from a station beneath the terminal, with direct services to Brussels city centre and to cities across Belgium, as well as road links to the motorway network around the capital. The terminal complex has been rebuilt and expanded in stages, and the airport operates with the tight security and border controls expected at a capital city gateway. Competition comes from Brussels South Charleroi Airport, which serves the low cost market south of the capital, and from large hubs across the borders in Amsterdam, Paris and Frankfurt, all within reach of Belgian travellers by train or car.",
+      "Brussels Airport also sits at the centre of Belgian aviation tax policy. The distance bands for the Belgium tax on boarding an aircraft are measured in a straight line from the reference point of Brussels Airport to the final destination, because it is the Belgian airport with the highest annual passenger traffic, and that measurement applies whichever Belgian airport a passenger departs from. From 1 January 2027, the tax stands at 10 euros per passenger for destinations up to 500 kilometres, 7 euros for destinations between 500 and 3,500 kilometres, and 10 euros for destinations beyond 3,500 kilometres.",
+      "Noise, night flights and the routes aircraft take over the Brussels region have been debated in Belgium for decades, and the airport operates under rules that balance its economic role against the communities around it. Even with those constraints, Brussels Airport remains the front door of Belgium for most international visitors, and its future growth depends on the same forces shaping European aviation everywhere: aircraft deliveries, airline network choices, government tax policy and the willingness of passengers to keep flying from their capital airport rather than crossing a border to a rival hub. Investment in the terminal, the cargo zone and surface access continues alongside that debate, and the airport works with airlines and the Belgian government on long term plans for capacity, sustainability and connectivity. For passengers, the practical result is a capital airport that keeps adding destinations while operating under some of the most closely watched noise and tax rules in Europe."
+    ]
+  },
+  {
+    "name": "Curacao International Airport",
+    "slug": "curacao-international-airport",
+    "type": "airport",
+    "aliases": [
+      "Curacao International Airport",
+      "Curaçao International Airport",
+      "Hato International Airport"
+    ],
+    "founded": "Not disclosed",
+    "headquarters": "Willemstad, Curacao",
+    "ceo": "Not disclosed",
+    "employees": "Not disclosed",
+    "fleet": "Not applicable",
+    "locations": "Hato, north west of Willemstad, Curacao",
+    "paragraphs": [
+      "Curacao International Airport, also known as Hato International Airport, is the main airport of Curacao, a Dutch Caribbean island off the north coast of Venezuela. The airport sits at Hato, north west of Willemstad, the capital of Curacao, and handles almost all scheduled passenger traffic to and from the island. Curacao is a constituent country within the Kingdom of the Netherlands, and that status shapes its air links, with the connection to Amsterdam in the Netherlands standing as one of the most important routes in the airport network for residents, visitors and cargo alike.",
+      "Tourism drives much of the traffic at Curacao International Airport. Visitors arrive from the Netherlands, the United States, Canada and other Caribbean islands, drawn by the beaches, diving and the historic harbour districts of Willemstad, which are recognised as a world heritage site. Airlines connect Curacao with Miami and other cities in the United States, with Toronto in Canada, and with regional destinations including Aruba, Bonaire, Panama and cities in Colombia and Venezuela, giving the island a network far wider than its population alone would support.",
+      "The airport has a single long runway aligned with the trade winds that blow across the southern Caribbean for most of the year. Those steady winds shape daily operations, and the dry climate of Curacao, outside the main hurricane belt, means weather disruption is less common than at many Caribbean airports further north. The terminal handles international arrivals and departures, with border controls for a country that sits outside the European Union even though its people hold Dutch nationality, and passengers should check entry rules before travelling.",
+      "Regional flying has deep roots at Curacao International Airport. The island was an early centre of Caribbean aviation, and local carriers have linked Curacao with Aruba and Bonaire, the other Dutch Caribbean islands nearby, for generations. Short hops between the three islands remain part of daily life for business, medical travel and family visits, sitting alongside the long haul holiday flights that fill the terminal in the winter season. That mix of local, regional and intercontinental traffic gives the airport a character different from a pure holiday gateway.",
+      "From 2 January 2027, Curacao International Airport gains a new South American link, with Aerolineas Argentinas flying four times a week between Buenos Aires in Argentina and Curacao, two services direct and two via Aruba. The route opens Curacao to the Argentine market on the national airline of Argentina and adds to a Caribbean network that already includes daily Aruba services in the summer season. For an island whose economy depends heavily on visitors arriving by air, each new nonstop market matters, and the Buenos Aires route is a clear sign of Curacao looking south as well as north for its next passengers. The airport also supports the island role as a regional services and logistics centre, with cargo, aircraft handling and maintenance activity sitting beside the passenger terminal. Cruise passengers, yacht visitors and business travellers all pass through the same gateway, so the quality and reach of air services at Curacao International Airport shape far more than holiday arrivals alone. Keeping those links growing, across the Caribbean, the Americas and Europe, remains central to the economic future of Curacao and to its place in the Dutch Caribbean."
+    ]
   }
 ]
