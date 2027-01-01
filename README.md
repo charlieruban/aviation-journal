@@ -561,3 +561,15 @@ followed by an italic-only paragraph is merged by the article parser into a
 figure with that caption. Inline and review images keep their natural aspect
 ratio with no cropping or stretching, centred with rounded corners and a
 sensible maximum height. Only the hero image may use a landscape crop.
+
+Hero, inline, card and homepage images use responsive `srcset` derived at
+render time in `src/lib/images.mjs`. Stored Wikimedia URLs stay at the
+verified 500px size; templates offer only Wikimedia's allowed thumbnail
+widths 500, 960 and 1280 (640, 800 and 1024 return HTTP 400). Article
+heroes and inline images offer all three with a 960px fallback, ordinary
+cards offer 500/960 so listings stay efficient, and the homepage lead and
+featured cards offer all three. Local supplied photos and press images pass
+through unchanged. Do not use Planespotters or JetPhotos photographs:
+photographer credit is not permission. Use licence-free images, press
+photos supplied for media use, or photographer photos after written
+permission, always with credit and licence shown.

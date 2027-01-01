@@ -6,6 +6,7 @@ import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { getVisibleArticles, articlePath } from '../lib/articles';
 import { relativeTime } from '../lib/format';
 import { SITE, absoluteUrl, withBase, slugify } from '../lib/site';
+import { responsiveImage, CARD_SIZES, TREND_LEAD_SIZES } from '../lib/images.mjs';
 const articles = await getVisibleArticles();
 const trending = articles.slice(0, 5);
 const latest = articles.slice(5);
@@ -48,7 +49,9 @@ const structuredData = {
   description: SITE.description,
   inLanguage: 'en-GB'
 };
-const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.startsWith('http') ? a.data.image.src : withBase(a.data.image.src)) : undefined;
+const rawImg = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.startsWith('http') ? a.data.image.src : withBase(a.data.image.src)) : undefined;
+const leadImg = (a: typeof articles[number]) => responsiveImage(rawImg(a), [500, 960, 1280], 960);
+const cardImg = (a: typeof articles[number]) => responsiveImage(rawImg(a), [500, 960], 500);
 ---
 <BaseLayout title={SITE.name} description={SITE.description} path="/" structuredData={structuredData}>
   <h1 class="sr-only">Latest world aviation news</h1>
@@ -67,7 +70,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
     <div class="trending-grid">
       {trending.map((a, i) => (
         <article class:list={['trend-card', { lead: i === 0 }]}>
-          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={img(a)} alt={a.data.image.alt} width="1200" height="675" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" /></a>}
+          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={(i === 0 ? leadImg(a) : cardImg(a)).src} srcset={(i === 0 ? leadImg(a) : cardImg(a)).srcSet} sizes={(i === 0 ? leadImg(a) : cardImg(a)).srcSet ? (i === 0 ? TREND_LEAD_SIZES : CARD_SIZES) : undefined} alt={a.data.image.alt} width="1200" height="675" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" /></a>}
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
             {(a.data.access === 'premium' || a.data.access === 'corporate') && <span class="pill premium-label">Premium</span>}
@@ -96,7 +99,7 @@ const img = (a: typeof articles[number]) => a.data.image ? (a.data.image.src.sta
     <div class="trending-grid">
       {popular.map((a) => (
         <article class="trend-card">
-          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={img(a)} alt={a.data.image.alt} width="1200" height="675" loading="lazy" decoding="async" /></a>}
+          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={cardImg(a).src} srcset={cardImg(a).srcSet} sizes={cardImg(a).srcSet ? CARD_SIZES : undefined} alt={a.data.image.alt} width="1200" height="675" loading="lazy" decoding="async" /></a>}
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
             {(a.data.access === 'premium' || a.data.access === 'corporate') && <span class="pill premium-label">Premium</span>}

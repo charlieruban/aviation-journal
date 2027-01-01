@@ -1071,3 +1071,14 @@ main>.comments+.split-signup{margin-top:28px}
 .archive-list a:hover{text-decoration:underline}
 .archive-list time{color:var(--muted);font-size:.88rem}
 @media (max-width:900px){.footer-groups{gap:36px 40px;width:100%;max-width:760px;margin:0 auto}}
+
+/* Higher-resolution heroes (Ventus, 2027-01-01): hero breaks slightly wider
+   than the text column; srcset supplies 500/960/1280 licence-free variants.
+   Figure must not clip its caption. */
+.article-shell .article-image{aspect-ratio:auto;overflow:visible;margin:24px -6px}
+.article-shell .article-image img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:20px}
+.article-shell .article-image figcaption{padding:0 6px}
+@media (min-width:700px){
+  .article-shell .article-image{margin:26px -24px}
+  .article-shell .article-image figcaption{padding:0 24px}
+}

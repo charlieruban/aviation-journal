@@ -1,0 +1,13 @@
+export const WIKIMEDIA_WIDTHS: number[];
+export const HERO_SIZES: string;
+export const INLINE_SIZES: string;
+export const CARD_SIZES: string;
+export const FEATURED_CARD_SIZES: string;
+export const TREND_LEAD_SIZES: string;
+export function wikimediaVariant(src: string | undefined, width: number): string | undefined;
+export function isWikimediaThumb(src: string | undefined): boolean;
+export function responsiveImage(
+  src: string | undefined,
+  widths?: number[],
+  preferredWidth?: number
+): { src: string | undefined; srcSet: string | undefined };

@@ -16,6 +16,7 @@ import { SITE, absoluteUrl, slugify, withBase } from '../../lib/site';
 import { linkify, ENTITIES, entityPath, entityMentionedIn } from '../../lib/entities';
 import { countWords, isLongFormArticle } from '../../lib/editorial.mjs';
 import { parseArticleBody } from '../../lib/articleBody';
+import { responsiveImage, HERO_SIZES } from '../../lib/images.mjs';
 
 export async function getStaticPaths() {
   const articles = await getVisibleArticles();
@@ -31,7 +32,8 @@ const all = await getVisibleArticles();
 const related = relatedArticles(article, all, 3);
 const path = articlePath(article);
 const href = withBase(path);
-const imageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
+const rawImageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : withBase(d.image.src)) : undefined;
+const heroImage = responsiveImage(rawImageSrc, [500, 960, 1280], 960);
 const protectedSummary = d.summary.replace(/(\d)\.(\d)/g, '$1\u0001$2');
 const summarySentences = protectedSummary.match(/[^.!?]+[.!?]+(?:\s|$)/g)?.map((sentence) => sentence.trim().replace(/\u0001/g, '.')) || [d.summary];
 const summaryParagraphs = [];
@@ -140,7 +142,7 @@ const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2)
 
     {d.image && (
       <figure class="article-image">
-        <img src={imageSrc} alt={d.image.alt} width="1600" height="900" fetchpriority="high" decoding="async" />
+        <img src={heroImage.src} srcset={heroImage.srcSet} sizes={heroImage.srcSet ? HERO_SIZES : undefined} alt={d.image.alt} width="1600" height="900" fetchpriority="high" decoding="async" />
         <figcaption class="article-caption">Image: {d.image.credit}. Licence: {d.image.licence}.</figcaption>
       </figure>
     )}
@@ -291,6 +293,30 @@ const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2)
           if (insertMidNewsletter(document.querySelector('.premium-full-body'))) observer.disconnect();
         });
         observer.observe(document.body, { childList: true, subtree: true });
+      })();
+    </script>
+  )}
+
+  {(isReview || isPaid) && (
+    <script is:inline>
+      // Review/Premium markdown images bypass ArticleBlocks; upgrade
+      // licence-free Wikimedia inline images to allowed 500/960/1280 srcset.
+      (function () {
+        var pattern = /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/.+\/thumb\/.+\/\d+px-[^/]+$/;
+        function upgrade(root) {
+          root.querySelectorAll('.review-body img, .premium-full-body img').forEach(function (img) {
+            var src = img.getAttribute('src') || '';
+            if (!pattern.test(src) || img.hasAttribute('srcset')) return;
+            function variant(width) { return src.replace(/\/\d+px-/, '/' + width + 'px-').replace(/,/g, '%2C'); }
+            img.setAttribute('srcset', [500, 960, 1280].map(function (w) { return variant(w) + ' ' + w + 'w'; }).join(', '));
+            img.setAttribute('sizes', '(max-width: 560px) calc(100vw - 56px), 696px');
+            img.setAttribute('src', variant(960));
+            if (!img.hasAttribute('loading')) img.setAttribute('loading', 'lazy');
+          });
+        }
+        upgrade(document);
+        var template = document.getElementById('premium-full-body');
+        if (template) upgrade(template.content);
       })();
     </script>
   )}

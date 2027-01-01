@@ -1,5 +1,6 @@
 ---
 import type { ArticleBlock } from '../lib/articleBody';
+import { responsiveImage, INLINE_SIZES } from '../lib/images.mjs';
 interface Props { blocks: ArticleBlock[] }
 const { blocks } = Astro.props;
 ---
@@ -10,7 +11,7 @@ const { blocks } = Astro.props;
   : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
   : block.type === 'image' ? (
     <figure class="article-inline-image">
-      <img src={block.src} alt={block.alt} loading="lazy" decoding="async" />
+      <img src={responsiveImage(block.src, [500, 960, 1280], 960).src} srcset={responsiveImage(block.src, [500, 960, 1280], 960).srcSet} sizes={responsiveImage(block.src).srcSet ? INLINE_SIZES : undefined} alt={block.alt} loading="lazy" decoding="async" />
       {block.caption && <figcaption class="article-caption" set:html={block.caption}></figcaption>}
     </figure>
   )
