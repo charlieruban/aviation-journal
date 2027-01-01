@@ -4071,5 +4071,31 @@
       "Shandong Airlines is notable for flying only Boeing aircraft. Its fleet of about 140 aircraft consists of Boeing 737-700s being phased out, a large Boeing 737-800 fleet that forms the backbone, Boeing 737 MAX 8s for newer flying and Boeing 737-800BCF freighters operated by its cargo arm. That single-family approach simplifies pilot training, engineering and spare parts, and it makes Shandong one of the largest Boeing 737 operators in the world. The airline has also leased additional Boeing 737 aircraft in recent years to support growth while deliveries of new aircraft remain constrained across the industry.",
       "For passengers, Shandong Airlines is a full-service carrier rather than a budget airline, offering business and economy cabins, checked baggage and meals on many services. Its challenges are those of Chinese aviation generally: intense domestic competition, high-speed rail on shorter routes, airspace constraints that can affect punctuality and the cost of fleet renewal. Its strengths are a strong home market in a wealthy coastal province, the backing of Air China and a simple, efficient fleet. As international travel from China's provincial capitals grows, routes such as Jinan to Hanoi will test how far that model can stretch. For readers following the airline, the key measures in 2027 will be the performance of new international routes from Jinan, the pace of Boeing 737 fleet renewal and whether cooperation with Air China continues to bring connecting passengers onto services that Shandong could not fill from its home province alone."
     ]
+  },
+  {
+    "name": "LATAM Airlines",
+    "slug": "latam-airlines",
+    "type": "airline",
+    "aliases": [
+      "LATAM Airlines",
+      "LATAM Airlines Brasil"
+    ],
+    "founded": "2012, from LAN Airlines (1929) and TAM Airlines (1961)",
+    "headquarters": "Santiago, Chile",
+    "ceo": "Roberto Alvo",
+    "employees": "More than 30,000 people across South America",
+    "fleet": "Airbus A319, A320 and A321, Boeing 767, 777 and 787, and Embraer E195-E2 aircraft",
+    "locations": "Hubs at São Paulo Guarulhos, Santiago and Lima, with airlines in Brazil, Chile, Colombia, Ecuador and Peru",
+    "paragraphs": [
+      "LATAM Airlines is the largest airline group in South America, formed in 2012 by the merger of LAN Airlines of Chile and TAM Airlines of Brazil. The group is headquartered in Santiago, Chile, and operates passenger airlines in Brazil, Chile, Colombia, Ecuador and Peru, alongside a substantial cargo business. Its main hubs include São Paulo Guarulhos International Airport in Brazil, Santiago Arturo Merino Benítez International Airport in Chile and Lima Jorge Chávez International Airport in Peru. The LATAM name itself combines Latin America into a single brand used across all of its national carriers.",
+      "The group's history reaches back to 1929, when LAN was founded in Chile, and to 1961, when TAM began operations in Brazil. Both airlines grew into national champions before the 2012 merger created a group able to compete with the large North American and European carriers serving the region. Integration took years, and the unified LATAM brand replaced the LAN and TAM names on aircraft from 2016. The group later left the oneworld alliance and built partnerships with airlines including Delta Air Lines, which holds a significant stake.",
+      "LATAM's fleet mixes Airbus and Boeing aircraft. Airbus A319, A320 and A321 aircraft handle most short and medium haul flying, including the largest domestic network in Brazil. Boeing 767, 777 and 787 aircraft operate long-haul services to North America, Europe, Oceania and within South America, while Boeing 767 freighters support the cargo division. In 2026 LATAM Airlines Brasil introduced the Embraer E195-E2, a 136-seat Brazilian-built aircraft, to serve thinner domestic routes and open new destinations across Brazil.",
+      "Brazil is the group's biggest market. LATAM Airlines Brasil serves dozens of domestic destinations from São Paulo and other bases, competing with Azul and GOL for leadership of one of the world's largest domestic aviation markets. International services from Brazil reach the United States, Europe and neighbouring South American countries. The Brazilian operation also anchors the group's maintenance and training infrastructure, and its route network feeds passengers into long-haul services at São Paulo Guarulhos International Airport.",
+      "Beyond Brazil, LATAM Airlines Chile operates a dense network from Santiago, including services to Easter Island, one of the most remote scheduled routes in the world. LATAM Airlines Peru runs a hub at Lima with flights across South America and to North America and Europe. Smaller affiliates in Colombia and Ecuador serve domestic and regional markets. This multi-country structure, with separate operating certificates under one brand, is unusual in world aviation and reflects the regulatory reality that airlines must be locally owned in much of the region.",
+      "The group faced a severe test during the coronavirus pandemic, entering Chapter 11 restructuring in the United States in 2020 and emerging in 2022 with new investors and reduced debt. Since then it has rebuilt capacity, renewed its fleet and returned to growth, adding destinations in Brazil with the Embraer E195-E2 and expanding long-haul flying. For travellers, LATAM offers the widest South American network of any airline, with loyalty programme LATAM Pass and premium cabins on long-haul routes. Its scale makes it central to how the continent connects with the rest of the world."
+    ],
+    "sourceUrls": [
+      "https://www.latamairlines.com/"
+    ]
   }
 ]
