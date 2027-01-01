@@ -558,9 +558,16 @@ Site-wide for every current and future article (hero, inline, review and
 Premium report): captions are small and subtle, 0.78rem grey, normal style,
 4px below the image, using `article-caption` styling. A markdown image
 followed by an italic-only paragraph is merged by the article parser into a
-figure with that caption. Inline and review images keep their natural aspect
-ratio with no cropping or stretching, centred with rounded corners and a
-sensible maximum height. Only the hero image may use a landscape crop.
+figure with that caption. Every image inside an article (hero, inline,
+review and Premium report) displays at a 3:2 ratio (Ventus, 2027-01-01),
+cropped with `object-fit: cover` around the subject, even when the supplied
+photo is vertical; this supersedes the earlier natural-aspect rule. Portrait
+3:4 is used only when Ventus explicitly asks for it for that image or
+article: set frontmatter `image.ratio: "3:4"` for the hero, or use
+`<figure class="image-portrait">` for an inline image. Keep the subject in
+frame with frontmatter `image.focus: "center 30%"` (hero) or
+`data-focus="center 30%"` on the inline figure; the default focus is centre.
+Never stretch an image to fit the ratio.
 
 Hero, inline, card and homepage images use responsive `srcset` derived at
 render time in `src/lib/images.mjs`. Stored Wikimedia URLs stay at the

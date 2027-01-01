@@ -113,6 +113,8 @@ for (const file of files) {
     for (const field of ['src','alt','credit','licence']) {
       if (!String(data.image[field] || '').trim()) fail(file, `image is missing ${field}`);
     }
+    if (data.image.ratio !== undefined && !['3:2','3:4'].includes(data.image.ratio)) fail(file, `image ratio must be 3:2 (default) or 3:4 (portrait, only when Ventus asks), got ${data.image.ratio}`);
+    if (data.image.focus !== undefined && !/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/.test(String(data.image.focus))) fail(file, `image focus must be a CSS object-position such as "center 30%", got ${data.image.focus}`);
   }
   const copy = [data.title, data.standfirst, data.summary, data.whyItMatters, ...(data.keyFacts || []), body].join(' ');
   if (copy.includes('\u2014')) fail(file, 'article copy must not contain em dashes');

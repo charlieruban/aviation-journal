@@ -39,7 +39,13 @@ const articles = defineCollection({
       src: z.string().min(1),
       alt: z.string().min(5),
       credit: z.string().min(2),
-      licence: z.string().min(2)
+      licence: z.string().min(2),
+      // Article images display at 3:2 by default (Ventus, 2027-01-01).
+      // Portrait 3:4 only when Ventus explicitly asks for that image/article.
+      ratio: z.enum(['3:2', '3:4']).default('3:2'),
+      // CSS object-position keeping the subject in frame when cropped,
+      // e.g. "center 30%". Defaults to center.
+      focus: z.string().regex(/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/).optional()
     }).optional(),
     correctionNote: z.string().optional(),
     access: z.enum(['free', 'registered', 'premium', 'corporate']).default('free'),

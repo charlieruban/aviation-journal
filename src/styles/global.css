@@ -1082,3 +1082,44 @@ main>.comments+.split-signup{margin-top:28px}
   .article-shell .article-image{margin:26px -24px}
   .article-shell .article-image figcaption{padding:0 24px}
 }
+
+/* Article image ratio standard (Ventus, 2027-01-01): every image inside an
+   article (hero, inline, review, Premium report) displays at 3:2, cropped
+   with object-fit:cover around the subject, even when the supplied photo is
+   vertical. Portrait 3:4 only when Ventus explicitly asks, via frontmatter
+   image.ratio "3:4" (hero) or class "image-portrait" (inline figure/img).
+   Subject focus: frontmatter image.focus or data-focus, a CSS
+   object-position such as "center 30%"; default center. This supersedes the
+   earlier natural-aspect rule for article images. Captions stay small grey. */
+.article-shell .article-image img,
+.article-body figure.article-inline-image img,
+.long-form-body figure.article-inline-image img,
+.review-body figure img,
+.premium-full-body figure img,
+.review-body p img,
+.premium-full-body p img,
+.article-body p>img{
+  width:100%!important;max-width:100%!important;height:auto!important;
+  max-height:none!important;aspect-ratio:3/2!important;
+  object-fit:cover!important;object-position:var(--image-focus,center);
+  display:block;margin:0 auto;border-radius:20px;background:var(--surface-soft)}
+.review-body p img,.premium-full-body p img,.article-body p>img{margin:20px auto 4px}
+/* Portrait override: 3:4, narrower so it does not dominate the column */
+.article-shell .article-image.image-portrait,
+.article-body figure.image-portrait,
+.review-body figure.image-portrait,
+.premium-full-body figure.image-portrait{max-width:560px;margin-left:auto;margin-right:auto}
+.article-shell .article-image.image-portrait img,
+.article-body figure.image-portrait img,
+.review-body figure.image-portrait img,
+.premium-full-body figure.image-portrait img,
+.review-body p img.image-portrait,
+.premium-full-body p img.image-portrait,
+.article-body p>img.image-portrait{aspect-ratio:3/4!important;max-width:560px!important}
+@media (max-width:560px){
+  .article-shell .article-image img,
+  .article-body figure.article-inline-image img,
+  .review-body figure img,
+  .premium-full-body figure img,
+  .review-body p img,.premium-full-body p img{border-radius:16px}
+}
