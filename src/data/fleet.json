@@ -4465,5 +4465,21 @@
   "country": "Croatia",
   "countryCode": "HR",
   "flag": "🇭🇷"
+ },
+ {
+  "name": "Trinity Airways",
+  "slug": "trinity-airways",
+  "sourceUrl": "https://www.planespotters.net/airline/Trinity-Airways",
+  "lastUpdated": null,
+  "totalCurrent": null,
+  "inService": null,
+  "parked": null,
+  "future": null,
+  "averageAge": null,
+  "breakdown": [],
+  "verified": false,
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "🇰🇷"
  }
 ]
