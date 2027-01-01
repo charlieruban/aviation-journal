@@ -9,6 +9,7 @@ export interface ArticleBlock {
   caption?: string;
   portrait?: boolean;
   focus?: string;
+  fit?: 'cover' | 'contain';
 }
 
 function escapeHtml(text: string): string {
@@ -51,7 +52,12 @@ function parseImageBlock(text: string): ArticleBlock | null {
   const portrait = /\bimage-portrait\b/.test(classes);
   const focusRaw = attr(figureTag, 'data-focus') || attr(img, 'data-focus');
   const focus = /^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/.test(focusRaw) ? focusRaw : undefined;
-  return { type: 'image', src, alt: escapeHtml(attr(img, 'alt')), caption: caption ? escapeHtml(caption) : undefined, portrait, focus };
+  // Wide subject spanning edge to edge (aircraft nose to tail): mark
+  // data-fit="contain" or class "image-fit-contain" so the full subject
+  // stays framed inside 3:2 instead of the crop cutting nose/tail off.
+  const fitRaw = attr(figureTag, 'data-fit') || attr(img, 'data-fit');
+  const fit = fitRaw === 'contain' || /\bimage-fit-contain\b/.test(classes) ? 'contain' : undefined;
+  return { type: 'image', src, alt: escapeHtml(attr(img, 'alt')), caption: caption ? escapeHtml(caption) : undefined, portrait, focus, fit };
 }
 
 function inline(text: string, used: Set<string>): string {

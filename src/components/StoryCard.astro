@@ -13,7 +13,7 @@ const rawImageSrc = d.image ? (d.image.src.startsWith('http') ? d.image.src : wi
 const cardImage = featured ? responsiveImage(rawImageSrc, [500, 960, 1280], 960) : responsiveImage(rawImageSrc, [500, 960], 500);
 ---
 <article class:list={['card', 'glass', { featured }]} data-story-card>
-  {d.image && <a class="card-image" href={href} aria-label={d.title}><img src={cardImage.src} srcset={cardImage.srcSet} sizes={cardImage.srcSet ? (featured ? FEATURED_CARD_SIZES : CARD_SIZES) : undefined} alt={d.image.alt} width="1200" height="675" loading="lazy" decoding="async" onerror={socialImageFallback(d.slug)} /></a>}
+  {d.image && <a class:list={['card-image', d.image.fit === 'contain' && 'image-fit-contain']} href={href} aria-label={d.title}><img src={cardImage.src} srcset={cardImage.srcSet} sizes={cardImage.srcSet ? (featured ? FEATURED_CARD_SIZES : CARD_SIZES) : undefined} alt={d.image.alt} width="1200" height="675" loading="lazy" decoding="async" onerror={socialImageFallback(d.slug)} /></a>}
   <div class="meta" style="margin:0;padding:0">
     <a class="pill category" href={withBase(`/${slugify(d.category)}/`)}>{d.category}</a>
     {d.status === 'sample' && <span class="pill sample-label">Sample story</span>}

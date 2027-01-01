@@ -1123,3 +1123,17 @@ main>.comments+.split-signup{margin-top:28px}
   .premium-full-body figure img,
   .review-body p img,.premium-full-body p img{border-radius:16px}
 }
+
+/* Full-frame alignment (Ventus, 2027-01-01): a wide aircraft spanning the
+   photo edge to edge cannot keep nose and tail in a 3:2 cover crop (the
+   Japan Airlines A350-1000 nose was cut off). Such images use contain
+   inside the same 3:2 frame, centred, on a soft neutral backdrop, so the
+   whole aircraft stays visible and aligned. Cards keep their frame too. */
+.article-shell .article-image.image-fit-contain img,
+.article-body figure.article-inline-image.image-fit-contain img,
+.long-form-body figure.article-inline-image.image-fit-contain img,
+.review-body figure.image-fit-contain img,
+.premium-full-body figure.image-fit-contain img,
+.card-image.image-fit-contain img,
+.trend-image.image-fit-contain img{object-fit:contain!important;background:var(--surface-soft)}
+.card-image.image-fit-contain,.trend-image.image-fit-contain{background:var(--surface-soft)}

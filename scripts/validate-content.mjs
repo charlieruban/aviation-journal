@@ -118,6 +118,7 @@ for (const file of files) {
       try { await access(path.join(root, 'public', String(data.image.src).replace(/^\//, ''))); }
       catch { fail(file, `local image file is missing from public/: ${data.image.src} (push the image file with the article)`); }
     }
+    if (data.image.fit !== undefined && !['cover','contain'].includes(data.image.fit)) fail(file, `image fit must be cover (default) or contain (wide aircraft nose-to-tail fully framed), got ${data.image.fit}`);
     if (data.image.focus !== undefined && !/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/.test(String(data.image.focus))) fail(file, `image focus must be a CSS object-position such as "center 30%", got ${data.image.focus}`);
   }
   const copy = [data.title, data.standfirst, data.summary, data.whyItMatters, ...(data.keyFacts || []), body].join(' ');

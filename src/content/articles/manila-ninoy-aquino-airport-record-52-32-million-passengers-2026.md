@@ -33,7 +33,7 @@ Ninoy Aquino International Airport in Manila has closed 2026 with the busiest ye
 
 December 2026 supplied the clearest sign of the pressure. Ninoy Aquino International Airport served 5.08 million passengers in that single month, up 4.45 per cent from a year earlier, passing 5 million passengers in a month for the first time and beating the previous monthly record of 4.96 million set in January 2026. International traffic rose 8.17 per cent to a monthly record of 2.56 million passengers, just over half of all travellers that month, while domestic traffic rose 0.92 per cent to 2.52 million.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airlines/philippine-airlines/philippine-airlines-airbus-a350-1000-taking-off-224.svg" alt="A Philippine Airlines Airbus A350-1000 aircraft taking off, from the home carrier at Ninoy Aquino International Airport in Manila" loading="lazy" decoding="async" />
   <figcaption>Philippine Airlines is the home carrier at Ninoy Aquino International Airport in Manila. Photo: Airways Record.</figcaption>
 </figure>

@@ -33,7 +33,7 @@ Airbus wants to stop ending each year with a frantic delivery rush. The European
 
 The numbers show how steep the climb became. Airbus delivered 547 aircraft from January to September 2026, meaning it needed 323 more deliveries in the final quarter to reach its full-year target. That final-quarter share was 37.1 per cent of the annual total. Airbus handed over 74 aircraft in October 2026 and 88 in November 2026, reaching 709 deliveries, but still had 161 aircraft left for December alone if it was to meet the full goal. A single month carrying that much of the year leaves little room for a late part, a failed test or bad weather at a delivery centre.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/aircraft/airbus-a321neo/airbus-a321neo-airbus-house-livery-on-runway-72.svg" alt="An Airbus A321neo aircraft in Airbus house livery on a runway, part of the Airbus A320neo family with more than 7,000 orders" loading="lazy" decoding="async" />
   <figcaption>The Airbus A321neo is the largest member of the Airbus A320neo family. Photo: Airways Record.</figcaption>
 </figure>

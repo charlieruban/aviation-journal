@@ -45,7 +45,10 @@ const articles = defineCollection({
       ratio: z.enum(['3:2', '3:4']).default('3:2'),
       // CSS object-position keeping the subject in frame when cropped,
       // e.g. "center 30%". Defaults to center.
-      focus: z.string().regex(/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/).optional()
+      focus: z.string().regex(/^(left|center|right|\d{1,3}%)(\s+(top|center|bottom|\d{1,3}%))?$/).optional(),
+      // Wide aircraft spanning edge to edge: contain keeps nose and tail
+      // fully framed inside the 3:2 frame instead of cropping them off.
+      fit: z.enum(['cover', 'contain']).default('cover')
     }).optional(),
     correctionNote: z.string().optional(),
     access: z.enum(['free', 'registered', 'premium', 'corporate']).default('free'),

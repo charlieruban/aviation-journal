@@ -70,7 +70,7 @@ const cardImg = (a: typeof articles[number]) => responsiveImage(rawImg(a), [500,
     <div class="trending-grid">
       {trending.map((a, i) => (
         <article class:list={['trend-card', { lead: i === 0 }]}>
-          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={(i === 0 ? leadImg(a) : cardImg(a)).src} srcset={(i === 0 ? leadImg(a) : cardImg(a)).srcSet} sizes={(i === 0 ? leadImg(a) : cardImg(a)).srcSet ? (i === 0 ? TREND_LEAD_SIZES : CARD_SIZES) : undefined} alt={a.data.image.alt} width="1200" height="675" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" onerror={socialImageFallback(a.data.slug)} /></a>}
+          {a.data.image && <a class:list={['trend-image', a.data.image.fit === 'contain' && 'image-fit-contain']} href={withBase(articlePath(a))} aria-label={a.data.title}><img src={(i === 0 ? leadImg(a) : cardImg(a)).src} srcset={(i === 0 ? leadImg(a) : cardImg(a)).srcSet} sizes={(i === 0 ? leadImg(a) : cardImg(a)).srcSet ? (i === 0 ? TREND_LEAD_SIZES : CARD_SIZES) : undefined} alt={a.data.image.alt} width="1200" height="675" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" onerror={socialImageFallback(a.data.slug)} /></a>}
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
             {(a.data.access === 'premium' || a.data.access === 'corporate') && <span class="pill premium-label">Premium</span>}
@@ -99,7 +99,7 @@ const cardImg = (a: typeof articles[number]) => responsiveImage(rawImg(a), [500,
     <div class="trending-grid">
       {popular.map((a) => (
         <article class="trend-card">
-          {a.data.image && <a class="trend-image" href={withBase(articlePath(a))} aria-label={a.data.title}><img src={cardImg(a).src} srcset={cardImg(a).srcSet} sizes={cardImg(a).srcSet ? CARD_SIZES : undefined} alt={a.data.image.alt} width="1200" height="675" loading="lazy" decoding="async" onerror={socialImageFallback(a.data.slug)} /></a>}
+          {a.data.image && <a class:list={['trend-image', a.data.image.fit === 'contain' && 'image-fit-contain']} href={withBase(articlePath(a))} aria-label={a.data.title}><img src={cardImg(a).src} srcset={cardImg(a).srcSet} sizes={cardImg(a).srcSet ? CARD_SIZES : undefined} alt={a.data.image.alt} width="1200" height="675" loading="lazy" decoding="async" onerror={socialImageFallback(a.data.slug)} /></a>}
           <div class="trend-body">
             <a class="pill category" href={withBase(`/${slugify(a.data.category)}/`)}>{a.data.category}</a>
             {(a.data.access === 'premium' || a.data.access === 'corporate') && <span class="pill premium-label">Premium</span>}

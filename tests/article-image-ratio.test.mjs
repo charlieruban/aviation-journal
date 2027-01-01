@@ -16,3 +16,8 @@ test('portrait 3:4 is an explicit override only', () => {
   assert.match(css, /figure\.image-portrait img,[\s\S]*?aspect-ratio:3\/4!important/);
   assert.match(schema, /ratio: z\.enum\(\['3:2', '3:4'\]\)\.default\('3:2'\)/);
 });
+
+test('wide aircraft fully framed with contain instead of nose/tail crop', () => {
+  assert.match(css, /image-fit-contain img\{object-fit:contain!important/);
+  assert.match(schema, /fit: z\.enum\(\['cover', 'contain'\]\)\.default\('cover'\)/);
+});

@@ -10,7 +10,7 @@ const { blocks } = Astro.props;
   : block.type === 'list' ? <ul>{block.items?.map((item) => <li set:html={item}></li>)}</ul>
   : block.type === 'quote' ? <blockquote set:html={block.html}></blockquote>
   : block.type === 'image' ? (
-    <figure class:list={['article-inline-image', block.portrait && 'image-portrait']} style={block.focus ? `--image-focus:${block.focus}` : undefined}>
+    <figure class:list={['article-inline-image', block.portrait && 'image-portrait', block.fit === 'contain' && 'image-fit-contain']} style={block.focus ? `--image-focus:${block.focus}` : undefined}>
       <img src={responsiveImage(block.src, [500, 960, 1280], 960).src} srcset={responsiveImage(block.src, [500, 960, 1280], 960).srcSet} sizes={responsiveImage(block.src).srcSet ? INLINE_SIZES : undefined} alt={block.alt} loading="lazy" decoding="async" />
       {block.caption && <figcaption class="article-caption" set:html={block.caption}></figcaption>}
     </figure>

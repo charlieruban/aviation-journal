@@ -27,13 +27,14 @@ image:
   alt: "An All Nippon Airways Boeing 787-9 aircraft taking off, as All Nippon Airways cancelled 29 flights in snow in Japan on 1 January 2027"
   credit: "Photo: Airways Record"
   licence: "Ventus supplied to Airways Record"
+  fit: "contain"
 ---
 
 New Year travel in Japan began with snow, strong wind and a growing list of cancelled flights. By around midday on Friday 1 January 2027, All Nippon Airways had cancelled 29 flights and Japan Airlines had cancelled 22 flights, a combined total of 51 cancellations. Most of the disruption involved Hokkaido, the northern island of Japan, where winter weather regularly tests airports, railways and roads at exactly the moment when families are travelling home after the New Year holidays. The figures were a snapshot in a moving storm, not a final total for the day, and both airlines warned that more cancellations and delays could follow.
 
 All Nippon Airways accounted for the larger share of the cancellations. Fuji News Network reported that about 1,400 All Nippon Airways passengers had been affected by 08:00 local time, and the airline had already decided to cancel seven flights on 2 January 2027. That early decision matters for passengers, because New Year flights in Japan are often full and spare seats are hard to find at short notice. A traveller moved from a cancelled morning flight may not simply take the next departure, especially on routes serving smaller Hokkaido airports where there are only a few services each day.
 
-<figure>
+<figure data-fit="contain">
   <img src="/images/library/airlines/japan-airlines/japan-airlines-airbus-a350-1000-taxiing-368.svg" alt="A Japan Airlines Airbus A350-1000 aircraft taxiing at an airport in Japan" loading="lazy" decoding="async" />
   <figcaption>A Japan Airlines Airbus A350-1000 aircraft. Japan Airlines cancelled 22 flights by midday on 1 January 2027. Photo: Airways Record.</figcaption>
 </figure>

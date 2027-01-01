@@ -141,7 +141,7 @@ const legacyNewsletterIndex = Math.max(1, Math.ceil(linkedParagraphs.length / 2)
     <AdSlot placement="article-below-headline" />
 
     {d.image && (
-      <figure class:list={['article-image', d.image.ratio === '3:4' && 'image-portrait']} style={d.image.focus ? `--image-focus:${d.image.focus}` : undefined}>
+      <figure class:list={['article-image', d.image.ratio === '3:4' && 'image-portrait', d.image.fit === 'contain' && 'image-fit-contain']} style={d.image.focus ? `--image-focus:${d.image.focus}` : undefined}>
         <img src={heroImage.src} srcset={heroImage.srcSet} sizes={heroImage.srcSet ? HERO_SIZES : undefined} alt={d.image.alt} width={d.image.ratio === '3:4' ? 1200 : 1500} height={d.image.ratio === '3:4' ? 1600 : 1000} fetchpriority="high" decoding="async" onerror={socialImageFallback(d.slug)} />
         <figcaption class="article-caption">Image: {d.image.credit}. Licence: {d.image.licence}.</figcaption>
       </figure>
