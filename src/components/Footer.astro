@@ -1,11 +1,12 @@
 ---
 import { withBase } from '../lib/site';
 import AdSlot from './AdSlot.astro';
-const groups = [
+const groups: { heading: string; links: [string, string, boolean?][] }[] = [
   { heading: 'Company', links: [['About', '/about/'], ['Our Team', '/our-team/'], ['Careers', '/careers/'], ['Contact', '/contact/']] },
   { heading: 'Business', links: [['Advertise', '/advertise/'], ['Media Kit', '/media-kit/'], ['Premium', '/premium/'], ['Press', '/press/']] },
   { heading: 'Reader', links: [['Newsletter', '/newsletter/'], ['Saved', '/saved/'], ['Account', '/account/'], ['Archive', '/archive/']] },
-  { heading: 'Legal', links: [['Privacy', '/privacy/'], ['Terms', '/terms/'], ['Cookies', '/cookies/'], ['Editorial Policy', '/editorial-policy/']] }
+  { heading: 'Legal', links: [['Privacy', '/privacy/'], ['Terms', '/terms/'], ['Cookies', '/cookies/'], ['Editorial Policy', '/editorial-policy/']] },
+  { heading: 'Social', links: [['Instagram', 'https://www.instagram.com/ventusview/', true], ['LinkedIn', 'https://www.linkedin.com/showcase/airwaysrecord/', true], ['X (Twitter)', 'https://x.com/airwaysrecord', true], ['Our Product', 'https://sensoory.com/', true]] }
 ];
 ---
 <footer class="site-footer">
@@ -21,7 +22,7 @@ const groups = [
         <div class="footer-group">
           <h2>{group.heading}</h2>
           <ul>
-            {group.links.map(([label, path]) => <li><a href={withBase(path)}>{label}</a></li>)}
+            {group.links.map(([label, path, external]) => <li>{external ? <a href={path} target="_blank" rel="noopener noreferrer">{label}</a> : <a href={withBase(path)}>{label}</a>}</li>)}
           </ul>
         </div>
       ))}
