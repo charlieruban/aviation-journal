@@ -14,7 +14,7 @@ const ago=(iso:string)=>{const m=Math.max(0,Math.round((Date.now()-new Date(iso)
       <span class="live-me-button">View all updates</span>
     </a>
     <ol class="live-me-list">
-      {live.updates.slice(0,4).map((u)=>(
+      {live.updates.slice(0,9).map((u)=>(
         <li><a href={withBase('/live/middle-east/#latest')}>
           <span class="live-me-time"><span class="live-dot small" aria-hidden="true"></span>{ago(u.time)} · {fmt(u.time)}</span>
           <strong>{u.title}</strong>

@@ -1164,7 +1164,7 @@ img.image-fit-contain{object-fit:contain!important;background:var(--surface-soft
 }
 
 /* Middle East live coverage */
-.live-me{margin:0 0 22px;border-top:3px solid #c8102e;padding-top:14px}
+.live-me{margin:0 0 22px;border-top:3px solid #c8102e;border-bottom:3px solid #c8102e;padding:14px 0 18px}
 .live-me-head{display:flex;align-items:center;gap:8px;color:#c8102e;font-weight:800;font-size:.92rem;margin-bottom:10px}
 .live-me-head time{color:var(--muted);font-weight:600;margin-left:auto;font-size:.85rem;text-align:right}
 .live-dot{width:10px;height:10px;border-radius:50%;background:#c8102e;flex:none;box-shadow:0 0 0 4px rgba(200,16,46,.14)}
@@ -1198,5 +1198,7 @@ img.image-fit-contain{object-fit:contain!important;background:var(--surface-soft
 .live-timeline-meta span:last-child{color:var(--muted);font-weight:650}
 .live-timeline h3{font-size:1.3rem;line-height:1.3;margin:6px 0 8px}
 .live-read{font-weight:750;color:var(--accent)}
-@media(min-width:760px){.live-me-grid{grid-template-columns:minmax(0,2fr) minmax(260px,1fr)}.live-status{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:759px){.live-me-list li:nth-child(n+7){display:none}}
+@media(min-width:760px){.live-me-grid{grid-template-columns:minmax(0,2fr) minmax(260px,1fr);align-items:stretch}.live-me-list{height:100%}.live-me-list:has(>li:nth-child(7)){align-content:space-between}.live-status{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:760px) and (max-width:1099px){.live-me-list li:nth-child(n+8){display:none}}
 @media(min-width:1100px){.live-status{grid-template-columns:repeat(4,minmax(0,1fr))}}
