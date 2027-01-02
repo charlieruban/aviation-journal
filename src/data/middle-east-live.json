@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T12:18:00Z",
-  "headline": "ITA Airways, PIA and SriLankan Airlines cancel more Middle East flights",
-  "summary": "ITA Airways has suspended Tel Aviv flights until 4 January. Pakistan International Airlines has suspended flights to the United Arab Emirates, Dammam and Riyadh until midnight, and SriLankan Airlines has cancelled all Middle East flights on Saturday. Check your exact flight before travelling to any airport.",
+  "updatedAt": "2027-01-02T12:34:00Z",
+  "headline": "LOT cancels Tel Aviv flights as Russia restricts its airlines and Europe warns on Middle East airspace",
+  "summary": "LOT Polish Airlines has cancelled Saturday flights between Warsaw, Krakow and Tel Aviv. Russia has told its airlines to stop flights to Iran, Iraq and Israel, and Europe's aviation safety agency has advised airlines not to operate in Middle East airspace at any altitude. Check your exact flight before travelling to any airport.",
   "hero": {
     "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
     "alt": "An Emirates Airbus A350-900 aircraft taking off",
@@ -14,7 +14,7 @@
     {
       "label": "Airspace closed",
       "value": "Iran, Iraq, Israel",
-      "detail": "Southern Syria also closed. Damascus flights suspended."
+      "detail": "Southern Syria also closed. Europe's aviation safety agency advises airlines not to operate in Middle East airspace at any altitude."
     },
     {
       "label": "Dubai",
@@ -24,7 +24,7 @@
     {
       "label": "Europe and Asia",
       "value": "More cancellations",
-      "detail": "ITA Airways, Pakistan International Airlines and SriLankan Airlines have cut services. Air France, Indian and Philippine airlines also cancelled flights."
+      "detail": "LOT Polish Airlines has cancelled Saturday Tel Aviv flights. ITA Airways, Pakistan International Airlines and SriLankan Airlines have also cut services."
     },
     {
       "label": "Passengers",
@@ -34,12 +34,23 @@
   ],
   "updates": [
     {
+      "time": "2027-01-02T12:34:00Z",
+      "tag": "Airspace warning",
+      "title": "LOT cancels Tel Aviv flights, Russia restricts its airlines and Europe warns against Middle East airspace",
+      "body": [
+        "LOT Polish Airlines has cancelled Saturday flights to and from Tel Aviv departing from Warsaw and Krakow. Russia's aviation authority has told Russian airlines to halt flights to Iran, Iraq and Israel.",
+        "Russian airlines also face partial restrictions on using United Arab Emirates and Qatari airspace until further notice. The European Union Aviation Safety Agency has advised airlines not to operate within Middle East airspace at any flight level or altitude."
+      ],
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/"
+    },
+    {
       "time": "2027-01-02T11:38:00Z",
       "tag": "More airlines",
       "title": "ITA Airways, PIA and SriLankan Airlines cancel Middle East flights",
       "body": [
-        "ITA Airways has suspended flights to and from Tel Aviv until Monday 4 January. Two Rome to Tel Aviv flights scheduled for Tuesday 5 January are also cancelled.",
-        "Pakistan International Airlines has suspended flights to the United Arab Emirates and the Saudi cities of Dammam and Riyadh until midnight. SriLankan Airlines has cancelled all of its flights to and from the Middle East on Saturday, and passengers should not go to the airport."
+        "ITA Airways has suspended flights to and from Tel Aviv until the afternoon of Tuesday 5 January. Flights to Riyadh remain suspended until 1 February, and Dubai services remain halted until 27 March.",
+        "Pakistan International Airlines has suspended flights to the United Arab Emirates and the Saudi cities of Dammam and Riyadh until midnight on Sunday. SriLankan Airlines has cancelled all of its flights to and from the Middle East on Saturday, and passengers should not go to the airport."
       ],
       "sourceName": "AFP",
       "sourceUrl": "https://mvtxynssaxrkascv.global.ssl.fastly.net/en/live-news/20270102-air-spaces-shut-flights-diverted-after-us-israel-strikes-on-iran"
