@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T10:37:00Z",
-  "headline": "Qatar Airways and EgyptAir join Middle East flight cancellations",
-  "summary": "Qatar Airways and EgyptAir have cancelled more flights as airspace closures spread across the Middle East. Check your exact flight before travelling to any airport.",
+  "updatedAt": "2027-01-02T10:56:00Z",
+  "headline": "Air France and Indian airlines join Middle East flight cancellations",
+  "summary": "Air France has suspended Paris flights to Dubai, Tel Aviv and Beirut, and Indian airlines have cancelled at least 174 flights. Qatar Airways and EgyptAir have also cancelled more services. Check your exact flight before travelling to any airport.",
   "hero": {
     "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
     "alt": "An Emirates Airbus A350-900 aircraft taking off",
@@ -22,9 +22,9 @@
       "detail": "Emirates resumed Dubai check-in at 06:16 GMT. Many flights remain cancelled."
     },
     {
-      "label": "Doha and Europe",
+      "label": "Europe and India",
       "value": "More cancellations",
-      "detail": "Qatar Airways, British Airways and Lufthansa Group have cut Middle East services."
+      "detail": "Air France, Lufthansa Group and British Airways have cut services. Indian airlines cancelled at least 174 flights."
     },
     {
       "label": "Passengers",
@@ -33,6 +33,30 @@
     }
   ],
   "updates": [
+    {
+      "time": "2027-01-02T10:56:00Z",
+      "tag": "Air France",
+      "title": "Air France suspends Paris flights to Dubai, Tel Aviv and Beirut until 4 January",
+      "body": [
+        "Air France has suspended flights between Paris and Dubai, Tel Aviv and Beirut. The suspension runs through Monday 4 January.",
+        "Flights between Paris and Riyadh remain suspended until 28 February. Passengers should check their booking before travelling to the airport."
+      ],
+      "article": "air-france-suspends-paris-dubai-tel-aviv-beirut-flights-4-january-2027",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-following-new-iran-strikes-2027-01-02/"
+    },
+    {
+      "time": "2027-01-02T10:55:00Z",
+      "tag": "India",
+      "title": "Indian airlines cancel at least 174 flights as airspace restrictions spread",
+      "body": [
+        "IndiGo, Air India, Air India Express and Akasa Air cancelled at least 174 international flights on Saturday. IndiGo also cancelled 35 overseas flights for Sunday.",
+        "Air India diverted at least 19 flights to airports including Rome, Vienna, London Gatwick and Frankfurt. Passengers should check their exact flight before travelling."
+      ],
+      "article": "indigo-air-india-air-india-express-akasa-cancel-174-flights-2-january-2027",
+      "sourceName": "The Hindu BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-ai-express-akasa-air-cancel-107-flights-amid-west-asia-turmoil/article71883025.ece"
+    },
     {
       "time": "2027-01-02T10:37:00Z",
       "tag": "Qatar Airways",
