@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T10:20:00Z",
-  "headline": "Middle East flights cancelled, diverted and delayed as airspace closures spread",
-  "summary": "Airlines are cancelling and rerouting flights across the Middle East after renewed strikes on Iran. Check your exact flight before travelling to any airport.",
+  "updatedAt": "2027-01-02T10:37:00Z",
+  "headline": "Qatar Airways and EgyptAir join Middle East flight cancellations",
+  "summary": "Qatar Airways and EgyptAir have cancelled more flights as airspace closures spread across the Middle East. Check your exact flight before travelling to any airport.",
   "hero": {
     "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
     "alt": "An Emirates Airbus A350-900 aircraft taking off",
@@ -22,9 +22,9 @@
       "detail": "Emirates resumed Dubai check-in at 06:16 GMT. Many flights remain cancelled."
     },
     {
-      "label": "Europe",
-      "value": "Major cancellations",
-      "detail": "British Airways and Lufthansa Group have cut Middle East services."
+      "label": "Doha and Europe",
+      "value": "More cancellations",
+      "detail": "Qatar Airways, British Airways and Lufthansa Group have cut Middle East services."
     },
     {
       "label": "Passengers",
@@ -33,6 +33,28 @@
     }
   ],
   "updates": [
+    {
+      "time": "2027-01-02T10:37:00Z",
+      "tag": "Qatar Airways",
+      "title": "Qatar Airways cancels Iraq, Kuwait, Bahrain, Damascus, Amman and Beirut flights",
+      "body": [
+        "Qatar Airways has cancelled flights to Kuwait, Bahrain, Damascus, Amman and Beirut. Flights to all destinations in Iraq are also cancelled.",
+        "Selected flights between Doha and Manchester, Paris, São Paulo and Dallas are cancelled over the rest of the weekend. Passengers should check their exact flight before travelling to the airport."
+      ],
+      "sourceName": "The Times",
+      "sourceUrl": "https://www.thetimes.com/us/news-today/article/explosions-us-airstrikes-iran-live-0v0n9g99c"
+    },
+    {
+      "time": "2027-01-02T10:36:00Z",
+      "tag": "EgyptAir",
+      "title": "EgyptAir suspends Cairo flights to six Middle East cities",
+      "body": [
+        "EgyptAir has suspended flights from Cairo to Kuwait, Erbil, Baghdad, Damascus, Amman and Beirut. The suspension is until further notice.",
+        "The airline is monitoring flights to Dammam, Riyadh, Dubai, Abu Dhabi and Sharjah. Passengers bound for the Gulf should check their booking before travelling."
+      ],
+      "sourceName": "Egypt Independent via Valuted News",
+      "sourceUrl": "https://valutednews.com/news/egyptair-suspends-flights-to-six-arab-cities-until-further-notice-activates-cris-358b5608b8c8"
+    },
     {
       "time": "2027-01-02T10:20:00Z",
       "tag": "Latest",
