@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T11:14:00Z",
-  "headline": "Philippine airlines cancel Dubai and Doha flights as disruption spreads",
-  "summary": "Philippine Airlines and Cebu Pacific have cancelled flights between Manila and Dubai, and Philippine Airlines has also cancelled Doha services. Air France and Indian airlines have cut more flights. Check your exact flight before travelling to any airport.",
+  "updatedAt": "2027-01-02T12:18:00Z",
+  "headline": "ITA Airways, PIA and SriLankan Airlines cancel more Middle East flights",
+  "summary": "ITA Airways has suspended Tel Aviv flights until 4 January. Pakistan International Airlines has suspended flights to the United Arab Emirates, Dammam and Riyadh until midnight, and SriLankan Airlines has cancelled all Middle East flights on Saturday. Check your exact flight before travelling to any airport.",
   "hero": {
     "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
     "alt": "An Emirates Airbus A350-900 aircraft taking off",
@@ -22,17 +22,28 @@
       "detail": "Emirates resumed Dubai check-in at 06:16 GMT. Many flights remain cancelled."
     },
     {
-      "label": "Europe, India and Philippines",
+      "label": "Europe and Asia",
       "value": "More cancellations",
-      "detail": "Air France and Indian airlines have cut services. Philippine Airlines and Cebu Pacific cancelled Dubai flights."
+      "detail": "ITA Airways, Pakistan International Airlines and SriLankan Airlines have cut services. Air France, Indian and Philippine airlines also cancelled flights."
     },
     {
       "label": "Passengers",
       "value": "Check before travel",
-      "detail": "Schedules can change at short notice. Do not rely on an old booking email."
+      "detail": "The UK Foreign Office advises against all but essential travel to the United Arab Emirates, Qatar, Kuwait and Bahrain. Schedules can change at short notice."
     }
   ],
   "updates": [
+    {
+      "time": "2027-01-02T11:38:00Z",
+      "tag": "More airlines",
+      "title": "ITA Airways, PIA and SriLankan Airlines cancel Middle East flights",
+      "body": [
+        "ITA Airways has suspended flights to and from Tel Aviv until Monday 4 January. Two Rome to Tel Aviv flights scheduled for Tuesday 5 January are also cancelled.",
+        "Pakistan International Airlines has suspended flights to the United Arab Emirates and the Saudi cities of Dammam and Riyadh until midnight. SriLankan Airlines has cancelled all of its flights to and from the Middle East on Saturday, and passengers should not go to the airport."
+      ],
+      "sourceName": "AFP",
+      "sourceUrl": "https://mvtxynssaxrkascv.global.ssl.fastly.net/en/live-news/20270102-air-spaces-shut-flights-diverted-after-us-israel-strikes-on-iran"
+    },
     {
       "time": "2027-01-02T11:14:00Z",
       "tag": "Philippines",
