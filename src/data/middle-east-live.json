@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T10:56:00Z",
-  "headline": "Air France and Indian airlines join Middle East flight cancellations",
-  "summary": "Air France has suspended Paris flights to Dubai, Tel Aviv and Beirut, and Indian airlines have cancelled at least 174 flights. Qatar Airways and EgyptAir have also cancelled more services. Check your exact flight before travelling to any airport.",
+  "updatedAt": "2027-01-02T11:14:00Z",
+  "headline": "Philippine airlines cancel Dubai and Doha flights as disruption spreads",
+  "summary": "Philippine Airlines and Cebu Pacific have cancelled flights between Manila and Dubai, and Philippine Airlines has also cancelled Doha services. Air France and Indian airlines have cut more flights. Check your exact flight before travelling to any airport.",
   "hero": {
     "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
     "alt": "An Emirates Airbus A350-900 aircraft taking off",
@@ -22,9 +22,9 @@
       "detail": "Emirates resumed Dubai check-in at 06:16 GMT. Many flights remain cancelled."
     },
     {
-      "label": "Europe and India",
+      "label": "Europe, India and Philippines",
       "value": "More cancellations",
-      "detail": "Air France, Lufthansa Group and British Airways have cut services. Indian airlines cancelled at least 174 flights."
+      "detail": "Air France and Indian airlines have cut services. Philippine Airlines and Cebu Pacific cancelled Dubai flights."
     },
     {
       "label": "Passengers",
@@ -33,6 +33,17 @@
     }
   ],
   "updates": [
+    {
+      "time": "2027-01-02T11:14:00Z",
+      "tag": "Philippines",
+      "title": "Philippine Airlines and Cebu Pacific cancel Dubai flights, Doha services also cut",
+      "body": [
+        "Philippine Airlines cancelled its Manila to Doha flight and its Manila to Dubai return service on Saturday. Its Doha to Manila flight on Sunday is also cancelled.",
+        "Cebu Pacific cancelled flights to and from Dubai on Saturday and Sunday. Passengers should check their booking before travelling to the airport."
+      ],
+      "sourceName": "Rappler",
+      "sourceUrl": "https://www.newskenya.net/news/18696155-pal-cebu-pacific-cancel-middle-east-flights-amid-renewed-us-israel-strikes-on-ir"
+    },
     {
       "time": "2027-01-02T10:56:00Z",
       "tag": "Air France",
