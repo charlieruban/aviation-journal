@@ -5212,5 +5212,86 @@
    "Ground transport is built around the Airport Rail Link, motorways, buses and taxis. The rail link connects the airport with central Bangkok and interchange stations for the city rail network, while Motorway 7 links the airport with the eastern seaboard industrial region. Road traffic can be slow at peak times, so passengers with early departures or tight connections should allow generous time to reach the terminal.",
    "For travellers, the key point is that Bangkok has two main airports with different roles. Bangkok Suvarnabhumi Airport handles most long haul and full service international flights, while Don Mueang handles many domestic and low cost services. Checking the airport code on the ticket, BKK for Suvarnabhumi and DMK for Don Mueang, is essential before booking hotels, transfers or connecting flights in Thailand."
   ]
+ },
+ {
+  "name": "Pico Airport",
+  "slug": "pico-airport",
+  "type": "airport",
+  "aliases": [
+   "Pico Airport",
+   "Pico Island Airport",
+   "Aeroporto do Pico"
+  ],
+  "founded": "Runway inaugurated on 25 April 1982",
+  "headquarters": "Bandeiras and Santa Luzia, northern coast of Pico Island, Azores, Portugal",
+  "ceo": "Managed by SATA Gestao de Aerodromos",
+  "employees": "Operated within the SATA group airport network in the Azores",
+  "fleet": "Single asphalt runway 09/27, 1,745 metres long and 45 metres wide, approved for extension westwards to 2,345 metres",
+  "locations": "About 8 kilometres from Madalena on Pico Island in the Azores, Portugal",
+  "paragraphs": [
+   "Pico Airport is the airport for Pico Island in the Azores, Portugal, about 8 kilometres from the town of Madalena. It sits on the northern coast of the island, between the civil parishes of Bandeiras and Santa Luzia, beneath Mount Pico, the highest mountain in Portugal. The airport codes are PIX for passengers and LPPI for aviation use.",
+   "The first studies for a runway on Pico were completed after the Second World War, but a 1946 decision built an aerodrome on the neighbouring island of Faial instead. Construction of a runway and terminal on Pico finally began on 5 May 1976 under the Portuguese army, and the work was completed under the Regional Government of the Azores. The runway was inaugurated on 25 April 1982 at only 1,200 metres long.",
+   "The short runway limited the size of aircraft that could serve the island. In 1990, with new aircraft joining the SATA Air Acores fleet, the runway was extended to 1,520 metres and widened. A further extension about a dozen years later brought the operational runway to 1,745 metres with a width of 45 metres, alongside a new terminal building, control tower, first aid station, firefighting facilities and a cargo warehouse.",
+   "Pico Airport has regular scheduled links to Lisbon with Azores Airlines and inter-island flights with SATA Air Acores to Ponta Delgada on Sao Miguel Island and to Terceira Island. Those routes connect Pico residents to the Portuguese mainland and to the rest of the Azores archipelago for medical travel, education, business and tourism. The airport handled about 58,000 passengers in 2008, and traffic has grown with Azores tourism since then.",
+   "On 3 December 2026 the Regional Government of the Azores approved a resolution to extend the runway westwards to a total length of 2,345 metres. The project is expected to cost about 30 million euros, with 26 million euros reserved from European Union funds, and the works are expected to finish by the end of 2028 or 2029. The government says the longer runway will improve operations in bad weather, reduce cancellations and increase passenger and cargo capacity.",
+   "For Pico Island, the airport is a lifeline rather than a convenience. Ferries link Pico with Faial and Sao Jorge, but flights provide the only fast connection to Lisbon and to hospitals and services on larger islands. A longer runway would let airlines carry more passengers and cargo on each flight and operate more reliably when Atlantic weather closes in, which is why the extension has been campaigned for locally since 2016.",
+   "The geography of Pico Island shapes every flight. The runway runs east to west along the northern coast because the volcanic terrain allows little choice, and dominant southerly winds can make approaches demanding in poor weather. Mount Pico rises to 2,351 metres close to the airport, the highest point in Portugal, and cloud around the mountain is a regular feature of flying in the central Azores. Pilots serving the island know the approach well, and the approved runway extension is designed to give them more margin when conditions are difficult."
+  ],
+  "sourceUrls": [
+   "https://en.wikipedia.org/wiki/Pico_Airport",
+   "https://portal.azores.gov.pt/en/web/comunicacao/rss/-/asset_publisher/0WEMSOVhE63P/content/id/24674989"
+  ]
+ },
+ {
+  "name": "Seoul Incheon International Airport",
+  "slug": "seoul-incheon-international-airport",
+  "type": "airport",
+  "aliases": [
+   "Seoul Incheon International Airport",
+   "Incheon International Airport"
+  ],
+  "founded": "Opened on 29 March 2001",
+  "headquarters": "Yeongjong Island, Incheon, South Korea",
+  "ceo": "Operated by Incheon International Airport Corporation",
+  "employees": "Operated by Incheon International Airport Corporation with airline and contractor staff",
+  "fleet": "Two passenger terminals and one of the largest cargo operations in the world",
+  "locations": "Yeongjong Island, west of Seoul, South Korea",
+  "paragraphs": [
+   "Seoul Incheon International Airport is the main international gateway to South Korea and the largest airport in the country. It sits on Yeongjong Island in Incheon, west of the capital Seoul, and opened on 29 March 2001 to replace the older Gimpo Airport for most international flights. Its passenger code is ICN, and it is the home hub of Korean Air and Asiana Airlines.",
+   "The airport was built on reclaimed land between Yeongjong Island and Yongyu Island, linked to the mainland by bridges and an express railway to Seoul. Terminal 1 opened with the airport in 2001, and Terminal 2 opened in January 2018 ahead of the Pyeongchang Winter Olympics, giving Korean Air and its SkyTeam partners a dedicated home. A concourse building and automated people movers link the terminals across the airfield.",
+   "Seoul Incheon International Airport is one of the busiest airports in Asia for both passengers and cargo. Its cargo terminals handle electronics, semiconductors and other high value exports from South Korean manufacturers, while passenger routes link Seoul with cities across Asia, Europe, North America, Oceania and the Middle East. Transfer traffic is a large part of the operation, with many passengers connecting between China, Japan and North America.",
+   "Korean Air operates its largest hub at the airport, with long haul services to Europe and North America and a dense regional network. Istanbul Airport in Turkey is one of its European destinations, and schedule filings for 2027 add an eighth weekly flight on that route on Saturdays in spring and autumn. Other major carriers at the airport include Asiana Airlines, Jeju Air, Jin Air and T'way Air, alongside foreign airlines from every continent.",
+   "The airport is known for its facilities as much as its size. Gardens, cultural performances, transit hotels, showers and duty free shopping are aimed at connecting passengers with long layovers. It has repeatedly been ranked among the best airports in the world in passenger surveys, and its on time performance benefits from parallel runways and modern air traffic systems.",
+   "For South Korea, Seoul Incheon International Airport is both a transport hub and an economic engine. It supports the export industries around Incheon and Seoul, brings in tourists heading for the capital and Jeju Island, and connects the Korean diaspora with home. Future expansion plans include further terminal capacity as traffic grows beyond the levels the airport was first built to handle.",
+   "Ground transport is built around the express railway and airport buses. The Airport Railroad Express links the terminals with Seoul Station in under an hour, with all stop services serving Incheon and Gimpo Airport along the way. Buses connect the airport with cities across South Korea, which matters for travellers whose final destination is far from the capital. Inside the terminals, Korean Air passengers use Terminal 2, while Asiana Airlines and most other carriers use Terminal 1 and its concourse, so checking the terminal before travel is essential. That simple check saves many passengers a stressful transfer between terminals on the day of departure, especially on early morning long haul flights."
+  ],
+  "sourceUrls": [
+   "https://en.wikipedia.org/wiki/Incheon_International_Airport"
+  ]
+ },
+ {
+  "name": "Hartsfield-Jackson Atlanta International Airport",
+  "slug": "hartsfield-jackson-atlanta-international-airport",
+  "type": "airport",
+  "aliases": [
+   "Hartsfield-Jackson Atlanta International Airport",
+   "Atlanta Airport"
+  ],
+  "founded": "Opened in 1925 as Candler Field",
+  "headquarters": "Atlanta, Georgia, United States",
+  "ceo": "Operated by the City of Atlanta Department of Aviation",
+  "employees": "Operated by the City of Atlanta Department of Aviation with airline and contractor staff",
+  "fleet": "Seven concourses and five runways, and the largest hub of Delta Air Lines",
+  "locations": "South of downtown Atlanta, Georgia, United States",
+  "paragraphs": [
+   "Hartsfield-Jackson Atlanta International Airport is the main airport for Atlanta in Georgia and the busiest airport in the world for passengers. It sits south of downtown Atlanta, close to the border with College Park, and its passenger code is ATL. The airport is the largest hub of Delta Air Lines, which operates hundreds of daily departures from its concourses to cities across the United States and around the world.",
+   "The airport began in 1925 as Candler Field on the site of a former racetrack. It grew with Atlanta through the twentieth century, taking the Hartsfield name from former mayor William B. Hartsfield, who pushed the city to invest in aviation. The Jackson part of the name honours Maynard Jackson, another former mayor, and was added in 2003. A major midfield terminal complex opened in 1980 and remains the heart of the airport today.",
+   "Hartsfield-Jackson Atlanta International Airport has seven concourses linked by an underground train and walkways. Domestic flights use the main terminal and most concourses, while the Maynard H. Jackson Jr. International Terminal opened in 2012 for international arrivals and departures. Five parallel runways allow a very high number of takeoffs and landings each day, which is essential for a hub built around banks of connecting flights.",
+   "Delta Air Lines dominates traffic at the airport, with connecting passengers making up a large share of the total. Other airlines at Atlanta include Southwest Airlines, American Airlines, United Airlines, Frontier Airlines, Spirit Airlines and a range of foreign carriers. Southwest Airlines ended its last international route from Atlanta, to Cancun in Mexico, on 2 January 2027, while keeping domestic services from the airport.",
+   "The airport is a major economic engine for Georgia. It supports logistics, conventions, tourism and the headquarters economy of Atlanta, and it connects the south eastern United States with Europe, Latin America, Asia, Africa and the Middle East. Cargo operations move freight through dedicated facilities, and the airport rail station links passengers directly to the MARTA transit system into downtown Atlanta.",
+   "For travellers, Hartsfield-Jackson Atlanta International Airport is both efficient and demanding. Walking distances between concourses can be long, security queues can build at peak times, and summer thunderstorms in Georgia can delay flights across the network. Even so, its scale gives Atlanta nonstop links that few cities of its size can match, and its connecting banks make it one of the most important hubs in global aviation.",
+   "The airport has repeatedly expanded to handle growth, adding concourses, runway capacity and terminal space over several decades. Its fifth runway opened in 2006 and allowed more arrivals and departures in poor weather, while later projects improved security screening, parking and road access. Each expansion has been shaped by the same challenge: keeping a huge connecting hub moving without letting queues and taxi times overwhelm the schedule that airlines sell to passengers.",
+   "Weather is a regular test in Atlanta, especially during summer afternoons when thunderstorms can close ramps and slow departures. Winter ice is rarer but can cause severe disruption because the region has less snow equipment than northern hubs. Airlines plan spare aircraft and crews around the hub where they can, yet a problem in Atlanta often spreads quickly to smaller cities that depend on its connections."
+  ]
  }
 ]
