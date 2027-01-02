@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T12:34:00Z",
-  "headline": "LOT cancels Tel Aviv flights as Russia restricts its airlines and Europe warns on Middle East airspace",
-  "summary": "LOT Polish Airlines has cancelled Saturday flights between Warsaw, Krakow and Tel Aviv. Russia has told its airlines to stop flights to Iran, Iraq and Israel, and Europe's aviation safety agency has advised airlines not to operate in Middle East airspace at any altitude. Check your exact flight before travelling to any airport.",
+  "updatedAt": "2027-01-02T12:41:00Z",
+  "headline": "KLM extends Amsterdam to Tel Aviv cancellations into next week",
+  "summary": "KLM has cancelled Amsterdam to Tel Aviv flights on Sunday and Monday, and Tel Aviv to Amsterdam flights on Monday and Tuesday. LOT Polish Airlines has also cancelled Saturday Tel Aviv flights, and Europe’s aviation safety agency has advised airlines not to operate in Middle East airspace at any altitude. Check your exact flight before travelling to any airport.",
   "hero": {
     "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
     "alt": "An Emirates Airbus A350-900 aircraft taking off",
@@ -14,7 +14,7 @@
     {
       "label": "Airspace closed",
       "value": "Iran, Iraq, Israel",
-      "detail": "Southern Syria also closed. Europe's aviation safety agency advises airlines not to operate in Middle East airspace at any altitude."
+      "detail": "Southern Syria also closed. Iran’s closure is extended until 08:30 GMT on Sunday. Europe’s aviation safety agency advises airlines not to operate in Middle East airspace at any altitude."
     },
     {
       "label": "Dubai",
@@ -24,7 +24,7 @@
     {
       "label": "Europe and Asia",
       "value": "More cancellations",
-      "detail": "LOT Polish Airlines has cancelled Saturday Tel Aviv flights. ITA Airways, Pakistan International Airlines and SriLankan Airlines have also cut services."
+      "detail": "KLM has cancelled Amsterdam to Tel Aviv flights on Sunday and Monday, and return flights on Monday and Tuesday. LOT Polish Airlines, ITA Airways, Pakistan International Airlines and SriLankan Airlines have also cut services."
     },
     {
       "label": "Passengers",
@@ -33,6 +33,17 @@
     }
   ],
   "updates": [
+    {
+      "time": "2027-01-02T12:41:00Z",
+      "tag": "KLM",
+      "title": "KLM cancels Amsterdam to Tel Aviv flights on Sunday and Monday",
+      "body": [
+        "KLM said at 12:30 GMT that flights from Amsterdam to Tel Aviv on Sunday 3 January and Monday 4 January have been cancelled. Flights from Tel Aviv to Amsterdam on Monday 4 January and Tuesday 5 January have also been cancelled.",
+        "Passengers have been informed. Saturday morning’s Amsterdam to Tel Aviv flight was already cancelled, and KLM is avoiding the airspace of Iran, Iraq and Israel and several Gulf countries."
+      ],
+      "sourceName": "KLM",
+      "sourceUrl": "https://news.klm.com/statement-situation-middle-east"
+    },
     {
       "time": "2027-01-02T12:34:00Z",
       "tag": "Airspace warning",
