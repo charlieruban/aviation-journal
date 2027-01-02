@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import live from '../../data/middle-east-live.json';
+import { withBase, absoluteUrl } from '../../lib/site';
+const fmt=(iso:string)=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(iso))+' GMT';
+const time=(iso:string)=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(iso))+' GMT';
+const structuredData={'@context':'https://schema.org','@type':'LiveBlogPosting',headline:live.headline,description:live.summary,url:absoluteUrl('/live/middle-east/',Astro.site),datePublished:live.updates[live.updates.length-1].time,dateModified:live.updatedAt,coverageStartTime:live.updates[live.updates.length-1].time,coverageEndTime:live.updatedAt,author:{'@type':'Organization',name:'Airways Record'},publisher:{'@type':'Organization',name:'Airways Record'},liveBlogUpdate:live.updates.map(u=>({'@type':'BlogPosting',headline:u.title,datePublished:u.time,articleBody:u.body.join(' ')}))};
+---
+<BaseLayout title="Middle East flights live: cancellations, delays and diversions" description={live.summary} path="/live/middle-east/" structuredData={structuredData}>
+  <Breadcrumbs items={[{label:'Latest News',path:'/'},{label:'Middle East live'}]} />
+  <article class="live-page">
+    <div class="live-me-head"><span class="live-dot" aria-hidden="true"></span><span>Live updates</span><time datetime={live.updatedAt}>Updated {fmt(live.updatedAt)}</time></div>
+    <h1>{live.headline}</h1>
+    <p class="live-lede">{live.summary}</p>
+    <figure class="live-me-figure image-fit-contain"><img src={withBase(live.hero.src)} alt={live.hero.alt} width="1200" height="800" loading="eager" decoding="async" /><figcaption>{live.hero.credit} · {live.hero.licence}</figcaption></figure>
+    <section class="live-status" aria-label="Current travel status">
+      {live.status.map(s=><div><span>{s.label}</span><strong>{s.value}</strong><p>{s.detail}</p></div>)}
+    </section>
+    <p class="live-note">This page is updated as verified travel information arrives. Airlines can change schedules at short notice, so check your exact flight before travelling.</p>
+    <h2 id="latest">Latest updates</h2>
+    <ol class="live-timeline">
+      {live.updates.map(u=>(
+        <li>
+          <div class="live-timeline-meta"><span class="live-dot small" aria-hidden="true"></span><time datetime={u.time}>{time(u.time)}</time><span>{u.tag}</span></div>
+          <h3>{u.title}</h3>
+          {u.body.map(p=><p>{p}</p>)}
+          {u.article && <a class="live-read" href={withBase('/article/'+u.article+'/')}>Read the full story</a>}
+        </li>
+      ))}
+    </ol>
+  </article>
+  <script is:inline>setTimeout(function(){if(!document.hidden)location.reload();},300000);</script>
+</BaseLayout>

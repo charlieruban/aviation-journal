@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import StoryFeed from '../components/StoryFeed.astro';
 import AdSlot from '../components/AdSlot.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
+import LiveMiddleEast from '../components/LiveMiddleEast.astro';
 import { getVisibleArticles, articlePath } from '../lib/articles';
 import { relativeTime } from '../lib/format';
 import { SITE, absoluteUrl, withBase, slugify } from '../lib/site';
@@ -64,6 +65,8 @@ const cardImg = (a: typeof articles[number]) => responsiveImage(rawImg(a), [500,
       ))}
     </div>
   </div>
+
+  <LiveMiddleEast />
 
   <section class="trending" aria-label="Trending now">
     <h2 class="section-heading">Trending now</h2>

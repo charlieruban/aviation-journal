@@ -10,7 +10,7 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = new Map<string, { lastmod?: string; image?: string; imageTitle?: string }>();
   const add = (path: string, lastmod?: Date, image?: string, imageTitle?: string) => urls.set(path, { lastmod: lastmod?.toISOString(), image, imageTitle });
   add('/', articles[0] ? (articles[0].data.updatedAt || articles[0].data.publishedAt) : undefined);
-  for (const path of ['/about/', '/our-team/', '/careers/', '/media-kit/', '/press/', '/archive/', '/cookies/', '/editorial-policy/', '/contact/', '/privacy/', '/terms/', '/corrections/', '/advertise/', '/premium/', '/newsletter/', '/fleet/', '/companies/']) add(path);
+  for (const path of ['/about/', '/our-team/', '/careers/', '/media-kit/', '/press/', '/archive/', '/cookies/', '/editorial-policy/', '/contact/', '/privacy/', '/terms/', '/corrections/', '/advertise/', '/premium/', '/newsletter/', '/fleet/', '/companies/', '/live/middle-east/']) add(path);
   if (articles.length > 0) add('/countries/');
   for (const category of CATEGORIES) {
     const items = articles.filter((a) => a.data.category === category);

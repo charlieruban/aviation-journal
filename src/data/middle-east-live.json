@@ -1,0 +1,121 @@
+{
+  "updatedAt": "2027-01-02T10:20:00Z",
+  "headline": "Middle East flights cancelled, diverted and delayed as airspace closures spread",
+  "summary": "Airlines are cancelling and rerouting flights across the Middle East after renewed strikes on Iran. Check your exact flight before travelling to any airport.",
+  "hero": {
+    "src": "/images/library/airlines/emirates/emirates-airbus-a350-900-taking-off-223.svg",
+    "alt": "An Emirates Airbus A350-900 aircraft taking off",
+    "credit": "Photo: Airways Record",
+    "licence": "Ventus supplied to Airways Record",
+    "width": 1400,
+    "height": 808
+  },
+  "status": [
+    {
+      "label": "Airspace closed",
+      "value": "Iran, Iraq, Israel",
+      "detail": "Southern Syria also closed. Damascus flights suspended."
+    },
+    {
+      "label": "Dubai",
+      "value": "Check-in resumed",
+      "detail": "Emirates resumed Dubai check-in at 06:16 GMT. Many flights remain cancelled."
+    },
+    {
+      "label": "Europe",
+      "value": "Major cancellations",
+      "detail": "British Airways and Lufthansa Group have cut Middle East services."
+    },
+    {
+      "label": "Passengers",
+      "value": "Check before travel",
+      "detail": "Schedules can change at short notice. Do not rely on an old booking email."
+    }
+  ],
+  "updates": [
+    {
+      "time": "2027-01-02T10:20:00Z",
+      "tag": "Latest",
+      "title": "Emirates cancellations rise after Dubai check-in reopens",
+      "body": [
+        "Emirates resumed check-in for Dubai departures at 06:16 GMT. The airline warned that a number of flights had been cancelled.",
+        "A later list reported 88 Emirates flights to and from Dubai cancelled on Saturday. Passengers travelling on Saturday or Sunday should check their flight before leaving for the airport."
+      ],
+      "article": "emirates-suspends-check-in-dubai-international-airport-departures-2-january-2027",
+      "sourceName": "Aviation A2Z and Emirates Support",
+      "sourceUrl": "https://aviationa2z.com/index.php/2027/01/02/emirates-cancels-88-dubai-flights-despite-reopening-check-in/"
+    },
+    {
+      "time": "2027-01-02T09:45:00Z",
+      "tag": "Gulf airlines",
+      "title": "Saudia, Etihad Airways, flydubai and Jazeera Airways cut Gulf flights",
+      "body": [
+        "Saudia cancelled flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 08:00 GMT on Sunday.",
+        "Jazeera Airways rescheduled all of its Saturday flights. Etihad Airways and flydubai also cancelled or delayed services."
+      ],
+      "article": "saudia-etihad-flydubai-jazeera-airways-cancel-reschedule-gulf-flights-2-january-2027",
+      "sourceName": "Airline notices",
+      "sourceUrl": "https://edgeconsultancykw.com/gulf-levant-flights-airlines-notices-2-january-2027/"
+    },
+    {
+      "time": "2027-01-02T09:30:00Z",
+      "tag": "Europe",
+      "title": "Lufthansa Group suspends six Middle East destinations until 4 January",
+      "body": [
+        "Lufthansa Group suspended flights to Tel Aviv, Beirut, Dubai, Amman, Erbil and Baghdad. The suspension runs until and including Monday 4 January.",
+        "British Airways cancelled Saturday flights from London Heathrow to Dubai, Doha, Amman and Tel Aviv. Return flights were cancelled across Saturday and Sunday."
+      ],
+      "article": "british-airways-cancels-london-heathrow-dubai-doha-amman-tel-aviv-flights-2-january-2027",
+      "sourceName": "Fly The Plane News",
+      "sourceUrl": "https://flytheplane.co.uk/iran-conflict-flights/"
+    },
+    {
+      "time": "2027-01-02T06:16:00Z",
+      "tag": "Dubai",
+      "title": "Emirates resumes Dubai check-in after missile alerts",
+      "body": [
+        "Emirates resumed check-in for flights departing Dubai International Airport. Check-in had been suspended earlier on Saturday.",
+        "Dubai Airports said some flights at Dubai International Airport and Al Maktoum International Airport were delayed or cancelled. This followed a temporary partial closure of United Arab Emirates airspace."
+      ],
+      "article": "emirates-suspends-check-in-dubai-international-airport-departures-2-january-2027",
+      "sourceName": "Emirates Support",
+      "sourceUrl": "https://aviationa2z.com/index.php/2027/01/02/emirates-cancels-88-dubai-flights-despite-reopening-check-in/"
+    },
+    {
+      "time": "2027-01-02T05:15:00Z",
+      "tag": "Diversions",
+      "title": "SWISS diverts Tel Aviv and Beirut flights to Athens",
+      "body": [
+        "SWISS diverted a Tel Aviv flight with 62 passengers to Athens. A Beirut flight with 23 passengers also landed in Athens.",
+        "SWISS suspended flights to Tel Aviv and Beirut through 4 January. Affected passengers can rebook without charge or receive a refund."
+      ],
+      "article": "swiss-diverts-tel-aviv-beirut-flights-athens-suspends-routes-4-january-2027",
+      "sourceName": "Keystone-SDA",
+      "sourceUrl": "https://frontend.prod.blue-digital.ch/en/news/swiss-is-rerouting-flights-to-tel-aviv-and-beirut-to-athens-li.3737180"
+    },
+    {
+      "time": "2027-01-02T00:21:00Z",
+      "tag": "Airspace",
+      "title": "Iran, Iraq, Israel and Syria close key airspace",
+      "body": [
+        "Iran, Iraq and Israel closed their airspace overnight. Syria suspended flights at Damascus International Airport and closed its southern airspace.",
+        "Airlines between Europe, the Gulf and Asia are rerouting over Saudi Arabia or the Caucasus. Some flights face longer journeys and delays."
+      ],
+      "article": "iran-iraq-israel-syria-close-airspace-damascus-airport-flights-stop-24-hours-january-2027",
+      "sourceName": "Inside Aviation and AirLive",
+      "sourceUrl": "https://insideaviation.news/middle-east-iraq-and-israel-shut-airspace-after-us-strikes-on-iran/"
+    },
+    {
+      "time": "2027-01-01T21:24:00Z",
+      "tag": "Turnback",
+      "title": "United Airlines Newark to Tel Aviv flight turns back over the Atlantic",
+      "body": [
+        "United Airlines flight 84 turned back over the North Atlantic. It landed back in Newark after five hours and 14 minutes.",
+        "The aircraft had been flying from Newark to Tel Aviv. Israel closed its airspace shortly after the flight departed."
+      ],
+      "article": "united-airlines-newark-tel-aviv-flight-turns-back-atlantic-1-january-2027",
+      "sourceName": "Simple Flying",
+      "sourceUrl": "https://simpleflying.com/united-airlines-flight-newark-tel-aviv-u-turn-strikes-iran/"
+    }
+  ]
+}

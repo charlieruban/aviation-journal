@@ -1,0 +1,25 @@
+---
+import live from '../data/middle-east-live.json';
+import { withBase } from '../lib/site';
+const fmt=(iso:string)=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(iso))+' GMT';
+const ago=(iso:string)=>{const m=Math.max(0,Math.round((Date.now()-new Date(iso).getTime())/60000));return m<1?'just now':m<60?m+' min ago':Math.floor(m/60)+' hr ago';};
+---
+<section class="live-me" aria-label="Middle East live travel updates">
+  <div class="live-me-head"><span class="live-dot" aria-hidden="true"></span><span>Live updates</span><time datetime={live.updatedAt}>Updated {fmt(live.updatedAt)}</time></div>
+  <div class="live-me-grid">
+    <a class="live-me-main" href={withBase('/live/middle-east/')}>
+      <h2>{live.headline}</h2>
+      <figure class="live-me-figure image-fit-contain"><img src={withBase(live.hero.src)} alt={live.hero.alt} width="1200" height="800" loading="eager" decoding="async" /><figcaption>{live.hero.credit} · {live.hero.licence}</figcaption></figure>
+      <p>{live.summary}</p>
+      <span class="live-me-button">View all updates</span>
+    </a>
+    <ol class="live-me-list">
+      {live.updates.slice(0,4).map((u)=>(
+        <li><a href={withBase('/live/middle-east/#latest')}>
+          <span class="live-me-time"><span class="live-dot small" aria-hidden="true"></span>{ago(u.time)} · {fmt(u.time)}</span>
+          <strong>{u.title}</strong>
+        </a></li>
+      ))}
+    </ol>
+  </div>
+</section>
